@@ -1,5 +1,7 @@
 title: "UR. Cristiano FC"
 email: ur.cristiano.help@gmail.com
+# Paste your deployed Google Apps Script Web App URL below to enable the contact form
+contact_script_url: "https://script.google.com/macros/s/AKfycbydfABMLAi9OhKW7C0V-ecTFrPjQCnyDsqg_IGnRkl5K_IeooYZWtMMOhLCCMC6x_2IaA/exec"
 timezone: UTC
 baseurl: ""
 permalink: "/:title/"
