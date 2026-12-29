@@ -21,6 +21,7 @@ This is a truly amazing time for football fans everywhere! Cristiano Ronaldo, of
 It’s a record that shows just how special this player is. You might wonder how someone can play for so long at such a high level. Well, let’s find out more about this **historic achievement** together.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ It’s a record that shows just how special this player is. You might wonder how
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo Makes History: Six World Cups!
@@ -41,6 +43,7 @@ Imagine playing in the biggest football tournament on Earth not just once, or tw
 This incredible feat means he has been a part of the World Cup journey for over two decades. From a young star to a seasoned veteran, his passion for the game never fades. It truly is a testament to his dedication and love for football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This incredible feat means he has been a part of the World Cup journey for over 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You can visit the official [FIFA website](https://www.fifa.com/) to see more about World Cup records.
@@ -61,6 +65,7 @@ You can visit the official [FIFA website](https://www.fifa.com/) to see more abo
 Cristiano Ronaldo started his World Cup journey many years ago. His first appearance was a moment of great pride for him and his country, Portugal. Every four years, the best teams in the world come together, and Ronaldo has been there almost every time since.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo started his World Cup journey many years ago. His first appear
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Think about how many games that is, how many training sessions, and how much hard work. It takes a special kind of athlete to keep going at the top level for so long. This journey highlights his extraordinary career longevity.

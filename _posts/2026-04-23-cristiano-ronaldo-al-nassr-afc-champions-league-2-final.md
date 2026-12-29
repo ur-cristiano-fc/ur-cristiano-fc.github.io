@@ -21,6 +21,7 @@ CR7 eyes AFC CL2 glory!
 ## Cristiano Ronaldo's Message After Al Nassr Reaches AFC Champions League 2 Final
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 eyes AFC CL2 glory!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine the excitement! **Al Nassr** has done it, they've reached the **AFC Champions League 2 Final**! This is super exciting news for all football fans, especially those who love watching **CR7** play. After a fantastic journey, the team secured their spot, and **Cristiano Ronaldo** shared a special message with everyone.
@@ -41,6 +43,7 @@ This incredible achievement means that **Al Nassr** is now just one step away fr
 ### The Thrilling Road to the AFC Champions League 2 Final
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This incredible achievement means that **Al Nassr** is now just one step away fr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Getting to the **AFC Champions League 2 Final** was not easy for **Al Nassr**. They played many tough games against strong teams from all over Asia. Every match was a challenge, and the players had to work together very hard. Their teamwork and skill shone brightly through every round.
@@ -61,6 +65,7 @@ You might have watched some of these exciting matches yourself. Each win brought
 #### Al Nassr's Key Moments in the Tournament
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You might have watched some of these exciting matches yourself. Each win brought
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Al Nassr showed great courage and skill throughout the competition. They faced many different opponents, each with their own strengths. The team consistently displayed their commitment to winning every single game. This determination led to their well-deserved **final qualification**.

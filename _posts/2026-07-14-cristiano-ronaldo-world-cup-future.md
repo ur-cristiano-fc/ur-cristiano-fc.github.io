@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 CR7: World Cup isn't over? That's a big question on everyone's mind! Many fans are wondering if the incredible **CR7 World Cup return** could actually happen. It seems like a wild dream, but with Cristiano Ronaldo, anything is possible.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7: World Cup isn't over? That's a big question on everyone's mind! Many fans a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might be asking, "Will **cristiano ronaldo world cup 2026** really happen?" We're here to explore all the reasons why it could. This football legend has surprised us many times before.
@@ -41,6 +43,7 @@ You might be asking, "Will **cristiano ronaldo world cup 2026** really happen?" 
 Cristiano Ronaldo is known all over the world. He is truly a **football legend**, famous for his goals and amazing skills. He has played for the **Portugal national team** in many big tournaments.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo is known all over the world. He is truly a **football legend**
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You have probably seen him play in several World Cups. Each time, he wears his heart on his sleeve for his country. His passion for **international football** is clear to everyone.
@@ -61,6 +65,7 @@ You have probably seen him play in several World Cups. Each time, he wears his h
 His first World Cup was way back in 2006. He was a young star then, full of speed and tricks. He helped Portugal reach the semi-finals, which was a great achievement.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His first World Cup was way back in 2006. He was a young star then, full of spee
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You could see even then that he was special. He showed flashes of the incredible player he would become. This was just the start of his amazing World Cup story.

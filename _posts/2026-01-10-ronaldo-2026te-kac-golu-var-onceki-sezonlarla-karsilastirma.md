@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 Bu yazıda, Ronaldo'nun geçmiş sezonlardaki inanılmaz gollerini, yaşının performansına etkisini ve 2026 yılı için olası gol sayısını derinlemesine inceleyeceğiz. Hazır olun, çünkü bu analiz size `ronaldo’nun 2026’te kaç golü var` sorusunun cevabına dair çok net bir bakış açısı sunacak.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Bu yazıda, Ronaldo'nun geçmiş sezonlardaki inanılmaz gollerini, yaşının p
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Ronaldo'nun Efsanevi Kariyeri: Bir Zaman Yolculuğu
@@ -42,6 +44,7 @@ Cristiano Ronaldo, futbol dünyasının gelmiş geçmiş en büyük isimlerinden
 Manchester United'a transfer olduğunda ise tüm dünyaya adını duyurdu. Kırmızı Şeytanlar'da kanat oyuncusu olarak başladı, ancak kısa sürede bir gol makinesine dönüştü. Onun o dönemdeki `ronaldo kariyer sezonları` gerçekten unutulmazdı.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Manchester United'a transfer olduğunda ise tüm dünyaya adını duyurdu. Kırm
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Oynadığı her maçta bir şeyler yaratmaya çalışır, gol atmak için elinden geleni yapardı. İngiltere'deki ilk dönemi, onun bir süperstara dönüşmesinin ilk adımlarıydı. Onun için hiçbir şey imkansız değildi.
@@ -62,6 +66,7 @@ Oynadığı her maçta bir şeyler yaratmaya çalışır, gol atmak için elinde
 Ronaldo'nun Real Madrid'e transferi, futbol tarihinin en büyük olaylarından biriydi. Burada adeta bir gol makinesine dönüştü ve birçok rekoru alt üst etti. Real Madrid formasıyla her sezon inanılmaz gol sayılarına ulaştı.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Ronaldo'nun Real Madrid'e transferi, futbol tarihinin en büyük olaylarından b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Bu dönem, kesinlikle `ronaldo zirve yılları` olarak kabul edilir. Ligde, Şampiyonlar Ligi'nde ve tüm kupalarda gol yağmuruna devam etti. Gol atmak onun için adeta nefes almak gibiydi.

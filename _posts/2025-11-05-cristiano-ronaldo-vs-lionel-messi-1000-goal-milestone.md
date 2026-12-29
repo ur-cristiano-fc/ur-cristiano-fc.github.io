@@ -22,6 +22,7 @@ For nearly two decades, the football world has witnessed an era defined by two n
 As both players approach the final chapters of their careers, discussions have shifted from comparing awards and stats to a much bigger question: **Can either of them reach the incredible 1000-goal milestone?** This is more than a record. It is a legacy marker — a moment that could etch their names even deeper into football immortality.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ As both players approach the final chapters of their careers, discussions have s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article explores where Ronaldo and Messi currently stand in their goal-scoring journey, how their careers have evolved, and what it will take for either legend to achieve the 1000-goal landmark.
@@ -42,6 +44,7 @@ This article explores where Ronaldo and Messi currently stand in their goal-scor
 Scoring goals at the professional level is hard. Scoring **hundreds** is rare. Reaching **1000**? It is almost unreal.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Scoring goals at the professional level is hard. Scoring **hundreds** is rare. R
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Very few players in history have reached or crossed 1000 goals, and even then, many tallies include friendly games and unofficial matches. What makes Ronaldo and Messi unique is that **their goals are recorded in the most competitive leagues and international tournaments**, under the highest levels of pressure.
@@ -65,6 +69,7 @@ Reaching 1000 goals would not only be a statistical accomplishment. It would be 
 * **Relentless discipline and fitness**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -76,6 +81,7 @@ Reaching 1000 goals would not only be a statistical accomplishment. It would be 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Both Ronaldo and Messi have demonstrated these attributes throughout their careers.

@@ -21,6 +21,7 @@ specialfeature: "Wall Decoration"
 Cristiano Ronaldo debut delay has many football fans buzzing with questions. You might be wondering why the superstar isn't playing for his new team, Al Nassr, just yet. Well, a recent CR7 injury update suggests there's a bit more to the story than just the initial excitement. This news affects when will Ronaldo play his first game in the Saudi Pro League.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Cristiano Ronaldo debut delay has many football fans buzzing with questions. You
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many hoped to see Cristiano Ronaldo lead Al Nassr onto the pitch immediately. However, an unexpected CR7 setback has pushed back his highly anticipated Al Nassr debut. It's not just a simple knock or bruise that's keeping him sidelined.
@@ -41,6 +43,7 @@ You might have heard whispers about a ban, and that's part of the puzzle. We'll 
 ## The Unfortunate CR7 Setback: More Than Just a Knock
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might have heard whispers about a ban, and that's part of the puzzle. We'll 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The news about Cristiano Ronaldo's Al Nassr debut delay has surprised many. Fans were ready to see him light up the Saudi Pro League right away. However, an important CR7 injury update, combined with other factors, means we have to wait. This situation is a big topic in football news right now.
@@ -61,6 +65,7 @@ The actual Cristiano Ronaldo injury isn't a fresh one from training. It relates 
 This means you won't see him on the field for a couple of games. It's a frustrating start for both the player and his new club. Everyone is keen to know when will Ronaldo play.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This means you won't see him on the field for a couple of games. It's a frustrat
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### What Kind of Cristiano Ronaldo Injury Are We Talking About?

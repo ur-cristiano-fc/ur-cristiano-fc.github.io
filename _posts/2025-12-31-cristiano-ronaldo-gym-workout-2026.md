@@ -22,6 +22,7 @@ Are you ready to unlock the secrets behind Cristiano Ronaldo's incredible physiq
 This isn't just a workout plan; it's a blueprint for peak performance. We're breaking down his projected full week schedule. You'll learn how to build muscle, boost endurance, and maintain a body that defies age.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This isn't just a workout plan; it's a blueprint for peak performance. We're bre
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Unveiling the Cristiano Ronaldo Gym Workout 2026: Your Path to Elite Fitness
@@ -42,6 +44,7 @@ Cristiano Ronaldo is known worldwide not just for his amazing football skills, b
 Many wonder how he keeps himself in such peak condition year after year. It's not just about luck; it's about a smart, consistent, and intense workout routine. Today, we're looking ahead to 2026, imagining the kind of cutting-edge training that will keep him on top.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Many wonder how he keeps himself in such peak condition year after year. It's no
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just about lifting heavy weights. It's a carefully balanced approach to strength, speed, flexibility, and recovery. You will find out the exact exercises, sets, and reps that make up his legendary training. Prepare to transform your own fitness journey with this detailed guide.
@@ -62,6 +66,7 @@ This isn't just about lifting heavy weights. It's a carefully balanced approach 
 Training like Cristiano Ronaldo means aiming for overall athleticism, not just one type of fitness. You will develop strength that helps in daily activities and sports. Your endurance will improve, allowing you to sustain effort for longer periods.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Training like Cristiano Ronaldo means aiming for overall athleticism, not just o
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You'll also boost your speed and agility, making you quicker and more reactive. Following a structured plan like his helps you stay motivated. It provides clear goals and a path to achieving them.

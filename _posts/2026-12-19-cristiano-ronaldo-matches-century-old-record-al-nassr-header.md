@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 Have you ever wondered if your favorite sports star can keep breaking records forever? Well, the amazing Cristiano Ronaldo has just done something that has not happened in one hundred years! You are about to learn all about this incredible moment in soccer history. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Have you ever wondered if your favorite sports star can keep breaking records fo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When you watch the **Cristiano Ronaldo header record**, you realize just how special this player is. He recently scored a fantastic goal using his head while playing for his team. This wasn't just any regular goal because this **Cristiano Ronaldo Al Nassr header** tied a very old and famous world record.
@@ -41,6 +43,7 @@ When you watch the **Cristiano Ronaldo header record**, you realize just how spe
 You might be asking why everyone is talking so much about this specific jump and header. The answer is simple because it matches a legendary milestone set way back in the past. This **historic goal** proves that age is just a number for the famous star.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might be asking why everyone is talking so much about this specific jump and
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 As you follow the **Saudi Pro League**, you get to see some of the best players in the world. But nobody shines quite as brightly as the number seven. Every time he steps onto the pitch, you know something magical is about to happen.
@@ -61,6 +65,7 @@ As you follow the **Saudi Pro League**, you get to see some of the best players 
 Let us take a quick look back in time to understand the magnitude of this achievement. You are probably curious about who held this amazing record before our modern-day hero. The man in question was a legendary Scottish striker named Jimmy McGrory.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Let us take a quick look back in time to understand the magnitude of this achiev
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 If you study football history, you will find that McGrory was a master of scoring goals with his head. For nearly a hundred years, nobody could catch up to his amazing numbers. But now, the **Cristiano Ronaldo Jimmy McGrory record** comparison is all over the news.

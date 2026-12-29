@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 When the Champions League anthem rings out, and the pressure is at its peak, one player often stands head and shoulders above the rest: Cristiano Ronaldo. You might know him as CR7, and he truly is the King of the UCL quarter-finals. These are the games where only the best teams remain, battling for a spot in the semi-finals.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ When the Champions League anthem rings out, and the pressure is at its peak, one
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo has a special connection with these high-stakes matches. He consistently delivers incredible performances that often decide who moves forward in the tournament. His ability to rise to the occasion makes him a true legend of the competition.
@@ -41,6 +43,7 @@ We're going to dive deep into why **Cristiano Ronaldo Champions League quarter-f
 ## What Makes a Quarter-Final King?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ We're going to dive deep into why **Cristiano Ronaldo Champions League quarter-f
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The Champions League quarter-finals are not just any football matches. They are intense battles where teams have already proven they are among Europe's elite. Only eight clubs make it this far, and the stakes are incredibly high.
@@ -61,6 +65,7 @@ For a player to shine consistently in these games, they need immense skill, ment
 Cristiano Ronaldo possesses all these qualities and more. He doesn't just participate in these games; he takes them over, time and time again.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo possesses all these qualities and more. He doesn't just partic
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Goals Galore: Cristiano Ronaldo's Scoring Spree

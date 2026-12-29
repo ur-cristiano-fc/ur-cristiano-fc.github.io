@@ -21,6 +21,7 @@ CR7's Global Shirt Power!
 Imagine your favorite superhero joining a new team; suddenly, everyone wants to wear their costume. That's exactly what happened when the legendary Cristiano Ronaldo, known as CR7, joined the football club Al-Nassr in Saudi Arabia. His arrival didn't just change the team on the field; it supercharged **Cristiano Ronaldo shirt sales** and launched Al-Nassr into a whole new league of global popularity.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine your favorite superhero joining a new team; suddenly, everyone wants to 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This amazing move saw Al-Nassr, a team many people outside Saudi Arabia hadn't heard much about, suddenly become a household name. You might be surprised to learn how quickly they climbed the global rankings for selling football jerseys. It's a true testament to the incredible **CR7 influence** and his worldwide fan base.
@@ -41,6 +43,7 @@ This amazing move saw Al-Nassr, a team many people outside Saudi Arabia hadn't h
 When Cristiano Ronaldo joined Al-Nassr, it was like a giant spotlight suddenly shone on the club. Before his arrival, Al-Nassr was a respected club in Saudi Arabia, but not a global giant. Overnight, millions of football fans around the world suddenly knew their name and wanted to know more about them.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ When Cristiano Ronaldo joined Al-Nassr, it was like a giant spotlight suddenly s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This change wasn't just about watching games; it was about wanting a piece of the action. The demand for **Ronaldo merchandise**, especially his iconic number 7 shirt, went through the roof. Stores couldn't keep enough jerseys in stock, showing just how powerful one player's star power can be.
@@ -61,6 +65,7 @@ You can see the immediate impact in the long lines at official club stores and t
 ### The Spark that Ignited Al-Nassr Global Sales
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You can see the immediate impact in the long lines at official club stores and t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is more than just a football player; he's a global brand. His move to Al-Nassr wasn't just a transfer; it was a huge marketing event for the club and the entire Saudi Pro League. This instantly boosted **Al-Nassr global sales** of everything from shirts to scarves.

@@ -21,6 +21,7 @@ CR7 makes World Cup history! You just saw something truly amazing happen on the 
 This incredible achievement makes him a true **football legend**. It's a **historic moment** that everyone will remember for a very long time. Let's dive into this amazing story and understand why this **Cristiano Ronaldo World Cup goal** is so special.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This incredible achievement makes him a true **football legend**. It's a **histo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Historic World Cup Goal: A Moment to Remember
@@ -41,6 +43,7 @@ Imagine the excitement in the stadium, with fans cheering loudly. The **Portugal
 He stepped up for a penalty kick, a moment of huge pressure. With his powerful kick, the ball flew into the net, and the crowd erupted! This was the **Cristiano Ronaldo World Cup goal** that broke a huge **World Cup record**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He stepped up for a penalty kick, a moment of huge pressure. With his powerful k
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It wasn't just any goal; it was a **tournament goal** that marked history. You could feel the energy as he celebrated, showing his famous 'Siuuu' celebration. This moment was truly electric for everyone watching the **Portugal national team**.
@@ -61,6 +65,7 @@ The goal was scored against Ghana in the 2022 **FIFA World Cup** in Qatar. It sh
 This goal added another amazing chapter to his story as a **football legend**. It wasn't just a point for the **Portugal national team**, but a giant step for the sport itself. You can even rewatch the goal on the official FIFA website to feel the excitement again.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This goal added another amazing chapter to his story as a **football legend**. I
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Understanding the CR7 World Cup Record

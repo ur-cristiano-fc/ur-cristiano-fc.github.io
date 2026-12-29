@@ -23,6 +23,7 @@ Cristiano Ronaldo’s homes are a dazzling reflection of his success, taste, and
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo’s homes are a dazzling reflection of his success, taste, and
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In this article, we dive deep into the football legend’s multi-million dollar real estate empire, taking you through every grand staircase, private gym, infinity pool, and breathtaking view. Whether you’ve searched for *"Ronaldo house"* or *"Cristiano Ronaldo mansion"*, this guide brings you closer to the glamorous world CR7 calls home.
@@ -43,6 +45,7 @@ In this article, we dive deep into the football legend’s multi-million dollar 
 Cristiano Ronaldo isn’t just a superstar on the field — he’s a master of building an empire off it too. Worth over $500 million, Ronaldo has carefully invested in a collection of **jaw-dropping homes** across Europe and the Middle East. Each property mirrors a different part of his life — from the bachelor pads of his early fame to the sprawling family estates of today.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ Cristiano Ronaldo isn’t just a superstar on the field — he’s a master of b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let's step into the world of **Cristiano Ronaldo’s luxury lifestyle** — one mansion, villa, and penthouse at a time.
@@ -63,6 +67,7 @@ Let's step into the world of **Cristiano Ronaldo’s luxury lifestyle** — one 
 ### Ronaldo’s Childhood Home
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Let's step into the world of **Cristiano Ronaldo’s luxury lifestyle** — one 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Before the glamour and goals, Cristiano Ronaldo grew up in **humble beginnings** in **Santo António**, a neighborhood of Funchal, Madeira.

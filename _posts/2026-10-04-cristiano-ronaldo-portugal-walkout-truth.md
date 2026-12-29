@@ -21,6 +21,7 @@ CR7 to reveal all!
 Cristiano Ronaldo, often called CR7, is one of the most famous football players in the whole wide world. Imagine your favorite superhero, someone super strong and super fast, suddenly making big news that confuses everyone. Well, that's a bit like what happened with `Cristiano Ronaldo Portugal` during a very important football tournament called the World Cup. People started talking about a `Cristiano Ronaldo Portugal walkout`, and it became a huge mystery.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Cristiano Ronaldo, often called CR7, is one of the most famous football players 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might have heard whispers, or maybe you saw headlines, but something big happened that made everyone wonder if CR7 was truly upset with his team. These talks led to a big `CR7 controversy` that everyone in `football news` was talking about. Now, the amazing thing is, we're being told that "the truth is coming soon!" Get ready to find out what really went on behind the scenes with Portugal's biggest star.
@@ -41,6 +43,7 @@ You might have heard whispers, or maybe you saw headlines, but something big hap
 Cristiano Ronaldo is not just a football player; he is a legend, a superstar known by almost everyone on Earth. He plays football with incredible skill, scoring goals that seem impossible and winning trophies for every team he's played on. For the `Portugal national team`, he's like their captain, their biggest goal-scorer, and their shining light.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo is not just a football player; he is a legend, a superstar kno
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He has led Portugal to amazing victories, like winning the Euro 2016 tournament, which was a dream come true for their country. When he steps onto the field, everyone watches because he can change the game in an instant. He is truly special, and that's why any `CR7 controversy` or `Cristiano Ronaldo Portugal walkout` rumor makes people sit up and pay attention. He means so much to `Portugal national team news` and to all his fans around the world.
@@ -61,6 +65,7 @@ Ronaldo has broken so many records that it's hard to count them all. He's scored
 He has been a symbol of pride and success for Portugal for many, many years. His jersey, with the number 7, is worn by kids and adults everywhere. This strong connection means that anything affecting `Cristiano Ronaldo Portugal` becomes a national discussion. The thought of a `national team exit` for him is something that makes many fans very sad.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He has been a symbol of pride and success for Portugal for many, many years. His
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Big Game Drama: What Really Happened?

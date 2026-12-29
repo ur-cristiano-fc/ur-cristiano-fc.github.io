@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 You're here because you love football and you love goals. You want to know if Cristiano Ronaldo, the legendary goal-scorer, will still be netting them in 2026. This article imagines what `ronaldo total goals in 2026` might look like. We're going to dive into a fun, hypothetical look at his amazing potential.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ You're here because you love football and you love goals. You want to know if Cr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 We’ll explore `how many goals has ronaldo scored in 2026` across all his teams. Get ready for a match-by-match breakdown, even though these are future predictions. It's exciting to think about what this football icon could still achieve!
@@ -42,6 +44,7 @@ We’ll explore `how many goals has ronaldo scored in 2026` across all his teams
 Imagine Ronaldo still playing for Al Nassr in 2026, leading the line with his incredible drive. His presence would continue to electrify the Saudi Pro League and Asian competitions. Let's dream up some scenarios for his `ronaldo al nassr goals list`. We’ll see how `ronaldo goals 2026 by competition` might stack up for his club.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Imagine Ronaldo still playing for Al Nassr in 2026, leading the line with his in
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Saudi Pro League Goals in 2026
@@ -62,6 +66,7 @@ The Saudi Pro League in 2026 would likely be as competitive as ever. Ronaldo, ev
 **Match 1: Al Nassr vs. Al Ettifaq (January 19, 2026)**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ The Saudi Pro League in 2026 would likely be as competitive as ever. Ronaldo, ev
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 *   **Goal 1:** Ronaldo opens his 2026 account with a powerful header from a corner kick in the 25th minute. He perfectly times his jump, guiding the ball into the top corner. The crowd erupts, celebrating the first of `ronaldo total goals in 2026`. It's a classic Ronaldo finish, showing his aerial dominance.

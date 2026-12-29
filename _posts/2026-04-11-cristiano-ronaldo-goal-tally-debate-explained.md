@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 CR7's Goal Count Mystery! You might wonder, how many goals has Cristiano Ronaldo really scored? It's a question that sparks a lot of talk among football fans and experts. Today, we're diving deep into the exciting debate around Cristiano Ronaldo goal tally.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's Goal Count Mystery! You might wonder, how many goals has Cristiano Ronaldo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 We will explore why some say he has 967 goals, while others claim 961. Get ready to understand the incredible journey behind Cristiano Ronaldo total goals. You'll learn all about this fascinating football debate.
@@ -41,6 +43,7 @@ We will explore why some say he has 967 goals, while others claim 961. Get ready
 Counting goals for a player like Cristiano Ronaldo can be surprisingly complex. Different sources sometimes count goals in different ways. This leads to the big question about his exact CR7 goal record. You might find varying numbers when you search online.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Counting goals for a player like Cristiano Ronaldo can be surprisingly complex. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This confusion often comes from how "official" a match is considered. Some tallies include all senior games, even friendlies or B-team appearances. Other counts focus only on the most competitive matches.
@@ -61,6 +65,7 @@ This confusion often comes from how "official" a match is considered. Some talli
 Let's look at the two main numbers that spark this exciting debate. You often hear about "Ronaldo 967 goals" or "Ronaldo 961 goals." Both represent an incredible achievement, but the difference lies in specific game inclusions.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Let's look at the two main numbers that spark this exciting debate. You often he
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Understanding these numbers helps us grasp the full picture of Cristiano Ronaldo career stats. It's a key part of the explained Ronaldo goal count. Let's break down what each number usually means.

@@ -21,6 +21,7 @@ CR7 breaks the curse! You might have heard the big news floating around every ma
 If you love watching soccer, you know how hard it is to win championships. You are about to discover how your favorite player changed history.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ If you love watching soccer, you know how hard it is to win championships. You a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Journey to Victory
@@ -41,6 +43,7 @@ For a long time, people said the star player could not win a major tournament wi
 You probably felt sad watching those near-misses in the past. But everything changed during the recent **Cristiano Ronaldo Saudi Super Cup** showdown.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You probably felt sad watching those near-misses in the past. But everything cha
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why This Match Was Different
@@ -61,6 +65,7 @@ The pressure was higher than ever before for everyone on the pitch. Fans filled 
 You could feel the electricity through your TV screen. The **Al Nassr match** was not just any ordinary game on the calendar.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You could feel the electricity through your TV screen. The **Al Nassr match** wa
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 > "Champions never quit when things get tough." 

@@ -22,6 +22,7 @@ Cristiano Ronaldo has finally opened up about his true feelings toward Lionel Me
 In this post, we explore what he said, the reactions from fans and media, and what this moment means for football history.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ In this post, we explore what he said, the reactions from fans and media, and wh
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -42,6 +44,7 @@ In this post, we explore what he said, the reactions from fans and media, and wh
 The rivalry between **Cristiano Ronaldo** and **Lionel Messi** has defined modern football. For nearly two decades, these two icons have dominated the sport, breaking records, winning Ballon d’Ors, and inspiring millions of fans around the globe. While competition between them has always been fierce, mutual respect has also been evident — and Ronaldo’s recent confession confirms that.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ The rivalry between **Cristiano Ronaldo** and **Lionel Messi** has defined moder
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In an exclusive interview, Ronaldo shared his admiration for Messi in a way that few expected. His comments not only revealed a softer side of the Portuguese star but also reminded fans that their rivalry is rooted in mutual excellence rather than animosity.
@@ -62,6 +66,7 @@ In an exclusive interview, Ronaldo shared his admiration for Messi in a way that
 ## What Cristiano Ronaldo Said About Messi
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ In an exclusive interview, Ronaldo shared his admiration for Messi in a way that
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In his latest media appearance, Cristiano Ronaldo spoke candidly about his long-time rival, Lionel Messi. When asked about the GOAT debate, Ronaldo responded:

@@ -21,6 +21,7 @@ Ronaldo conquers Saudi Pro League! You've heard the incredible news, right? Supe
 This is a huge moment for him, for Al-Nassr, and for football fans everywhere. Let's dive into this amazing journey and see how CR7 made history. You're in for an exciting ride!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This is a huge moment for him, for Al-Nassr, and for football fans everywhere. L
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Dream Begins: Ronaldo Arrives in Saudi Arabia
@@ -41,6 +43,7 @@ Can you believe it? One of the greatest footballers ever came to play in the Mid
 He came with a big mission: to help Al-Nassr become the **Pro League winner**. Many wondered if he could do it. It was a new challenge in a new country.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He came with a big mission: to help Al-Nassr become the **Pro League winner**. M
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His arrival instantly made the **Saudi Arabian football** scene famous worldwide. People who never watched the league suddenly tuned in. You could feel the excitement building up.
@@ -61,6 +65,7 @@ His arrival instantly made the **Saudi Arabian football** scene famous worldwide
 Ronaldo wanted a new adventure, a fresh challenge in his amazing career. Joining Al-Nassr offered him just that. He aimed to inspire and elevate the sport in the region.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Ronaldo wanted a new adventure, a fresh challenge in his amazing career. Joining
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He wasn't just there to play; he was there to make a difference. His leadership and winning mentality were key. You could see his determination from day one.

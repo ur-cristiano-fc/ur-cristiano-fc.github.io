@@ -21,6 +21,7 @@ Unbelievable CR7 World Cup record! Get ready to be amazed by a truly shocking fo
 This incredible sporting achievement has truly left the world in awe. You're about to discover the amazing truth behind this legendary footballer's latest player milestone. Prepare to have your mind blown by the unique Cristiano Ronaldo World Cup record.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This incredible sporting achievement has truly left the world in awe. You're abo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo: The Outrageous World Cup Record That Shocks The World
@@ -41,6 +43,7 @@ Cristiano Ronaldo is a name known by almost everyone who loves football. He is o
 His career has been filled with countless football records and sporting achievements. But one specific Cristiano Ronaldo World Cup record stands out as truly outrageous. It’s a record that shows his incredible talent, dedication, and long-lasting presence in the beautiful game.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ His career has been filled with countless football records and sporting achievem
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Never-Before-Seen Feat: Scoring in Five World Cups
@@ -61,6 +65,7 @@ So, what record did Ronaldo set that is so special? Cristiano Ronaldo became the
 This incredible feat was achieved during the Ronaldo Qatar World Cup in 2022. It cemented his place even further in the history books of football records. You might wonder why this particular Cristiano Ronaldo World Cup record is such a big deal, and we're here to explain just that.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This incredible feat was achieved during the Ronaldo Qatar World Cup in 2022. It
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Journey Through Time: Cristiano Ronaldo World Cup Appearances

@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 Al Nassr advances with CR7! You must be super excited about **Cristiano Ronaldo Al Nassr** and their amazing journey. The team did fantastic in the **AFC Champions League**. It was a huge deal for **Asian football**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Al Nassr advances with CR7! You must be super excited about **Cristiano Ronaldo 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many people around the world watched what happened. They wanted to see **Ronaldo goals** and Al Nassr succeed. You might be wondering how they got so far in the competition.
@@ -41,6 +43,7 @@ This blog will tell you all about it. Get ready to learn about Al Nassr's big ad
 ### The Start of a Grand Journey: AFC Champions League Beginnings
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This blog will tell you all about it. Get ready to learn about Al Nassr's big ad
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The AFC Champions League is a massive football competition. It brings together the best clubs from all over Asia. Winning it is a dream for any team.
@@ -61,6 +65,7 @@ For **Al Nassr**, this competition meant a chance to show their strength. They w
 You know CR7 is famous worldwide for his incredible skills. His arrival brought a lot of attention to **Asian football**. Everyone wondered how he would perform.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You know CR7 is famous worldwide for his incredible skills. His arrival brought 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Cristiano Ronaldo's Early Impact for Al Nassr

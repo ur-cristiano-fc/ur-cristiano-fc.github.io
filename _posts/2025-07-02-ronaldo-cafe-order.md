@@ -23,6 +23,7 @@ Cristiano Ronaldo is known for his unmatched discipline and strict dietary habit
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo is known for his unmatched discipline and strict dietary habit
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 what he would order at your local café? This article dives into Ronaldo’s nutritional choices, fitness-driven eating habits, and what he might select from a typical café menu—whether it’s a chain like Starbucks or a health-focused artisan coffee house. From his favorite drinks to snack alternatives, we break it all down in a simple, easy-to-understand guide.
@@ -44,6 +46,7 @@ what he would order at your local café? This article dives into Ronaldo’s nut
 Cristiano Ronaldo isn’t just admired for his football skills—his sculpted physique and longevity at the highest level are often credited to his diet. Fans, athletes, and nutritionists frequently study his food habits to learn how to fuel their own bodies. So, if Ronaldo were to walk into your favorite café, what would he order? To answer that, we need to understand how his diet is structured.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ Cristiano Ronaldo isn’t just admired for his football skills—his sculpted ph
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Foundation of Ronaldo’s Diet: Discipline and Balance
@@ -68,6 +72,7 @@ Cristiano Ronaldo’s diet is built around high performance, recovery, and lean 
 * Frequent small meals throughout the day
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -79,6 +84,7 @@ Cristiano Ronaldo’s diet is built around high performance, recovery, and lean 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He reportedly eats **six small meals a day**, spaced out every 3–4 hours to maintain energy levels.

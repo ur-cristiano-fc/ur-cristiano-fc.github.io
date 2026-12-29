@@ -21,6 +21,7 @@ specialfeature: "Jersey, Shorts"
 ### Ronaldo Jr. to Real Madrid?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Jersey, Shorts"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine a name you know, a legend you cheer for, returning to his old stomping grounds. Now imagine his son following in those enormous footsteps. That's exactly the buzz surrounding **Cristiano Ronaldo Jr Real Madrid** right now! You might have heard whispers, and let me tell you, they are exciting.
@@ -41,6 +43,7 @@ The football world is abuzz with the possibility that **Ronaldo Jr**, the son of
 ### A Football Prodigy in the Making
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The football world is abuzz with the possibility that **Ronaldo Jr**, the son of
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You've probably seen clips of **Ronaldo Jr** playing football, maybe even scoring some amazing goals. He's been impressing coaches and fans alike with his skills, showing flashes of his famous father's talent. Many call him a true **football prodigy**, even at a young age.
@@ -61,6 +65,7 @@ His journey in **youth football** has already taken him to several top clubs' yo
 ### The Road to Excellence: Real Madrid Academy
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His journey in **youth football** has already taken him to several top clubs' yo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The **Real Madrid academy**, also known as La Fábrica (The Factory), is one of the most respected **youth football** academies in the world. It’s where young talents go to learn, grow, and hopefully, one day play for the senior Real Madrid team. Think of it as a special school just for amazing young footballers.

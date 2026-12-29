@@ -22,6 +22,7 @@ The Portuguese national team has long been defined by its attacking flair, and i
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ The Portuguese national team has long been defined by its attacking flair, and i
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 # How Diogo Jota Complements Cristiano Ronaldo in Portugal’s Attack  
@@ -48,6 +50,7 @@ In this blog, we will cover:
 - What this means for Portugal’s future tournaments.  
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -59,6 +62,7 @@ In this blog, we will cover:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -68,6 +72,7 @@ In this blog, we will cover:
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -79,6 +84,7 @@ In this blog, we will cover:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 

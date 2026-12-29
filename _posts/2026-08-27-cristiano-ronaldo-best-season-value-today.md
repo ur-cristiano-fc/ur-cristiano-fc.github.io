@@ -21,6 +21,7 @@ It's super fun to look back at the **cristiano ronaldo prime** years and imagine
 ## Finding Cristiano Ronaldo's Best Season: A Hunt for Gold
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ It's super fun to look back at the **cristiano ronaldo prime** years and imagine
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When we talk about **cr7 best season**, it's like trying to pick your favorite candy from a huge shop. Cristiano Ronaldo has had so many brilliant years where he scored tons of goals and won big trophies. He's been a **champions league winner** multiple times, which is super impressive. You might think of his early days at Manchester United, or his incredible nine years at Real Madrid.
@@ -41,6 +43,7 @@ Many fans agree that his time at Real Madrid truly showed **cristiano ronaldo pe
 Let's look at a few seasons that stand out as possible contenders for his very best. This helps us understand his potential **cristiano ronaldo best season value**. We need to consider both individual awards, like the **golden boot**, and team achievements. It's about how much he influenced the game and won trophies for his team.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Let's look at a few seasons that stand out as possible contenders for his very b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Contenders for CR7's Peak Performance
@@ -61,6 +65,7 @@ One amazing season was 2011-2012, where he scored 60 goals in all competitions f
 Then there's the 2013-2014 season, which was truly special. Ronaldo scored 51 goals and helped Real Madrid win their tenth Champions League trophy, "La Decima." This was a huge moment for the club and for him personally. He also won the Ballon d'Or award that year, showing he was the best player in the world.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Then there's the 2013-2014 season, which was truly special. Ronaldo scored 51 go
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Another unbelievable year was 2014-2015, where he bagged an astonishing 61 goals in all competitions. This included 48 goals in La Liga, which earned him yet another **golden boot**. Even though Real Madrid didn't win the Champions League that year, his individual performance was out of this world. You could argue this was his absolute **cristiano ronaldo prime** in terms of pure goal-scoring.

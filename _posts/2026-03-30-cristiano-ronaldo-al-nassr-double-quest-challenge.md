@@ -21,6 +21,7 @@ specialfeature: "Wall Decoration"
 Get ready, football fans! CR7's ultimate double test is here, and it’s going to be an epic ride. Cristiano Ronaldo, the football superstar, is facing one of the biggest challenges of his amazing career. He’s leading Al-Nassr on a mission to win two major trophies, something truly special for the club. This is the **Cristiano Ronaldo Al-Nassr challenge** everyone is talking about!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Get ready, football fans! CR7's ultimate double test is here, and it’s going t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Al-Nassr wants to make history by winning both the Saudi Pro League and the King's Cup. This amazing feat, known as the **Al-Nassr historic double**, would be a huge achievement. You'll see if Ronaldo can guide his team to glory in what many call his **Ronaldo ultimate test**. It's more than just football; it's about making a mark in the history books.
@@ -41,6 +43,7 @@ Al-Nassr wants to make history by winning both the Saudi Pro League and the King
 Al-Nassr is dreaming big this season, aiming for a fantastic achievement. They want to win two major titles in one year, which would be an incredible **Al-Nassr historic double**. This means winning the top league and the main cup competition. It’s a very tough thing for any team to do!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Al-Nassr is dreaming big this season, aiming for a fantastic achievement. They w
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### What is the "Historic Double"?
@@ -61,6 +65,7 @@ The "historic double" means winning two specific big competitions in the same se
 This double quest requires amazing teamwork, skill, and a bit of luck too. Every single match counts, and there's no room for mistakes. It's a true **team challenge** that pushes everyone to their very best.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This double quest requires amazing teamwork, skill, and a bit of luck too. Every
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### Why is this Ronaldo's Ultimate Test?

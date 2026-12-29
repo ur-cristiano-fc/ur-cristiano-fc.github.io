@@ -24,6 +24,7 @@ Cristiano Ronaldo Jr., the son of football legend Cristiano Ronaldo, recently ma
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -35,6 +36,7 @@ Cristiano Ronaldo Jr., the son of football legend Cristiano Ronaldo, recently ma
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 From his early footballing journey to his father’s global influence, this story captures the evolving life of a young athlete already living under the world’s gaze.
@@ -44,6 +46,7 @@ From his early footballing journey to his father’s global influence, this stor
 ## The Headline Moment: Cristiano Ronaldo Jr. Gets His First Car
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ From his early footballing journey to his father’s global influence, this stor
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The world’s attention turned once again to the Ronaldo family when news surfaced that **Cristiano Ronaldo Jr.**, aged 15, had received his first car — a **Lamborghini Urus**, one of the most luxurious and high-performance SUVs in the world. The story quickly went viral across sports and entertainment media, sparking admiration, curiosity, and plenty of social media discussion.
@@ -64,6 +68,7 @@ While the idea of a 15-year-old owning a car might seem premature in some countr
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -75,6 +80,7 @@ While the idea of a 15-year-old owning a car might seem premature in some countr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Lamborghini Urus: A Symbol of Power and Prestige

@@ -21,6 +21,7 @@ The football world stopped when Cristiano Ronaldo made a very emotional confessi
 This isn't just any player talking about slowing down. This is Cristiano Ronaldo, a true football legend. His words came during a deeply Ronaldo emotional interview. It was a moment that felt incredibly real and honest.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This isn't just any player talking about slowing down. This is Cristiano Ronaldo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Heartfelt Confession: What Ronaldo Said
@@ -41,6 +43,7 @@ During a very open chat, Cristiano Ronaldo spoke about his future in football. H
 He spoke about how much he still loves the game. You could tell that this decision, or even just thinking about it, is tough for him. It's a natural part of being a top athlete, but it's never easy. The idea of CR7 last season for him is becoming more real with each passing day.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He spoke about how much he still loves the game. You could tell that this decisi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Unpacking the "Near" Part
@@ -61,6 +65,7 @@ When Ronaldo says "near," he doesn't mean tomorrow or even next month. It means 
 For someone who has pushed boundaries his whole life, admitting this is a huge step. It shows a level of acceptance and reflection. You might be wondering what his exact Ronaldo career future looks like. This confession is just the beginning of understanding that.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ For someone who has pushed boundaries his whole life, admitting this is a huge s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why This News Rocks the Football World

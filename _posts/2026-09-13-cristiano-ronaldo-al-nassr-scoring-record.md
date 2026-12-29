@@ -21,6 +21,7 @@ CR7's Al Nassr makes history! Get ready to cheer for a truly amazing moment in s
 ### A New Chapter in Football History
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's Al Nassr makes history! Get ready to cheer for a truly amazing moment in s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Did you know that teams can keep scoring in many games in a row? This is called a scoring streak, and it's very hard to do. Al Nassr, with the incredible Cristiano Ronaldo, has just set an amazing new benchmark. This **historic achievement** makes them stand out in **football history**. It's a moment fans will remember for a very long time.
@@ -41,6 +43,7 @@ This special **Al Nassr record** shows how great the team is. It also highlights
 ### What is This Amazing Scoring Record?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This special **Al Nassr record** shows how great the team is. It also highlights
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 So, what exactly did Al Nassr and Ronaldo achieve? They managed to score at least one goal in a truly impressive number of games. This continuous goal-scoring run is what makes it a new **Al Nassr scoring streak record**. It proves they are a team that just loves to find the back of the net.
@@ -61,6 +65,7 @@ This isn't just a club record; it's a huge deal in the wider world of football. 
 It takes a lot of skill, teamwork, and determination to achieve something like this. Every player on the pitch contributed to this fantastic run. They all worked together to make sure the ball found its way into the goal.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ It takes a lot of skill, teamwork, and determination to achieve something like t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Man Who Leads the Way: Cristiano Ronaldo

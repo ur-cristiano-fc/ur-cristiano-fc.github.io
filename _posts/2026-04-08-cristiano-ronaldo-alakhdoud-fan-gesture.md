@@ -21,6 +21,7 @@ Fans stun CR7! Imagine being one of the greatest football players ever, a legend
 Al-Akhdoud fans delivered an unforgettable gesture that stunned the superstar. This moment is now a big part of `Saudi Pro League news`. It showed a beautiful side of `football fan gestures`.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Al-Akhdoud fans delivered an unforgettable gesture that stunned the superstar. T
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo Stunned by an Unforgettable Gesture
@@ -41,6 +43,7 @@ During a recent match, Cristiano Ronaldo found himself caught off guard. It wasn
 The `Al-Akhdoud supporters` had something truly special planned. Their actions created a `Ronaldo speechless moment` that quickly went viral. It was a clear sign of deep `Cristiano Ronaldo appreciation`.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The `Al-Akhdoud supporters` had something truly special planned. Their actions c
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### What Did Al-Akhdoud Fans Do to Ronaldo?
@@ -61,6 +65,7 @@ You're probably eager to know the details of this amazing event. The `Al-Akhdoud
 It featured a powerful image of Ronaldo from his past. The crowd erupted in cheers as they displayed this incredible sight. This `Cristiano Ronaldo Al-Akhdoud gesture` truly melted hearts.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ It featured a powerful image of Ronaldo from his past. The crowd erupted in chee
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Power of Ronaldo Unexpected Fan Appreciation

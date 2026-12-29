@@ -22,6 +22,7 @@ Cristiano Ronaldo allegations refer to the legal dispute involving Kathryn Mayor
 The case has involved media outlets such as Der Spiegel, discussions about a reported **$375,000 settlement**, questions about a possible **NDA**, and ongoing public debate across platforms including Reddit. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ The case has involved media outlets such as Der Spiegel, discussions about a rep
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 While criminal charges were not filed due to insufficient evidence, civil proceedings and media coverage continue to shape public perception.
@@ -60,6 +62,7 @@ While criminal charges were not filed due to insufficient evidence, civil procee
 18. External Links
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -71,6 +74,7 @@ While criminal charges were not filed due to insufficient evidence, civil procee
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -81,6 +85,7 @@ The topic of **Cristiano Ronaldo allegations** has remained a global point of di
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -92,6 +97,7 @@ The topic of **Cristiano Ronaldo allegations** has remained a global point of di
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## 2. Background of the Allegations

@@ -23,6 +23,7 @@ The **Pestana CR7 Lisboa** is more than just a hotel—it’s a lifestyle experi
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ The **Pestana CR7 Lisboa** is more than just a hotel—it’s a lifestyle experi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In this detailed guide, we’ll explore everything about Pestana CR7 Lisboa—from its rooms and suites to dining, amenities, prices, and why it’s become a must-visit destination for fans of **CR7** and global travelers alike.  
@@ -44,6 +46,7 @@ In this detailed guide, we’ll explore everything about Pestana CR7 Lisboa—fr
 When travelers search for **Lisbon hotels**, one name consistently stands out—**Pestana CR7 Lisboa**, a collaboration between Portugal’s most famous footballer Cristiano Ronaldo and the Pestana Hotel Group. More than just a luxury hotel, it’s a reflection of Ronaldo’s passion for design, fitness, and lifestyle.  
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ When travelers search for **Lisbon hotels**, one name consistently stands out—
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 For fans of **CR7**, staying here feels like stepping into Ronaldo’s world, while for regular travelers, it’s an affordable yet chic option that rivals Lisbon’s best boutique hotels.  
@@ -70,6 +74,7 @@ In this article, we’ll cover:
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -81,6 +86,7 @@ In this article, we’ll cover:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Concept Behind Pestana CR7 Lisboa  

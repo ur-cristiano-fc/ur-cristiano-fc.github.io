@@ -23,6 +23,7 @@ Cristiano Ronaldo’s relentless pursuit of excellence extends far beyond the fo
 Does Cristiano Ronaldo really sleep in shifts? How does his sleep routine contribute to his longevity and elite performance at 40? 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Does Cristiano Ronaldo really sleep in shifts? How does his sleep routine contri
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -43,6 +45,7 @@ This article explores the facts and myths surrounding Ronaldo’s sleep habits, 
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ This article explores the facts and myths surrounding Ronaldo’s sleep habits, 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Foundation: Why Sleep Matters for Elite Athletes
@@ -63,6 +67,7 @@ This article explores the facts and myths surrounding Ronaldo’s sleep habits, 
 Sleep is not just rest; it’s a critical phase for muscle repair, hormone regulation, and mental recovery. For professional athletes, quality sleep can be the difference between peak performance and injury. Cristiano Ronaldo has long recognized this, making sleep a cornerstone of his training and recovery strategy.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Sleep is not just rest; it’s a critical phase for muscle repair, hormone regul
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Ronaldo’s View: “Sleep Is My Most Important Tool”

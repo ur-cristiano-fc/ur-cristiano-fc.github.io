@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 CR7's World Cup legacy is already immense, etched into the history books as one of football's greatest. You've witnessed him dazzle, score incredible goals, and lead his nation with unparalleled passion. Now, as the iconic forward prepares for what is likely his last dance on the grandest stage of them all, the excitement is palpable.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's World Cup legacy is already immense, etched into the history books as one 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This might be your final chance to see Cristiano Ronaldo chase glory in the FIFA World Cup. He's not just there to participate; he's on a focused mission, a final quest to further cement his place among football legends by breaking more Cristiano Ronaldo World Cup records. Prepare yourself for a thrilling journey as we explore five significant World Cup milestones that await the Portuguese maestro.
@@ -41,6 +43,7 @@ This might be your final chance to see Cristiano Ronaldo chase glory in the FIFA
 Imagine being at the pinnacle of your sport for two decades, defying age and expectations. That's the story of Cristiano Ronaldo, a name synonymous with excellence and relentless pursuit of success. His upcoming appearance marks what many believe will be CR7's last World Cup, making every moment he plays a piece of living history.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine being at the pinnacle of your sport for two decades, defying age and exp
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The entire football world is watching, eager to see if Ronaldo stats will climb even higher. This isn't just about personal glory; it's about pushing the boundaries of what's possible for athletes in their late thirties. Portugal World Cup chances often rise and fall with his form, making his quest even more compelling.
@@ -61,6 +65,7 @@ The entire football world is watching, eager to see if Ronaldo stats will climb 
 Cristiano Ronaldo's World Cup journey began way back in 2006, and he has consistently delivered unforgettable moments. From his powerful free-kicks to his dramatic headers, Ronaldo World Cup goals have thrilled millions. But there are still some incredible Ronaldo football records within his reach.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo's World Cup journey began way back in 2006, and he has consist
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let's dive into the five major World Cup records that Cristiano Ronaldo could potentially break or significantly impact in his final global tournament. Each of these achievements would further solidify his status as one of the greatest football legends of all time.

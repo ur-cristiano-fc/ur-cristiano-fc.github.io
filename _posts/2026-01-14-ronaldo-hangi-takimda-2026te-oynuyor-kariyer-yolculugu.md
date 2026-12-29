@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 ### Giriş: Futbol Efsanesinin Geleceği
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Kariyeriyle adından sıkça söz ettiren Cristiano Ronaldo, dünya futbolunun yaşayan en büyük efsanelerinden biridir. Milyonlarca futbolseverin aklındaki soru şu: Ronaldo hangi takımda 2026’te oynuyor olacak? Bu sorunun cevabı henüz kesin olmasa da, onun muhteşem kariyer yolculuğuna ve olası gelecek senaryolarına birlikte göz atacağız. Bu yazımızda, ronaldo 2026 takımı ve kariyer geçmişi hakkında tüm merak ettiklerinizi bulacaksınız.
@@ -42,6 +44,7 @@ Ronaldo'nun sahada gösterdiği performans ve bitmek bilmeyen enerjisi, her zama
 ### Ronaldo'nun Son Transferi ve Mevcut Durumu
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Ronaldo'nun sahada gösterdiği performans ve bitmek bilmeyen enerjisi, her zama
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo, son transferi ile tüm dünyayı şaşırtmıştı. Portekizli yıldız, 2023 yılının başında Avrupa'dan ayrılarak Suudi Arabistan takımlarından Al-Nassr'a imza attı. Bu transfer, futbol dünyasında büyük yankı uyandırdı ve birçok tartışmayı beraberinde getirdi.
@@ -62,6 +66,7 @@ Cristiano Ronaldo, son transferi ile tüm dünyayı şaşırtmıştı. Portekizl
 Al-Nassr'da yüksek maaşla oynayan Ronaldo, takımına önemli katkılar sağlamaya devam ediyor. Suudi Arabistan liginde gol krallığı için yarışıyor ve takımının başarısı için mücadele ediyor. Bu transfer, onun için yeni bir meydan okuma anlamına geliyor, tıpkı kariyerinin önceki dönemlerinde olduğu gibi.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Al-Nassr'da yüksek maaşla oynayan Ronaldo, takımına önemli katkılar sağla
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo, Asya Şampiyonlar Ligi gibi turnuvalarda da boy gösteriyor. Amacı sadece gol atmak değil, aynı zamanda Suudi Arabistan futbolunun dünya çapındaki popülaritesini artırmak. Bu misyonu başarıyla yerine getirdiğini söyleyebiliriz. Onun gelişiyle ligin izlenme oranları da büyük ölçüde arttı.

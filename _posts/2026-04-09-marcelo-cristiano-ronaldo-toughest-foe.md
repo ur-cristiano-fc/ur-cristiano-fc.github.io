@@ -21,6 +21,7 @@ Marcelo picks his toughest! Get ready to dive into one of football's biggest que
 Today, we talk about `Marcelo`, the amazing left-back. He played football at the very top for many years. He played for `Real Madrid`, one of the world's biggest clubs.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Today, we talk about `Marcelo`, the amazing left-back. He played football at the
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You know `Marcelo` well from his fantastic runs down the wing. He was famous for his skill. He also loved to attack, just like a winger.
@@ -41,6 +43,7 @@ He won so many trophies with `Real Madrid`. He lifted the Champions League troph
 But `Marcelo` wasn't just about winning. He also faced the very best players. And he played alongside one of them too.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ But `Marcelo` wasn't just about winning. He also faced the very best players. An
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This makes his opinion super special. He saw both `Lionel Messi` and `Cristiano Ronaldo` up close. He knows their strengths better than almost anyone.
@@ -61,6 +65,7 @@ So, who was `Marcelo`'s toughest opponent? Was it the magic of `Lionel Messi`? O
 This is the big question everyone asks. It's the `CR7 vs Messi debate` in a new light. We're about to find out his honest answer.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This is the big question everyone asks. It's the `CR7 vs Messi debate` in a new 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 `Marcelo` has spent years on the pitch with these superstars. He's been in the heart of the `football rivalry`. He's seen it all.

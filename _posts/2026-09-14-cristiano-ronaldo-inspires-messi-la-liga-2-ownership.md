@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Imagine your favorite football hero, Lionel Messi, making big moves off the pitch. Well, it's true! The news is buzzing: Lionel Messi is now a La Liga 2 owner, acquiring a stake in a Spanish second-division club. This incredible development shows that even the greatest players are looking beyond just playing the game.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine your favorite football hero, Lionel Messi, making big moves off the pitc
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 What's really interesting here is how this decision reflects a broader trend. You might be wondering, who started this trend of football stars diving deep into sports business? Many believe Cristiano Ronaldo paved the way, and in this case, it truly seems that Messi follows CR7's lead.
@@ -41,6 +43,7 @@ What's really interesting here is how this decision reflects a broader trend. Yo
 The football world is abuzz with the fantastic news. Lionel Messi has officially ventured into La Liga 2 ownership. This isn't just a small investment; it's a significant step into the world of sports business. You can feel the excitement radiating from this groundbreaking announcement.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The football world is abuzz with the fantastic news. Lionel Messi has officially
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This move marks a new chapter in the Argentine legend's storied career. He's now adding "club owner" to his impressive resume, right alongside "seven-time Ballon d'Or winner." It’s a testament to his ambition and vision for the future.
@@ -61,6 +65,7 @@ This purchase of a La Liga 2 club shows Messi's strategic thinking. He's looking
 ### Cristiano Ronaldo: The Pioneer of Player Investment
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This purchase of a La Liga 2 club shows Messi's strategic thinking. He's looking
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Before Messi made his big splash, one player truly redefined what it meant to be a global football icon: Cristiano Ronaldo. His impact on the sports business world is undeniable and far-reaching. Ronaldo inspires Messi and countless other athletes to think big off the pitch.

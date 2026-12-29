@@ -21,6 +21,7 @@ CR7. Portugal. Legend.
 ## CR7 & Portugal FC: What's Next for the Legendary Captain?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7. Portugal. Legend.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Have you ever wondered what makes a true legend in football? We're talking about someone whose name rings across stadiums, whose goals fill highlight reels, and whose presence inspires a whole nation. For Portugal, and indeed the world, that legend is Cristiano Ronaldo, and his journey with the Portugal national team is still writing new chapters. This article will dive deep into "Cristiano Ronaldo Portugal" news, looking at his incredible past, his present dominance, and what the future might hold for "CR7 Portugal FC" and their iconic leader.
@@ -41,6 +43,7 @@ You might be asking, what's next for this incredible player as "national captain
 ## The Journey So Far: A Look Back at CR7's Legacy
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might be asking, what's next for this incredible player as "national captain
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine a young boy with a dream, a dream to play for his country and conquer the world of football. That's exactly where Cristiano Ronaldo's story with the Portugal national team began, and what a story it has been! He started as a quick winger, dazzling fans with his tricks and incredible speed.
@@ -61,6 +65,7 @@ Over the years, he transformed into one of the most prolific goal-scorers the ga
 ### From Young Talent to National Icon
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Over the years, he transformed into one of the most prolific goal-scorers the ga
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo first wore the senior Portugal national team jersey back in 2003, making his debut against Kazakhstan. From that moment, it was clear that a special talent had arrived on the international stage. He quickly became a key player, showcasing his incredible skills and determination in every match he played.

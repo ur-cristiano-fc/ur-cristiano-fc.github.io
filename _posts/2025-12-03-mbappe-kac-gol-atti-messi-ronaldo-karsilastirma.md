@@ -22,6 +22,7 @@ specialfeature: For kids
 - Yaşı itibarıyla 2025 itibarıyla 26’dır.   
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ specialfeature: For kids
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Bu yazıda “mbappe kaç gol attı” sorusuna detaylı yanıt vereceğiz. Aynı zamanda Lionel Messi ve Cristiano Ronaldo ile gol sayısı karşılaştırması yapacağız.
@@ -42,6 +44,7 @@ Bu yazıda “mbappe kaç gol attı” sorusuna detaylı yanıt vereceğiz. Ayn�
 ## Mbappé 2024–2025 Sezonunda Kaç Gol Attı?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Bu yazıda “mbappe kaç gol attı” sorusuna detaylı yanıt vereceğiz. Ayn�
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Mbappé’nin 2024–2025 sezonundaki performansı, kariyeri açısından çok dikkat çekiciydi.
@@ -64,6 +68,7 @@ Mbappé’nin 2024–2025 sezonundaki performansı, kariyeri açısından çok d
 Bu sayılar “Mbappé bu sezon kaç gol attı” sorusuna net bir yanıt sunuyor: 44 gol tüm turnuvalar bazında.  
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -75,6 +80,7 @@ Bu sayılar “Mbappé bu sezon kaç gol attı” sorusuna net bir yanıt sunuyo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---

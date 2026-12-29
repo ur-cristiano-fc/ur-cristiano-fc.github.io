@@ -22,6 +22,7 @@ When it comes to wealth, fame, and luxury, few names compare to **Cristiano Rona
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ When it comes to wealth, fame, and luxury, few names compare to **Cristiano Rona
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Who Owns More Cars, Yachts, and Private Jets?
@@ -42,6 +44,7 @@ When it comes to wealth, fame, and luxury, few names compare to **Cristiano Rona
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ When it comes to wealth, fame, and luxury, few names compare to **Cristiano Rona
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano vs Messi: Luxury Comparison Table 2025
@@ -69,6 +73,7 @@ When it comes to wealth, fame, and luxury, few names compare to **Cristiano Rona
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -80,6 +85,7 @@ When it comes to wealth, fame, and luxury, few names compare to **Cristiano Rona
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Cars: Speed, Power, and Prestige

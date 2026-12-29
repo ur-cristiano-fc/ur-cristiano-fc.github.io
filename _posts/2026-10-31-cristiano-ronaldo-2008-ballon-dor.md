@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 You might have heard many football fans talking about amazing seasons by famous players. But have you ever wondered if one year stands out more than all the others? Today, we are going to look closely at a truly special year for one of the biggest names in football history, Cristiano Ronaldo. His 2008 season, culminating in his first ever `Cristiano Ronaldo 2008 Ballon d'Or` win, is often talked about as perhaps the most incredible individual performance in football history.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You might have heard many football fans talking about amazing seasons by famous 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many ask, `who won 2008 Ballon d'Or`? The answer is clear: Cristiano Ronaldo. He was simply unstoppable. But was it truly the `greatest Ballon d'Or performance` we have ever seen? Let's dive in and find out.
@@ -41,6 +43,7 @@ Many ask, `who won 2008 Ballon d'Or`? The answer is clear: Cristiano Ronaldo. He
 Before 2008, Cristiano Ronaldo was already a star at `Ronaldo Manchester United`. He joined the club as a young, exciting winger in 2003. Sir Alex Ferguson, his famous manager, saw huge potential in him. Ronaldo quickly became known for his dazzling dribbling skills.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Before 2008, Cristiano Ronaldo was already a star at `Ronaldo Manchester United`
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He loved to show off his tricks, confusing defenders with quick feet. You could see his talent growing with each passing season. He helped Manchester United win the Premier League title in 2007, showing flashes of the greatness to come.
@@ -61,6 +65,7 @@ However, the 2007-2008 season was when he transformed into something truly extra
 ### An Unforgettable Season: The 2007-2008 Campaign
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ However, the 2007-2008 season was when he transformed into something truly extra
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine a player scoring almost every time he steps onto the field. That's what `Cristiano Ronaldo 2008 stats` looked like during the 2007-2008 season. He wasn't just scoring; he was scoring important goals, amazing goals, and helping his team win everything. This period is often cited as `CR7 greatest individual year`.

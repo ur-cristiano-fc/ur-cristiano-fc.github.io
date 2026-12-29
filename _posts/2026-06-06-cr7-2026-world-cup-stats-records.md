@@ -21,6 +21,7 @@ CR7's World Cup Legacy Continues! Imagine the roar of the crowd, the flash of ca
 Are you excited to see if this incredible footballer will grace the fields of North America? We are too! This article will dive deep into what the **Cristiano Ronaldo 2026 World Cup** could look like, covering his amazing **CR7 World Cup stats**, the records he might break, and exactly how you can **watch Portugal 2026** and its iconic captain. Get ready to explore the future of a living legend.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Are you excited to see if this incredible footballer will grace the fields of No
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Unbelievable Journey: Cristiano Ronaldo and the FIFA World Cup
@@ -41,6 +43,7 @@ Cristiano Ronaldo, often called CR7, is more than just a football player; he's a
 His journey with the **Portugal national team** at the World Cup began way back in 2006. Since then, he has consistently led his country, inspiring millions of fans around the globe. He is truly a **legendary footballer** who keeps pushing the boundaries of what's possible in sports. You might wonder how he manages to stay at the top for so long.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ His journey with the **Portugal national team** at the World Cup began way back 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why 2026 Matters for CR7
@@ -61,6 +65,7 @@ If Cristiano Ronaldo plays in the 2026 World Cup, he will be 41 years old. This 
 For Ronaldo, 2026 isn't just another tournament; it's a chance to extend his already incredible **CR7 records**. It's an opportunity to become the first player ever to play in six World Cups. You can imagine the history he would make!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ For Ronaldo, 2026 isn't just another tournament; it's a chance to extend his alr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This potential appearance also means a lot for the **Portugal national team**. Having a player of his experience and winning mentality on the squad, even in a different role, could be priceless. His presence alone inspires his teammates and strikes fear into opponents.

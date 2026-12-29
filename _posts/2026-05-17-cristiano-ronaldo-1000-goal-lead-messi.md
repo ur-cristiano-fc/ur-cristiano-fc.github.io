@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 ### CR7's 1000 Goal Lead Safe?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Best Selling"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine a thrilling race where two of the fastest runners in the world are sprinting towards a finish line no one has ever reached. That's exactly what's happening in football with Cristiano Ronaldo and Lionel Messi. They are both trying to be the first football legend to score 1000 goals in their amazing careers. You might wonder, who is winning this incredible challenge right now?
@@ -41,6 +43,7 @@ Cristiano Ronaldo, often called CR7, is currently ahead in this unofficial but s
 ### Understanding the 1000 Goal Race
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo, often called CR7, is currently ahead in this unofficial but s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The idea of a "1000 goal race" might sound like something out of a video game, but for these two football legends, it's a real pursuit. Reaching 1000 goals would be an unbelievable achievement, making them the ultimate all-time goal scorers. It's a number that shows incredible dedication, talent, and many years of playing at the very top.
@@ -61,6 +65,7 @@ Think about it: scoring one goal is hard enough, but scoring one thousand? That'
 ### Cristiano Ronaldo's Current Dominance
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Think about it: scoring one goal is hard enough, but scoring one thousand? That'
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo has an incredible number of CR7 career goals, putting him at the top of the list for all-time goal scorers in professional football. He has consistently scored goals for every team he's played for, from Sporting Lisbon to Manchester United, Real Madrid, Juventus, and now Al Nassr. His ability to score with both feet, his head, and from long distances is truly amazing. He truly sets the CR7 goal record high.

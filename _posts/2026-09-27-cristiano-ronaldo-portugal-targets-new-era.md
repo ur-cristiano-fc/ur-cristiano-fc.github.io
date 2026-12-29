@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 **CR7's Portugal: New Era Targets**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Best Selling"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine being one of the best football players ever, still playing at the highest level! That's Cristiano Ronaldo for you. He’s not just a player; he’s a legend, and he continues to inspire millions around the world with his amazing talent and never-give-up attitude. Even as he gets older, his hunger for winning with the Portugal national team is as strong as ever, setting big **Cristiano Ronaldo Portugal targets** for what people are calling a 'new era' for his country's football team.
@@ -41,6 +43,7 @@ You might wonder, why is it a new era? Well, the Portugal national team has a ne
 Cristiano Ronaldo’s journey with Portugal has been incredible, full of amazing **Cristiano Ronaldo Portugal goals** and unforgettable moments. He’s already lifted trophies like the Euro 2016 and the Nations League, but his eyes are always on the next big prize. He wants to keep making history, and that means even more success for Portugal in international football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo’s journey with Portugal has been incredible, full of amazing
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### CR7's Enduring Drive: What Keeps Him Going?
@@ -61,6 +65,7 @@ What makes a player like Cristiano Ronaldo, who has won almost everything, keep 
 His desire to add to his already massive **CR7 legacy** is also a huge motivator. He wants to be remembered not just as a great player, but as someone who always gave his all for Portugal. This means continually setting high **Cristiano Ronaldo Portugal targets** for himself and his team, always striving for more.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His desire to add to his already massive **CR7 legacy** is also a huge motivator
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 For Cristiano, playing for the **Portugal national team** is more than just a job; it’s a source of immense pride. He wants to help the younger players, lead by example, and ensure Portugal remains a top team in international football. His presence alone brings a special kind of energy to the squad.

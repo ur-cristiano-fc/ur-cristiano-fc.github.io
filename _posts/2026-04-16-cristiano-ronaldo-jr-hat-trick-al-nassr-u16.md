@@ -21,6 +21,7 @@ Like father, like son!
 Are you ready to hear about an amazing young footballer who is following in his famous dad's footsteps? Get excited because we're talking about Cristiano Ronaldo Jr., and he just did something truly special. He scored a fantastic **Cristiano Ronaldo Jr hat-trick** for his team, Al-Nassr U16, showing everyone his incredible talent. This is super exciting news for all football fans, especially if you love watching future stars!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Are you ready to hear about an amazing young footballer who is following in his 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo Jr. Shines Bright with a Hat-Trick!
@@ -41,6 +43,7 @@ Imagine scoring three goals in one game – that's a hat-trick! That's exactly w
 It was a day to remember for the young talent. He helped his team win big, making his coaches and teammates very proud. This incredible performance really highlights his growing potential as a **football prodigy**. Many people are now talking about the **Ronaldo Jr goals** for Al-Nassr and how impressive they are.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It was a day to remember for the young talent. He helped his team win big, makin
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Iconic Celebration: A Nod to Dad
@@ -61,6 +65,7 @@ What made this **Cristiano Ronaldo Jr hat-trick** even more special was how he c
 Seeing **Ronaldo Jr celebration** like that really showed everyone his connection to his dad's incredible **football legacy**. It was a heartwarming moment that surely made his father proud. This kind of **legendary celebration** is usually reserved for the biggest stars, and now young Ronaldo Jr. is bringing it to the youth league.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Seeing **Ronaldo Jr celebration** like that really showed everyone his connectio
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It's clear that he's not just a good player; he also understands the showmanship of football. This iconic move added so much extra flair to his already impressive performance. Many fans were eagerly looking for a **Cristiano Ronaldo Jr hat-trick video** just to see that special moment.

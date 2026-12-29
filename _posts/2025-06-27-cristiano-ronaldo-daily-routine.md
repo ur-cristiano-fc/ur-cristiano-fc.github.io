@@ -22,6 +22,7 @@ Cristiano Ronaldo is more than a football legend—he is the embodiment of disci
 In this detailed article, we uncover Cristiano Ronaldo’s daily routine from sunrise to bedtime, exploring how the world’s top athlete manages training, recovery, diet, family, and business responsibilities. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ In this detailed article, we uncover Cristiano Ronaldo’s daily routine from su
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -42,6 +44,7 @@ This blog is designed to answer what millions search for: “What is Cristiano R
 ## Understanding the Man Behind the Routine
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ This blog is designed to answer what millions search for: “What is Cristiano R
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Before diving into his daily schedule, it’s important to understand who Cristiano Ronaldo is. Born on February 5, 1985, in Madeira, Portugal, Ronaldo rose from humble beginnings to become a five-time Ballon d'Or winner and one of the most marketable athletes in the world. His journey is marked not only by talent but by a relentless work ethic.
@@ -62,6 +66,7 @@ Before diving into his daily schedule, it’s important to understand who Cristi
 <iframe width="100%" height="350" src="https://www.youtube.com/embed/jTOWZaSYTtk" title="A Day in THE Life With Cristiano Ronaldo 2025" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Before diving into his daily schedule, it’s important to understand who Cristi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Wakes Up Around 6:00 AM

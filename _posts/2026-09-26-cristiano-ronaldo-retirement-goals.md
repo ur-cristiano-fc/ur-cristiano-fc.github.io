@@ -21,6 +21,7 @@ Have you ever wondered what keeps a legend going? Even after winning almost ever
 You might think a player with so many trophies would be content. But for Cristiano Ronaldo, giving up is just not in his nature. His journey is a testament to never-ending ambition, even as he nears what some call the twilight of his amazing career. These are the Cristiano Ronaldo retirement goals that keep him pushing forward every single day.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You might think a player with so many trophies would be content. But for Cristia
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Relentless Drive of a Football Icon
@@ -41,6 +43,7 @@ Cristiano Ronaldo has enjoyed an incredible football career. He has lifted count
 This constant hunger for success is what makes him so special. You see him on the pitch, running, scoring, and leading, just like he always has. It shows that true champions always look for their next challenge, no matter how much they have already achieved. His ultimate achievements are a testament to his never-say-die attitude.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This constant hunger for success is what makes him so special. You see him on th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He's not just playing for fun anymore; he's playing to redefine what is possible. He wants to leave an even bigger mark on the sport. For Ronaldo, setting new career objectives is simply part of his DNA, pushing boundaries every step of the way. You can almost feel his passion for the game every time he steps onto the field.
@@ -61,6 +65,7 @@ He's not just playing for fun anymore; he's playing to redefine what is possible
 Let's quickly remember some of his amazing wins. He has won the Champions League five times, a remarkable feat. He has also conquered league titles in England, Spain, and Italy, proving his dominance across different countries. His trophy cabinet is truly overflowing with precious silverware.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Let's quickly remember some of his amazing wins. He has won the Champions League
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He even led his home country, Portugal, to win the European Championship in 2016. That was a moment of immense national pride and a dream come true for him. You can find more about his incredible club history and achievements on reputable sports sites like [Transfermarkt](https://www.transfermarkt.com/cristiano-ronaldo/profil/spieler/8198). These past glories only fuel his desire for what's next.

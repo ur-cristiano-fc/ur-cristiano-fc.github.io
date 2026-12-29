@@ -21,6 +21,7 @@ Cristiano Ronaldo's Audacious 1,000-Goal Dream & Portugal Glory.md
 CR7: 1000 Goals, Portugal Glory!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7: 1000 Goals, Portugal Glory!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You know Cristiano Ronaldo, right? He's that amazing football player who seems to defy age. This football icon keeps pushing the limits, chasing dreams that most people can only imagine. His biggest current dream? Reaching an astonishing 1,000 career goals and bringing more glory to the Portugal national team.
@@ -41,6 +43,7 @@ This isn't just a fantasy; it's a real target for a player known for his relentl
 ## The Audacious Dream: Chasing 1,000 Goals
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This isn't just a fantasy; it's a real target for a player known for his relentl
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine scoring 1,000 goals in football. That's like scoring a goal every single day for almost three years straight! For Cristiano Ronaldo, this incredible milestone is not just a distant fantasy; it's a serious career target. He's already a legend, but this goal would cement his place even further in history.
@@ -61,6 +65,7 @@ Currently, Cristiano Ronaldo goals are well over 870, an absolutely mind-bogglin
 ### What Does 1,000 Goals Really Mean?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Currently, Cristiano Ronaldo goals are well over 870, an absolutely mind-bogglin
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Scoring 1,000 goals would put Cristiano Ronaldo in a club of his own, an achievement unheard of in modern football. This number isn't just about personal glory; it represents incredible consistency and dedication over decades. It's proof of his sustained excellence at the very highest level of the game. You might wonder how a player can keep this up for so long.

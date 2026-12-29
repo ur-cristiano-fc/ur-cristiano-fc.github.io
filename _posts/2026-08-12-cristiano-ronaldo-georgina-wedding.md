@@ -21,6 +21,7 @@ CR7 & Georgina Tie Knot!
 You've heard the whispers, haven't you, about a very special couple? For so long, fans all over the world have been eagerly waiting for some amazing news. Today, we bring you the most exciting update about our beloved football superstar and his incredible partner. The **Cristiano Ronaldo Georgina wedding** has finally happened, making countless dreams come true!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You've heard the whispers, haven't you, about a very special couple? For so long
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This is a moment many believed would eventually arrive, after years of a beautiful relationship. It marks a truly joyful and celebrated occasion for the entire **Ronaldo family**. You can almost hear the celebratory sounds echoing across the globe as everyone shares in their happiness. This isn't just any union; it's a **celebrity marriage** that has captured hearts everywhere.
@@ -41,6 +43,7 @@ This is a moment many believed would eventually arrive, after years of a beautif
 The air was undeniably filled with happiness and an overwhelming sense of love. The long-awaited day has finally arrived for Cristiano Ronaldo and his wonderful partner, **Georgina Rodríguez**. Their special union marks a beautiful and official new chapter in their remarkable story together. This is more than just a **football star wedding**; it's a profound declaration of their deep, enduring love and commitment.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The air was undeniably filled with happiness and an overwhelming sense of love. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many people are already calling this event the **celebrity marriage** of the year, possibly even the decade. While details are just beginning to emerge, the initial reports point to a truly magical and intimate event. The entire world is buzzing with excitement over this wonderful **wedding announcement**. Everyone, including you, wants to know every single lovely detail about this unforgettable day.
@@ -61,6 +65,7 @@ You can practically hear the joyous wedding bells ringing in your mind right now
 ### A Love Story Years in the Making
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You can practically hear the joyous wedding bells ringing in your mind right now
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The beautiful journey of Cristiano Ronaldo and **Georgina Rodríguez** began in 2016. Georgina was working at a luxurious Gucci store in Madrid when destiny brought them together. It was famously described as love at first sight for the iconic football superstar, a moment that changed both their lives forever. Their connection was immediate, undeniable, and incredibly strong.

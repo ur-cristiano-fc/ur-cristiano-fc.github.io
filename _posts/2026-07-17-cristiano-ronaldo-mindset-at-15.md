@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Imagine a young boy, just 15 years old, with a dream bigger than anyone around him. This boy, Cristiano Ronaldo, already possessed an extraordinary will to win that set him apart. His former teammates from the Sporting CP academy often tell stories about his incredible drive. You might wonder, what made him so special even then?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine a young boy, just 15 years old, with a dream bigger than anyone around h
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His determination was clear in every training session and every match. He simply refused to lose, no matter the situation. This incredible **Cristiano Ronaldo mindset** was present long before he became a global superstar.
@@ -41,6 +43,7 @@ His determination was clear in every training session and every match. He simply
 You know Cristiano Ronaldo today as a football legend. But years ago, he was a teenager honing his skills at the famous Sporting CP academy in Portugal. This is where many **Cristiano Ronaldo youth stories** begin. It was a tough environment, designed to turn talented kids into professional players.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You know Cristiano Ronaldo today as a football legend. But years ago, he was a t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It was here that his **CR7 early career** truly started to take shape. The academy was known for its strict discipline and high standards. But even among many talented youngsters, Ronaldo stood out.
@@ -61,6 +65,7 @@ It was here that his **CR7 early career** truly started to take shape. The acade
 A former teammate, Fábio Paim, who was also a highly-rated **football prodigy** at the time, once shared amazing insights. He explained how Ronaldo's commitment was unlike anything he had ever seen. Fábio revealed that even at 15, Ronaldo would stay behind after training to practice even more.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ A former teammate, Fábio Paim, who was also a highly-rated **football prodigy**
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He would challenge himself constantly, pushing his limits every single day. This wasn't just about getting better; it was about proving he was the best. This is a key part of the **Ronaldo youth mindset** that many people admire.

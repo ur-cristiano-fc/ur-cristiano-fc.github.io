@@ -22,6 +22,7 @@ specialfeature: "Best Selling"
 The air is thick with anticipation, and hearts beat faster all around the globe. This isn't just another tournament; it’s a moment steeped in history, emotion, and the incredible career of a true legend. We are talking about **Cristiano Ronaldo World Cup** journey, and what many believe will be his final spectacular performance on the biggest stage of all.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ The air is thick with anticipation, and hearts beat faster all around the globe.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 For years, you've watched him defy age, expectations, and limits, scoring breathtaking **CR7 goals** and leading his team with fiery passion. Now, the time has come for what fans are calling "Ronaldo's Last Dance World Cup." It's his ultimate opportunity to seize the one major trophy that has eluded him, bringing glory to the **Portugal national team** and cementing his **Ronaldo legacy** forever.
@@ -42,6 +44,7 @@ For years, you've watched him defy age, expectations, and limits, scoring breath
 Imagine standing on the precipice of a dream, knowing this could be your final chance to achieve something monumental. That’s exactly where **Cristiano Ronaldo World Cup** aspirations stand right now. This is more than just football; it's a narrative woven with dedication, sacrifice, and an unyielding desire to win. You can feel the weight of this moment.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Imagine standing on the precipice of a dream, knowing this could be your final c
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The entire **Portugal national team** and indeed, a generation of fans, will be looking to their captain, their **football icon**, to lead them. Every pass, every tackle, every shot in this **final tournament** will carry an extra layer of meaning. It's not just about winning games; it’s about making history.
@@ -62,6 +66,7 @@ The entire **Portugal national team** and indeed, a generation of fans, will be 
 You already know Cristiano Ronaldo as one of the greatest players ever to grace the sport. His career is a collection of impossible achievements, record-breaking statistics, and unforgettable moments. This **FIFA World Cup** offers him a chance to add the most coveted jewel to his glittering crown.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ You already know Cristiano Ronaldo as one of the greatest players ever to grace 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His **Ronaldo legacy** is already monumental, built on club successes and a European Championship with Portugal. But the World Cup, the pinnacle of international football, remains the ultimate test. It’s the one trophy that separates the truly great from the absolute legends in many people's eyes, and you know he wants it desperately.

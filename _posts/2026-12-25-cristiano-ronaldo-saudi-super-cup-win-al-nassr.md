@@ -22,6 +22,7 @@ CR7 secures another trophy for Al-Nassr and makes history once again! Do you lov
 Have you ever wondered what it feels like to win a giant golden cup? Today, we will talk about how **Cristiano Ronaldo Saudi Super Cup** win happened. You will learn all about the big game and why everyone is cheering.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Have you ever wondered what it feels like to win a giant golden cup? Today, we w
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Big Match Begins
@@ -42,6 +44,7 @@ The big game started with a lot of noise and cheering fans. **Al-Nassr** played 
 Both teams wanted to win the **Saudi Super Cup final** very badly. Fans were jumping up and down in the stadium. You probably would have felt nervous if you were watching it live!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Both teams wanted to win the **Saudi Super Cup final** very badly. Fans were jum
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The players ran fast and kicked the ball hard. Every single person in the stadium held their breath during the **Al-Nassr vs Al-Ahli** showdown. You could see the hunger for victory in every player's eyes.
@@ -62,6 +66,7 @@ The players ran fast and kicked the ball hard. Every single person in the stadiu
 Suddenly, the greatest player in the world did something amazing. You guessed it right, because a brilliant **Cristiano Ronaldo goal** changed the whole game! He kicked the ball so fast that the goalkeeper could not even touch it.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Suddenly, the greatest player in the world did something amazing. You guessed it
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 People call this famous moment the **Ronaldo goal Al-Ahli** masterpiece. You can watch a video of this kick on [YouTube](https://www.youtube.com) to see how cool it was. The crowd went completely wild when the ball hit the back of the net.

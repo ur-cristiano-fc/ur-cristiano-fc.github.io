@@ -21,6 +21,7 @@ specialfeature: "Polyurethane"
 Hey there, soccer fans! Are you ready to talk about one of the greatest players ever, Cristiano Ronaldo? We all know him as CR7, and he's famous for scoring lots and lots of goals. Right now, there's big news that he's missing some important Portugal games.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Hey there, soccer fans! Are you ready to talk about one of the greatest players 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This makes many of us wonder about his amazing journey, especially concerning his **Cristiano Ronaldo 2026 goals**. Will missing these matches change how many goals he scores by 2026? Let's dive into CR7's 2026 goal race and see what this all means for our hero. You might be surprised by how much every game truly matters.
@@ -41,6 +43,7 @@ This makes many of us wonder about his amazing journey, especially concerning hi
 So, why isn't Cristiano Ronaldo joining his Portugal national team for these games? Sometimes players get a rest from their coaches, which is perfectly normal. Other times, they might have a small injury that needs time to heal. It's important for players to be fit and strong.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ So, why isn't Cristiano Ronaldo joining his Portugal national team for these gam
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 For these recent **Portugal international break** matches, CR7 has been given a rest. This means he won't be on the field, trying to add to his incredible **2026 goal count**. While it’s sad for fans not to see him, it's also a chance for him to stay fresh. Staying fresh is key to performing well later on.
@@ -61,6 +65,7 @@ For these recent **Portugal international break** matches, CR7 has been given a 
 Cristiano Ronaldo has scored more international goals than anyone else in history. He truly is a goal-scoring machine, even at his age. Many fans, like you, are excited to see how many more goals he can add to his tally. The year 2026 is special because that's when the next big World Cup will happen.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo has scored more international goals than anyone else in histor
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine him playing in another World Cup! His **Cristiano Ronaldo 2026 goals** count is a huge topic for many people. Every game he plays for the Portugal national team gives him a chance to score. That's why missing any game, like these **CR7 Portugal games**, can feel like a big deal.

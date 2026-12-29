@@ -21,6 +21,7 @@ Cristiano Ronaldo, a name that echoes in stadiums around the world, has done it 
 This wasn't just any goal; it was a pure moment of magic. It was a goal that showed why Ronaldo is truly a **soccer legend**. You probably can't wait to hear all about this fantastic **CR7 game-winner**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This wasn't just any goal; it was a pure moment of magic. It was a goal that sho
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Goal That Shook the World
@@ -41,6 +43,7 @@ Imagine a game, full of tension, where everything hangs in the balance. The scor
 It was a beautiful strike, the kind you replay in your mind over and over. Many fans are saying this **Cristiano Ronaldo title goal** is one of his most memorable. It truly was a goal worthy of winning a **football championship**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It was a beautiful strike, the kind you replay in your mind over and over. Many 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### How the Magic Happened
@@ -61,6 +65,7 @@ The play started with a quick pass from midfield. Ronaldo, always in the right p
 Then, with an unbelievable flick of his foot, he launched the ball. It curved through the air, completely untouched by the opposing goalkeeper. The net rippled, and the stadium erupted into a joyous roar. It was a perfect **Ronaldo championship goal**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Then, with an unbelievable flick of his foot, he launched the ball. It curved th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Celebrating the Title Victory

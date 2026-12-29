@@ -21,6 +21,7 @@ cristiano-ronaldo-georgina-support.md
 ## CR7 Melts Hearts for Georgina: A Story of True Love Against Body Shaming
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ cristiano-ronaldo-georgina-support.md
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Have you ever felt sad because of mean words? Sometimes people say things about how others look, and it can really hurt. This is called body shaming, and it happens to many people, even famous ones. Recently, Georgina Rodríguez, the lovely partner of football superstar Cristiano Ronaldo, faced some of these unkind comments.
@@ -41,6 +43,7 @@ But guess what? Cristiano Ronaldo showed the whole world what true love and *Cri
 ### The Unkind Spotlight: Georgina Rodríguez Faces Body Shaming
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ But guess what? Cristiano Ronaldo showed the whole world what true love and *Cri
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine being in front of cameras all the time. Every photo, every video, is seen by millions of people. This is the life of Georgina Rodríguez, and it can be tough. She is known for her beautiful style and her strong personality.
@@ -61,6 +65,7 @@ Lately, some people started making mean comments about her body. They talked abo
 Body shaming can make anyone feel small and unhappy. It doesn't matter who you are; unkind words about your appearance can sting deeply. Georgina, like any person, deserves kindness and respect, not judgment about her looks.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Body shaming can make anyone feel small and unhappy. It doesn't matter who you a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Cristiano Ronaldo's Heartfelt Stand: A Public Declaration of Love

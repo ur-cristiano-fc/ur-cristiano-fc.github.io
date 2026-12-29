@@ -21,6 +21,7 @@ Imagine a speedy blur on the football pitch, scoring amazing goals almost every 
 This chase for the **UCL goal record** is one of the most exciting stories in football right now. You get to watch history being made right before your eyes. Will the **PSG star** become the new king of the Champions League? Let's find out!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This chase for the **UCL goal record** is one of the most exciting stories in fo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Cristiano Ronaldo: The King of the Champions League
@@ -41,6 +43,7 @@ Before we talk about Mbappe, let's look at the legend himself. Cristiano Ronaldo
 CR7 has lifted the famous trophy five times, which is more than almost any other player. He just loved scoring goals on the biggest stage. Every time he stepped onto the pitch for a Champions League match, you just knew something special might happen.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ CR7 has lifted the famous trophy five times, which is more than almost any other
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### The Unbelievable Cristiano Ronaldo UCL Record
@@ -61,6 +65,7 @@ When we talk about the **Cristiano Ronaldo UCL record**, we are talking about nu
 These **CR7 Champions League stats** are not just about goals. He also has the most assists in the competition. This means he helped his teammates score a lot too. His consistency and ability to perform under pressure are what make his **Ronaldo legacy** so strong.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ These **CR7 Champions League stats** are not just about goals. He also has the m
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Here are some quick facts about CR7's incredible journey:

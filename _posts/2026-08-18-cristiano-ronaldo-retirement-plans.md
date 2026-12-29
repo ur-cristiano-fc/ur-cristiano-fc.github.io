@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 CR7's spectacular legacy awaits. Everyone wonders what the amazing Cristiano Ronaldo will do next in his incredible life. People are always talking about his "Cristiano Ronaldo retirement plans" and what his "CR7 future" holds.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's spectacular legacy awaits. Everyone wonders what the amazing Cristiano Ron
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This is especially true with recent whispers about a possible "cr7 marriage." You might be curious how a wedding could change things for such a big football star. We are here to talk about all the exciting rumors and facts.
@@ -41,6 +43,7 @@ This is especially true with recent whispers about a possible "cr7 marriage." Yo
 Cristiano Ronaldo is more than just a football player; he is a global icon. His incredible career has seen him play for big teams like Manchester United, Real Madrid, Juventus, and now Al Nassr. Every move he makes creates headlines around the world.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo is more than just a football player; he is a global icon. His 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 There's a lot of talk about "when will cristiano ronaldo retire." It feels like everyone has an opinion on it. These conversations usually heat up when big life events happen.
@@ -61,6 +65,7 @@ That's why recent chatter about a "cr7 marriage" has got everyone guessing. Peop
 ### What's This About a "CR7 Marriage"?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ That's why recent chatter about a "cr7 marriage" has got everyone guessing. Peop
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might have heard whispers and seen headlines about Cristiano Ronaldo potentially getting married. These rumors often pop up from various sources. Websites like TMZ are famous for sharing exciting celebrity news.

@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 The football world holds its breath, waiting for a truly special event. This is CR7's final World Cup push, a moment everyone is talking about. It’s the last chance for Cristiano Ronaldo to lift the biggest prize in football. This feeling of a "Cristiano Ronaldo last dance" truly sparks huge dreams for the Portugal national team.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ The football world holds its breath, waiting for a truly special event. This is 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 For many, this isn't just another tournament. It's an emotional journey for a veteran footballer. You are about to witness history in the making.
@@ -41,6 +43,7 @@ For many, this isn't just another tournament. It's an emotional journey for a ve
 When we talk about the "Cristiano Ronaldo last dance," we're talking about his final World Cup. This phrase comes from the idea of a final, grand performance. It’s his last chance to try and win the most important trophy in football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ When we talk about the "Cristiano Ronaldo last dance," we're talking about his f
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo is now older, a true veteran footballer. He has achieved so much in his incredible career. This tournament offers a unique opportunity to complete his CR7 legacy.
@@ -61,6 +65,7 @@ It’s his last big moment on the world stage for his country. Everyone watches 
 #### The Origin of the Term
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ It’s his last big moment on the world stage for his country. Everyone watches 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The idea of a "last dance" became very popular from a famous sports documentary. It describes a final effort by a legendary team or player. For Cristiano Ronaldo, it perfectly fits his current situation.

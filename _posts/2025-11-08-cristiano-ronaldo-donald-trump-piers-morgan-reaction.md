@@ -23,6 +23,7 @@ Cristiano Ronaldo’s interviews have always attracted worldwide attention, espe
 ## Introduction
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo’s interviews have always attracted worldwide attention, espe
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is known for his remarkable football career, inspiring discipline, and a carefully shaped public image. Whenever he speaks in interviews, especially long-form ones, people listen closely. His interview with Piers Morgan became one of the most talked-about media events once again. However, what stood out this time was his mention of **Donald Trump**, the former U.S. president and a widely discussed public figure.
@@ -43,6 +45,7 @@ The moment was brief, but it was powerful enough to spark dialogue around politi
 <iframe width="100%" height="350" src="https://www.youtube.com/embed/wy04CeNcy44" title="Cristiano Ronaldo x Piers Morgan Part 2 | On Trump, Jota, World Cup &amp; More" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ The moment was brief, but it was powerful enough to spark dialogue around politi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This discussion matters because it captures how modern audiences react when global athletes intersect with political figures. It also highlights the increasing influence of celebrity statements in shaping online debate and cultural sentiment.
@@ -69,6 +73,7 @@ In this exploration, we look closely at:
 ## Background: Ronaldo and Piers Morgan’s Public Conversations
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -80,6 +85,7 @@ In this exploration, we look closely at:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo and Piers Morgan share a history of interviews that reveal more personal sides of Ronaldo’s life. Their conversations typically cover topics such as:

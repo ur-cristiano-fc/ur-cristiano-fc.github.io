@@ -21,6 +21,7 @@ specialfeature: "Crew Neck Jersey"
 ### CR7: Man Utd's No. 10? The Ultimate Red Devil Debate!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Crew Neck Jersey"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Have you ever wondered where Cristiano Ronaldo truly stands among the greatest players to ever wear the famous red shirt of Manchester United? It's a question football fans love to debate, especially when discussing *Manchester United legends*. From his dazzling skills to his incredible goals, CR7 left a mark on Old Trafford that few can match. Today, we're diving deep into the *football GOAT debate* right here in the Theatre of Dreams.
@@ -41,6 +43,7 @@ You might be surprised by what a special NYT sports analysis has suggested about
 ### The Early Days: A Star is Born at Old Trafford
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might be surprised by what a special NYT sports analysis has suggested about
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Back in 2003, a skinny teenager with lightning-fast feet arrived at Manchester United. Nobody knew then that Cristiano Ronaldo would become one of the most iconic *Old Trafford icons*. Sir Alex Ferguson saw something special in him, giving him the legendary number 7 shirt. You could feel the excitement building every time he touched the ball.
@@ -61,6 +65,7 @@ He quickly learned and grew, turning into a sensational winger under Ferguson's 
 #### Ronaldo's Rise to Superstardom (2003-2009)
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He quickly learned and grew, turning into a sensational winger under Ferguson's 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His first spell at United was truly something to behold, transforming him into a global superstar. He started as a tricky winger and developed into a goal-scoring machine. You remember those free-kicks, right? They were unstoppable!

@@ -21,6 +21,7 @@ CR7 brings glory to Al-Nassr! This is big news in the world of football. Cristia
 This historic moment marks a new chapter for both the legendary player and the Saudi Pro League. It’s all about the amazing **Cristiano Ronaldo Al-Nassr title** win. You will learn all about this fantastic achievement.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This historic moment marks a new chapter for both the legendary player and the S
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Arrival of a Superstar: CR7 Joins Al-Nassr FC
@@ -41,6 +43,7 @@ Imagine a superstar coming to your team. That's exactly what happened when Crist
 He wasn't just joining any club. He was coming to a team with big ambitions. His arrival truly changed the game for the **Saudi Pro League**. It put them on the global map.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He wasn't just joining any club. He was coming to a team with big ambitions. His
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many wondered if he could still perform at his best. They wanted to see if he could bring the same magic. Cristiano Ronaldo quickly proved them wrong. He showed his class from the very beginning.
@@ -61,6 +65,7 @@ His signing was more than just a transfer. It was a statement. Al-Nassr FC was s
 Ronaldo's presence instantly elevated the team. He brought experience and a winning mentality. You could feel the change in the atmosphere.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Ronaldo's presence instantly elevated the team. He brought experience and a winn
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The fans were incredibly excited. Every match became a huge event. People from all over the world started watching the **Saudi Pro League**.

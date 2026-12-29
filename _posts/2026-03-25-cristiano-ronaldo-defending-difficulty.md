@@ -21,6 +21,7 @@ Half a second, you're lost! Imagine facing a football player so good, so dangero
 Even if Cristiano Ronaldo were 40 years old, the challenge of stopping him would remain immense. Defenders across the world have always spoken about the unique difficulties he presents. His incredible talent makes every game a tough battle for the opposing team.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Even if Cristiano Ronaldo were 40 years old, the challenge of stopping him would
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Unstoppable Force: Imagining CR7 at 40
@@ -41,6 +43,7 @@ Think about Cristiano Ronaldo, but even more experienced, even wiser in his move
 Even at 40, his athletic prowess would likely still be astonishing for his age. You can imagine him still leaping high for headers or striking a ball with immense power. He continually pushes the boundaries of what's possible in football, always striving for more.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Even at 40, his athletic prowess would likely still be astonishing for his age. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why Defenders Always Worry
@@ -61,6 +65,7 @@ Defenders know that facing Cristiano Ronaldo means being switched on for 90 minu
 The sheer unpredictability of his play keeps defenders guessing every single second. He might shoot, he might pass, or he might just dribble past you with a sudden burst of speed. This uncertainty is a massive part of the cr7 defensive challenges he poses.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The sheer unpredictability of his play keeps defenders guessing every single sec
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo Skill: A Deep Dive into His Arsenal

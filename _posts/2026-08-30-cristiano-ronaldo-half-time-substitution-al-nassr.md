@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 CR7's half-time exit explained! You might have been watching the intense match between Al Nassr and Al Ettifaq, fully expecting to see Cristiano Ronaldo play all 90 minutes. Then, suddenly, half-time arrives, and you notice a change: the legendary number 7 is not returning to the field. This immediate *Cristiano Ronaldo substitution* sparked a wave of confusion and concern among fans worldwide.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's half-time exit explained! You might have been watching the intense match b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many of you were left asking: *why was ronaldo subbed off*? Was it a *Ronaldo injury*? Was it a tactical choice by coach *Luis Castro*? Let's dive deep into the possible reasons behind this surprising *half-time substitution* for Al Nassr. We will explore all angles to give you a clear understanding of what happened.
@@ -41,6 +43,7 @@ Many of you were left asking: *why was ronaldo subbed off*? Was it a *Ronaldo in
 The match between Al Nassr and Al Ettifaq in the *Saudi Pro League* was always going to be an exciting one. Both teams are looking to make their mark this season, and every point is crucial. Fans packed the stadium, eager to witness world-class football, especially from their idol, Cristiano Ronaldo.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The match between Al Nassr and Al Ettifaq in the *Saudi Pro League* was always g
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Al Nassr had high hopes for this game, aiming to secure a vital win. Ronaldo, as always, was expected to lead the charge, score goals, and inspire his team. The atmosphere was electric, setting the stage for a memorable encounter.
@@ -61,6 +65,7 @@ Al Nassr had high hopes for this game, aiming to secure a vital win. Ronaldo, as
 As the first half concluded, players headed to the dressing rooms for a brief break. You, like many others, probably assumed Cristiano Ronaldo would be back for the second half. However, when the teams re-emerged, CR7 was nowhere to be seen. Another player took his place, signaling a *half-time substitution*.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ As the first half concluded, players headed to the dressing rooms for a brief br
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This moment sent shockwaves through the stadium and across social media. Fans immediately began to speculate, with many wondering if it was a *Ronaldo injury*. The sudden absence of such a pivotal player naturally raised many questions about his *CR7 health*. Everyone wanted to know the *cr7 half-time substitution reason*.

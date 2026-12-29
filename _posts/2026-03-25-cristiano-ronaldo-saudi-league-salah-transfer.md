@@ -22,6 +22,7 @@ specialfeature: "Dimmable Lamp"
 Salah to CR7's League? That's the big question on many football fans' minds right now. You might be wondering if one of the world's best players, Mohamed Salah, could really follow in the footsteps of a legend like Cristiano Ronaldo. It’s a topic that has sparked many exciting conversations and rumors across the globe.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Salah to CR7's League? That's the big question on many football fans' minds righ
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The football world completely changed when Cristiano Ronaldo made his groundbreaking move to the **Saudi Pro League**. This unexpected transfer to Al Nassr truly shook up the sport. It showed everyone that the **Cristiano Ronaldo Saudi League** era was here to stay and attract global talent.
@@ -42,6 +44,7 @@ When Ronaldo joined, he brought immense attention to the league. Suddenly, every
 Now, top players from Europe are looking at the **Saudi Pro League** differently. Many have already made the switch, chasing new challenges and opportunities. This trend makes you wonder which superstar might be next to join the ranks.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Now, top players from Europe are looking at the **Saudi Pro League** differently
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 One name keeps popping up in these exciting discussions: Mohamed Salah. He is a phenomenal player, known for his incredible speed, skill, and goal-scoring ability. Could his next big adventure truly be in the Kingdom?
@@ -62,6 +66,7 @@ You might be asking yourself, why would Salah leave Liverpool? He's a legend at 
 ### The Big Move: Cristiano Ronaldo's Impact on the Saudi Pro League
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ You might be asking yourself, why would Salah leave Liverpool? He's a legend at 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo's transfer to **Al Nassr** in late 2022 was a monumental moment. It wasn't just a player changing clubs; it was a statement. This move put the **Saudi Pro League** firmly on the international football map.

@@ -21,6 +21,7 @@ Imagine a world where the greatest rivals aren't just trying to win. They also s
 It's a story of respect, leadership, and true human kindness. Ronaldo's touching gesture for Messi shows us a beautiful side of sports. It's about being human first, and a rival second. Let's explore why this matters so much.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ It's a story of respect, leadership, and true human kindness. Ronaldo's touching
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Beautiful Rivalry Between Giants
@@ -41,6 +43,7 @@ For many years, Cristiano Ronaldo and Lionel Messi have been the two best player
 Their competition makes the game more exciting. It brings out the best in both of them. This healthy rivalry is actually good for football. It shows how amazing they are.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Their competition makes the game more exciting. It brings out the best in both o
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### More Than Just Opponents
@@ -61,6 +65,7 @@ These two players share a unique bond. They have grown up competing at the highe
 Their amazing achievements make them **football legends**. They have broken almost every record. It's incredible to watch them play. They are true giants of the sport.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Their amazing achievements make them **football legends**. They have broken almo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Moments of True Sportsmanship

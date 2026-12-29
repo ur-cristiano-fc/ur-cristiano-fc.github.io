@@ -21,6 +21,7 @@ CR7's colossal Shanghai debut! Get ready to be amazed, football fans, because a 
 You can now get up close and personal with the legacy of Cristiano Ronaldo in China. This fantastic development cements Shanghai as a must-visit destination for anyone passionate about sports. The Cristiano Ronaldo statue Shanghai is set to become a landmark, drawing admirers from all corners of the globe.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You can now get up close and personal with the legacy of Cristiano Ronaldo in Ch
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## CR7 Takes Shanghai: A Giant Leap for Football Fans
@@ -41,6 +43,7 @@ Imagine standing next to a statue that's taller than two basketball hoops stacke
 The incredible craftsmanship behind the Ronaldo China statue is simply breathtaking. Every detail, from the determined look on his face to the ripple of his jersey, has been perfected. You can feel the energy and dedication that Cristiano Ronaldo brings to the pitch, now immortalized in grand scale.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The incredible craftsmanship behind the Ronaldo China statue is simply breathtak
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just any statue; it's a statement about football's global appeal and Ronaldo's undeniable impact. For millions of fans, seeing the Cristiano Ronaldo statue Shanghai will be a dream come true. It represents a focal point for all the adoration and respect he commands worldwide.
@@ -61,6 +65,7 @@ This isn't just any statue; it's a statement about football's global appeal and 
 The sheer scale of the Cristiano Ronaldo statue height is one of its most striking features. Standing at a colossal seven metres, or about 23 feet, it truly dominates the skyline. This impressive height ensures that the Ronaldo China statue is visible from a distance, drawing you in closer for a better look.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The sheer scale of the Cristiano Ronaldo statue height is one of its most striki
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Such a significant height makes it one of the tallest football legends statues in the world. It perfectly symbolizes the towering achievements and global influence of CR7. You'll feel a sense of wonder as you gaze up at this magnificent work of art.

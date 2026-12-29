@@ -23,6 +23,7 @@ This post explores why he attended, what he said, the broader political signific
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ This post explores why he attended, what he said, the broader political signific
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 **Cristiano Ronaldo attended a high-profile White House dinner hosted by President Donald Trump** on November 18, 2025, in honor of Saudi Crown Prince Mohammed bin Salman. Trump praised Ronaldo publicly, saying his teenage son Barron is a “big fan,” and called Ronaldo’s presence an honor.  
@@ -43,6 +45,7 @@ This post explores why he attended, what he said, the broader political signific
 ## 1. Background: Why Ronaldo Was at the White House
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ This post explores why he attended, what he said, the broader political signific
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Return to the U.S.  
@@ -69,6 +73,7 @@ This post explores why he attended, what he said, the broader political signific
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -80,6 +85,7 @@ This post explores why he attended, what he said, the broader political signific
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## 2. What Happened at the Dinner

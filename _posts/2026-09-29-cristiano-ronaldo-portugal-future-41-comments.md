@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Can you imagine playing football at the very top level when you're 41 years old? That's a huge age for a player, especially someone who runs as much as Cristiano Ronaldo. Yet, the football world is buzzing because CR7 himself has talked about this very idea. Let's dive into what he said and what it means for his incredible journey with the Portugal national team.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Can you imagine playing football at the very top level when you're 41 years old?
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Ageless Wonder: Cristiano Ronaldo's Enduring Magic
@@ -41,6 +43,7 @@ Cristiano Ronaldo is a name everyone knows, even if you're just starting to lear
 It's amazing how well he keeps playing, even as he gets older. Many players slow down or retire in their early 30s. But Cristiano Ronaldo age doesn't seem to stop him from breaking records and scoring goals. He continues to show incredible fitness and a strong desire to win, which really sets him apart.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It's amazing how well he keeps playing, even as he gets older. Many players slow
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### What Did CR7 Really Say About Playing at 41?
@@ -61,6 +65,7 @@ Recently, Cristiano Ronaldo made some comments that got everyone talking. He hin
 He said things like he wants to continue playing and "we'll see if I play until I'm 41, 42." This wasn't a promise, but more like a dream or a goal for himself. It shows his amazing ambition and that he's still pushing his limits. These kinds of declarations highlight his incredible self-belief.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He said things like he wants to continue playing and "we'll see if I play until 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 These comments were often made while discussing his current club, Al Nassr, in Saudi Arabia. Playing there has given him a new challenge and seems to have reignited his passion. He feels happy and settled, which definitely helps with thinking about a longer football future. It seems he's enjoying every moment on the field.

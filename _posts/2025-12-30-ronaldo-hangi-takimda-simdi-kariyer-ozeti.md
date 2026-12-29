@@ -22,6 +22,7 @@ Kariyer boyu süren muhteşem bir yolculukta, futbol dünyasının en büyük y�
 Ronaldo'nun kariyeri, genç bir yetenekten dünya çapında bir ikona dönüşmesinin hikayesidir. Her dönemde farklı meydan okumalarla karşılaştı ve her birinin üstesinden gelmeyi başardı. Şimdi onun futbol yolculuğuna birlikte göz atalım.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Ronaldo'nun kariyeri, genç bir yetenekten dünya çapında bir ikona dönüşme
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Ronaldo Hangi Takımda Şu An?
@@ -42,6 +44,7 @@ Merak ettiğiniz sorunun cevabı hemen burada: Cristiano Ronaldo şu an Suudi Ar
 Bu transfer, sadece Suudi Arabistan futbolu için değil, tüm dünya futbolu için büyük bir olay oldu. Ronaldo'nun gelişiyle ligin bilinirliği ve izlenme oranları inanılmaz derecede arttı. O, sadece bir futbolcu değil, aynı zamanda bir marka ve ilham kaynağı.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Bu transfer, sadece Suudi Arabistan futbolu için değil, tüm dünya futbolu i�
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Al Nassr formasıyla attığı gollerle takımına liderlik etmeye devam ediyor. Tecrübesi ve golcülük yetenekleriyle adından sıkça söz ettiriyor. **Ronaldo şu anki takımı** Al Nassr'da da büyük bir etki yaratmayı başardı.
@@ -62,6 +66,7 @@ Al Nassr formasıyla attığı gollerle takımına liderlik etmeye devam ediyor.
 Cristiano Ronaldo'nun futbol serüveni, Portekiz'in küçük bir adasında başladı ve onu dünyanın en büyük sahalarına taşıdı. Bu yolculukta birçok farklı kulüpte oynadı ve sayısız başarı elde etti. İşte **ronaldo kariyer kronolojisi** ve **ronaldo transfer geçmişi** detayları.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Cristiano Ronaldo'nun futbol serüveni, Portekiz'in küçük bir adasında başl
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Sporting CP Dönemi (2002-2003)

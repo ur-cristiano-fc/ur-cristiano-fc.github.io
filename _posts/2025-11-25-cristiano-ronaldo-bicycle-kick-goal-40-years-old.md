@@ -21,6 +21,7 @@ At 40 years old, **Cristiano Ronaldo** continues to redefine what is possible in
 This in-depth article explains the goal, the match context, fan reactions, comparisons, career timeline, and the lasting impact of Ronaldo’s legendary technique.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This in-depth article explains the goal, the match context, fan reactions, compa
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -41,6 +43,7 @@ This in-depth article explains the goal, the match context, fan reactions, compa
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This in-depth article explains the goal, the match context, fan reactions, compa
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Introduction
@@ -61,6 +65,7 @@ Very few athletes in history maintain elite performance into their late thirties
 The bicycle kick goal he recently delivered has ignited discussions among fans, journalists, analysts, and newcomers who want to understand how he continues thriving at such a high level. This article addresses key search intents, such as:
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The bicycle kick goal he recently delivered has ignited discussions among fans, 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 - How did the 40-year-old Cristiano Ronaldo score the bicycle kick?

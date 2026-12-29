@@ -21,6 +21,7 @@ He has transformed the game, captivated fans, and rewritten the record books. Yo
 ## The Journey Begins: A Global Superstar Arrives
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ He has transformed the game, captivated fans, and rewritten the record books. Yo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 On December 30, 2022, something big happened in football. Cristiano Ronaldo, one of the greatest players ever, signed for Saudi Arabian club Al Nassr. This move sent shockwaves across the globe, instantly putting the Saudi Pro League in the international spotlight. Many wondered how he would adapt to this new challenge.
@@ -41,6 +43,7 @@ His arrival wasn't just about playing games; it was about elevating an entire le
 ### The Buzz and Early Expectations
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ His arrival wasn't just about playing games; it was about elevating an entire le
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Everyone had big expectations for Cristiano Ronaldo in the Saudi Pro League. Fans eagerly waited to see his first match and, of course, his first goal. Would he still be the goal-scoring machine everyone knew? Could he truly make a significant impact on the league?
@@ -61,6 +65,7 @@ The initial buzz was immense, drawing millions of new eyes to the league. You sa
 ### First Steps: Goals and Adaptations
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The initial buzz was immense, drawing millions of new eyes to the league. You sa
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo quickly found his footing, showing flashes of his incredible talent. He scored his first goal for Al Nassr on February 3, 2023, from a penalty kick against Al-Fateh. This was just the beginning of his goal-scoring spree. You could see his determination to succeed in this new environment.

@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 ## Ronaldo Trophy Hunt Update!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Dimmable Lamp"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Get ready for some exciting news about one of the greatest football players ever! Cristiano Ronaldo is super close to winning his first **Cristiano Ronaldo Saudi League trophy**. Imagine the roar of the crowd and the joy on his face if **Al Nassr** lifts the championship! You're about to dive into all the thrilling details of this incredible journey.
@@ -41,6 +43,7 @@ This moment is a huge deal for Ronaldo and for football in Saudi Arabia. Everyon
 ## The Dream: A Saudi Pro League Title for CR7
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This moment is a huge deal for Ronaldo and for football in Saudi Arabia. Everyon
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Winning a league title is a special kind of victory in football. It means you were the best team over an entire season, showing skill and consistency every week. For Cristiano Ronaldo, adding a **Cristiano Ronaldo Saudi League trophy** would be a new chapter in his legendary career.
@@ -61,6 +65,7 @@ It’s more than just another medal; it’s a sign that he can lead a team to gl
 For **Al Nassr**, this trophy means even more after a long **trophy drought**. They have been waiting for a big win, and having a superstar like Ronaldo makes the wait even more intense. This is their chance to make history with one of the biggest names in sports.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ For **Al Nassr**, this trophy means even more after a long **trophy drought**. T
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine the celebrations and the happiness for the fans who have stood by their team. A **Cristiano Ronaldo Saudi League trophy** would bring so much joy to the club and its supporters. It would truly be a dream come true for everyone involved.

@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 **H2. The Journey So Far: A Football Legend's World Cup Story**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo has graced the *World Cup* stage many times before. He first appeared in 2006, a young talent ready to explode onto the scene. Since then, he has represented the *Portugal national team* in every subsequent tournament. Each appearance has added another chapter to his legendary career.
@@ -42,6 +44,7 @@ You've probably seen many of his incredible *Ronaldo goals*. From powerful heade
 **H3. Ronaldo's World Cup Appearances: A Glimpse into History**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ You've probably seen many of his incredible *Ronaldo goals*. From powerful heade
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let's look back at his journey on *soccer's biggest stage*. Each tournament offered different challenges and triumphs for the *Portugal national team*. His hunger to win has always been clear for you to see.
@@ -65,6 +69,7 @@ Let's look back at his journey on *soccer's biggest stage*. Each tournament offe
 These tournaments have shaped his *Ronaldo legacy*. He's always given his all for the *Portugal national team*. Now, as *Cristiano Ronaldo World Cup 2022* approaches, you can feel the excitement building.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -76,6 +81,7 @@ These tournaments have shaped his *Ronaldo legacy*. He's always given his all fo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 **H4. Memorable Ronaldo Goals and Moments**

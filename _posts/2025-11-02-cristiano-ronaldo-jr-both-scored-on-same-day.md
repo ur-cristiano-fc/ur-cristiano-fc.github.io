@@ -23,6 +23,7 @@ On an extraordinary day for football fans worldwide, Cristiano Ronaldo and his s
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ On an extraordinary day for football fans worldwide, Cristiano Ronaldo and his s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
  From Al-Nassr to Portugal’s youth teams, the Ronaldo name continues to define excellence, passion, and determination.
@@ -43,6 +45,7 @@ On an extraordinary day for football fans worldwide, Cristiano Ronaldo and his s
 ## The Historic Day: A Tale of Two Goals
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ On an extraordinary day for football fans worldwide, Cristiano Ronaldo and his s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The world of football witnessed a beautiful parallel as both Cristiano Ronaldo and his son Cristiano Jr. scored goals for their respective teams on the same day. Cristiano Ronaldo netted one for **Al-Nassr** in the Saudi Pro League, while his son, **Cristiano Jr.**, celebrated his own goal while representing **Portugal’s U-16 team**. This synchronicity marked not just a statistical coincidence, but a profound emotional moment — a father and son achieving the same feat in different stages of their footballing journeys.
@@ -63,6 +67,7 @@ Football fans across the world flooded social media platforms, celebrating this 
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Football fans across the world flooded social media platforms, celebrating this 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo’s Performance: Still Defying Time

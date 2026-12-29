@@ -21,6 +21,7 @@ Get ready for an incredible moment in football history. Cristiano Ronaldo, the l
 Imagine scoring 1000 goals in your professional career. This epic achievement would cement his place even further as one of the greatest athletes ever. You get to witness this historic chase unfold right before your eyes.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine scoring 1000 goals in your professional career. This epic achievement wo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just about one more goal; it's about a thousand moments of brilliance. It’s about skill, dedication, and an unyielding will to win. Let’s dive into the journey of an undisputed king of football.
@@ -41,6 +43,7 @@ This isn't just about one more goal; it's about a thousand moments of brilliance
 Cristiano Ronaldo's career has been nothing short of spectacular. From a young talent at Sporting Lisbon to a global superstar, he has captivated fans worldwide. His journey has taken him through some of the biggest clubs in football. You've likely seen him shine at Manchester United, Real Madrid, and Juventus.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo's career has been nothing short of spectacular. From a young t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Each club saw him break new **football records** and redefine what's possible. Now, he continues his incredible run with Al Nassr in Saudi Arabia. Every match brings him closer to this unprecedented **soccer milestones**.
@@ -61,6 +65,7 @@ You might be wondering, "how many goals does Ronaldo have?" The answer is always
 ### From Humble Beginnings to Global Icon
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You might be wondering, "how many goals does Ronaldo have?" The answer is always
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo started his professional journey in Portugal with Sporting CP. Even then, his talent was undeniable, hinting at the bright future ahead. He quickly caught the eye of top European clubs. You could see the raw potential even in those early days.

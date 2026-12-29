@@ -21,6 +21,7 @@ Welcome, football fans, to a truly historic moment in the beautiful game! Today,
 You are about to dive into the incredible story of a player who defied time and expectations. Cristiano Ronaldo has not only participated in an astounding six FIFA World Cups but has also scored a goal in each of them. This is an absolutely mind-blowing feat, setting a new standard for football legends everywhere.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You are about to dive into the incredible story of a player who defied time and 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This remarkable achievement firmly places him at the very pinnacle of the sport. It highlights his incredible longevity, unwavering dedication, and unmatched scoring prowess on the biggest stage. Get ready to explore the journey of the player who just secured his place as the undisputed World Cup king.
@@ -41,6 +43,7 @@ This remarkable achievement firmly places him at the very pinnacle of the sport.
 Imagine playing in six separate World Cup tournaments over two decades. Now, imagine scoring at least one goal in every single one of those tournaments. This is precisely the unbelievable Cristiano Ronaldo World Cup record we are celebrating today. It is a testament to his enduring brilliance and passion for the game.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine playing in six separate World Cup tournaments over two decades. Now, ima
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This historic achievement transcends mere statistics; it speaks volumes about his physical and mental fortitude. No other player in the long and storied FIFA World Cup history has ever managed to achieve such a consecutive scoring streak across so many editions. You are witnessing a moment that truly redefines what is possible in international football.
@@ -61,6 +65,7 @@ It's not just about showing up; it's about consistently delivering when it matte
 ### Why Six World Cups and Six Goals is So Special
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ It's not just about showing up; it's about consistently delivering when it matte
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This particular historic achievement is special for many compelling reasons. Firstly, playing in six World Cups demands incredible physical conditioning and discipline. It means maintaining an elite level of performance for over two decades in one of the most demanding sports on Earth.

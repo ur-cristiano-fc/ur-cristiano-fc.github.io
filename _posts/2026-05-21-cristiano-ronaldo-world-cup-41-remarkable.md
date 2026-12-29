@@ -21,6 +21,7 @@ CR7 is truly defying age at 41! Imagine seeing a player still dazzling on the bi
 ## The Dream of `Cristiano Ronaldo World Cup 41`: An Unbelievable Goal
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 is truly defying age at 41! Imagine seeing a player still dazzling on the bi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is one of the greatest football players ever. He has won so many awards and broken countless records. Now, he might play in the 2026 World Cup when he is 41 years old. This would be a truly amazing `remarkable achievement`.
@@ -41,6 +43,7 @@ Many wonder, `will ronaldo play 2026 world cup`? It seems like a huge task for a
 He always pushes himself to be the best. His dedication to fitness is legendary, setting him apart. This incredible drive might just make the dream of `Cristiano Ronaldo World Cup 41` come true. It shows his unbelievable `CR7 longevity`.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He always pushes himself to be the best. His dedication to fitness is legendary,
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Look at `Cristiano Ronaldo Age` and His Incredible Career
@@ -61,6 +65,7 @@ Right now, `cristiano ronaldo age` makes him one of the oldest players still per
 He has played for some of the biggest clubs in the world. Teams like Manchester United, Real Madrid, and Juventus have all seen his magic. Each club saw him score goal after goal, winning many trophies. This long and successful journey makes his potential return to the World Cup at 41 even more special.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He has played for some of the biggest clubs in the world. Teams like Manchester 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His commitment to training and diet is unmatched. He eats very carefully and trains every single day. This is why he stays in such amazing shape. It’s what makes `football longevity` a real thing for him.

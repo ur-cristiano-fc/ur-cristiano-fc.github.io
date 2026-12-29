@@ -22,6 +22,7 @@ The black and white soccer ball is one of the most recognizable symbols of footb
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ The black and white soccer ball is one of the most recognizable symbols of footb
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Introduction: The Iconic Black & White Soccer Ball
@@ -42,6 +44,7 @@ When people imagine a soccer ball, they often picture a classic design of black 
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ When people imagine a soccer ball, they often picture a classic design of black 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article explores the Telstar soccer ball history, the reasons behind its color scheme, and the influence of the 1960s World Cup ball design on today’s soccer culture.
@@ -62,6 +66,7 @@ This article explores the Telstar soccer ball history, the reasons behind its co
 ### The Birth of the Telstar
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ This article explores the Telstar soccer ball history, the reasons behind its co
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The Adidas Telstar debuted in the 1970 FIFA World Cup in Mexico, but its development began in the late 1960s. Prior to the Telstar, soccer balls were typically made of brown leather with stitched panels. These balls were often hard to see on black-and-white televisions, which were the primary medium for football broadcasts at the time.

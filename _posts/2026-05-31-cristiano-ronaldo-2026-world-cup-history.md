@@ -21,6 +21,7 @@ CR7, 2026 World Cup history!
 ## Cristiano Ronaldo and the Unforgettable Journey to 2026
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7, 2026 World Cup history!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine seeing one of the greatest football players ever step onto the World Cup stage one more time. That's the dream for many fans as we look towards the **Cristiano Ronaldo 2026 World Cup** journey. It could be an incredible moment in sports history, making him a true legend forever.
@@ -41,6 +43,7 @@ You might be wondering if this is really possible for CR7. Well, Cristiano Ronal
 This article will explore the exciting possibility of **Cristiano Ronaldo 2026 World Cup participation**. We will look at his past World Cup adventures and the new **World Cup records** he might break. Get ready to dive into the future of a football icon.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This article will explore the exciting possibility of **Cristiano Ronaldo 2026 W
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### CR7's World Cup Story So Far: A Glimpse into Greatness
@@ -61,6 +65,7 @@ Cristiano Ronaldo has already played in many World Cups, showing his skills on t
 You might remember him as a young, quick winger or as a powerful goalscorer. Ronaldo has changed and grown with the **Portugal national team** over the years. His journey is a testament to his enduring talent and passion for the game.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You might remember him as a young, quick winger or as a powerful goalscorer. Ron
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He has already made his mark on **World Cup records** with his scoring prowess. Now, he aims to extend his legacy even further. You will learn all about the records he could set in 2026.

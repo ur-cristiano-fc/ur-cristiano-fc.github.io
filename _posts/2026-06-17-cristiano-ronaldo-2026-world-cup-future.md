@@ -21,6 +21,7 @@ Will CR7 make history again? That's the big question on every football fan's min
 You see, Cristiano Ronaldo is one of the greatest football players ever. He has broken so many records and won so many trophies. Now, as the years go by, people naturally ask about his future in international football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You see, Cristiano Ronaldo is one of the greatest football players ever. He has 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The next FIFA World Cup will be in 2026, hosted by the USA, Canada, and Mexico. This means Cristiano Ronaldo would be 41 years old by then. That's quite an age for a top-level footballer.
@@ -41,6 +43,7 @@ Let's dive into what Ronaldo himself has said about playing in the 2026 World Cu
 ## Ronaldo's Own Words: The Clues We Have
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Let's dive into what Ronaldo himself has said about playing in the 2026 World Cu
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 After the 2022 World Cup in Qatar, many people thought Ronaldo might retire from the Portugal national team. It was a tough tournament for him personally, and for Portugal. They lost in the quarter-finals, which was a sad moment.
@@ -61,6 +65,7 @@ But Cristiano Ronaldo quickly showed he wasn't ready to give up. He loves playin
 ### Keeping the Dream Alive
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ But Cristiano Ronaldo quickly showed he wasn't ready to give up. He loves playin
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 One important thing Ronaldo said came in March 2023. He mentioned feeling motivated to continue playing for the Portugal national team. He even spoke about reaching "200 caps" (games played) for Portugal, which he later achieved. This showed his commitment was still very strong.

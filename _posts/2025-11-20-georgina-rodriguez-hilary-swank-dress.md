@@ -22,6 +22,7 @@ Georgina Rodríguez captured global attention after arriving at a prestigious Wh
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Georgina Rodríguez captured global attention after arriving at a prestigious Wh
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why Did Georgina Rodríguez’s Dress Go Viral?
@@ -42,6 +44,7 @@ Georgina Rodríguez captured global attention after arriving at a prestigious Wh
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Georgina Rodríguez captured global attention after arriving at a prestigious Wh
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Comparison Table: Georgina Rodríguez vs Hilary Swank (2005 Oscars)
@@ -69,6 +73,7 @@ Georgina Rodríguez captured global attention after arriving at a prestigious Wh
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -80,6 +85,7 @@ Georgina Rodríguez captured global attention after arriving at a prestigious Wh
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Georgina Rodríguez at the White House: Why Her Look Mattered

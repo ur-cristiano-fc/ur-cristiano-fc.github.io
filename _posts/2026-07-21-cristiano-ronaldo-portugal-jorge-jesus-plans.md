@@ -21,6 +21,7 @@ CR7's Portugal Future Secure!
 **CR7 Set for Portugal Role Under Jorge Jesus: 'Never a Problem'**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's Portugal Future Secure!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It's exciting times for football fans, especially if you follow the **Portugal national team**. There's a lot of buzz about who might be the next coach. And guess what? The future of a certain legendary player seems very bright!
@@ -41,6 +43,7 @@ It looks like **Cristiano Ronaldo Portugal future** is secure, especially if Jor
 ## A New Chapter for Portugal?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It looks like **Cristiano Ronaldo Portugal future** is secure, especially if Jor
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The air is buzzing with rumors and hopes about who will lead the **Portugal national team**. Many names are being talked about. One name, Jorge Jesus, is getting a lot of attention. He's a very famous coach.
@@ -61,6 +65,7 @@ Imagine a world where **cristiano ronaldo portugal coach** is someone like Jorge
 This potential new setup has everyone talking about **Ronaldo Euro 2024**. Will he play a big part? It certainly seems like he will. The signs are looking good for Portugal.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This potential new setup has everyone talking about **Ronaldo Euro 2024**. Will 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Jorge Jesus: The Tactical Mind

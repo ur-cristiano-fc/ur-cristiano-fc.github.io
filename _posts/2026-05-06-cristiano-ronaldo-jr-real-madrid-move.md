@@ -21,6 +21,7 @@ specialfeature: "Jersey, Shorts"
 Imagine stepping onto the famous Santiago Bernabéu pitch, just like your dad did. You hear the fans cheering, and you're wearing the famous white shirt of Real Madrid. This dream might come true for Cristiano Ronaldo Jr., the son of the legendary Cristiano Ronaldo.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine stepping onto the famous Santiago Bernabéu pitch, just like your dad di
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many people are starting to talk excitedly about Cristiano Ronaldo Jr. possibly coming back to Real Madrid. This would be a super special moment for him and for all the football fans. You might be wondering, "Is Cristiano Ronaldo Jr joining Real Madrid?" Let's find out!
@@ -41,6 +43,7 @@ Many people are starting to talk excitedly about Cristiano Ronaldo Jr. possibly 
 Picture this: a young boy, just like you, but with a famous dad who is one of the best footballers ever. That boy is Cristiano Ronaldo Jr. He loves football, just like his dad, and he's really good at it!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Picture this: a young boy, just like you, but with a famous dad who is one of th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His dream, and maybe his dad's dream too, is to play for a super big club like Real Madrid. This club holds a very special place in their hearts. It's like a family home for them in the football world.
@@ -61,6 +65,7 @@ His dream, and maybe his dad's dream too, is to play for a super big club like R
 Cristiano Ronaldo Jr. is the eldest son of the football superstar, Cristiano Ronaldo. He was born in 2010, which means he's now a young teenager with lots of energy. He often appears with his dad and plays football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo Jr. is the eldest son of the football superstar, Cristiano Ron
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might know him as "Cristianinho" or "Mini Ronaldo." He has grown up around football pitches and stadiums his whole life. It's no surprise he loves the game so much.

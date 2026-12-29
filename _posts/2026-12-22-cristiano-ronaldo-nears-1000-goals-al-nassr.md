@@ -21,6 +21,7 @@ Only 9 goals away! You are watching history happen right before your eyes.
 Every single time he steps onto the pitch, the legendary player breaks new ground. If you love sports, you know this journey is unlike anything we have ever seen before.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Every single time he steps onto the pitch, the legendary player breaks new groun
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Epic Race to Cristiano Ronaldo 1000 Goals
@@ -41,6 +43,7 @@ You might wonder how close the star is to making history right now. Following a 
 This recent **Cristiano Ronaldo brace** pushed his numbers to a staggering height. You are witnessing the ultimate **football record** being chased in real-time. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This recent **Cristiano Ronaldo brace** pushed his numbers to a staggering heigh
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Understanding the Journey of CR7 Goals
@@ -61,6 +65,7 @@ You need to know that scoring this much takes over twenty years of hard work. Fr
 Every single match brings him closer to the ultimate milestone. You can see his dedication in every shot he takes.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Every single match brings him closer to the ultimate milestone. You can see his 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Breaking Down the Al Nassr Match Magic

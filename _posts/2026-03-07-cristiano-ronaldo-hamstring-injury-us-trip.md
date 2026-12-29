@@ -22,6 +22,7 @@ CR7 out for US trip? That's the big question on everyone's mind right now. We ar
 This is a piece of **football news** that has really caught the world's attention. Let's dive deep into what we know about this situation. We want to understand if **CR7 hamstring** trouble means he will be staying home.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This is a piece of **football news** that has really caught the world's attentio
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Worrying **Cristiano Ronaldo Injury**
@@ -42,6 +44,7 @@ Recently, reports started swirling about **Cristiano Ronaldo injury**. It appear
 You might be asking yourself, "When did this happen?" Early reports, some from places like *Diario AS*, mentioned the injury happened during a game. Ronaldo felt some discomfort and had to leave the field.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ You might be asking yourself, "When did this happen?" Early reports, some from p
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This immediately raised alarms for his fans. People started to worry about his availability for upcoming games. Everyone knows how important he is to the **Portugal national team**.
@@ -62,6 +66,7 @@ This immediately raised alarms for his fans. People started to worry about his a
 A hamstring injury happens to the muscles at the back of your thigh. These muscles are super important for running and jumping. They help you move your legs quickly.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ A hamstring injury happens to the muscles at the back of your thigh. These muscl
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When you strain or pull a hamstring, it can be very painful. Doctors often grade these injuries based on how bad they are. A grade 1 is mild, but a grade 3 is a complete tear.

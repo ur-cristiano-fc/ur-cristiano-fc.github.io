@@ -22,6 +22,7 @@ If you are looking for the best Cristiano Ronaldo quotes to use as social media 
 Whether you want to share his mindset on success, fitness, football, or life, you will find the perfect caption here. This guide is SEO-optimized to help you quickly find quotes that not only boost your social media presence but also connect with fans who admire Cristiano Ronaldo’s legendary career.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Whether you want to share his mindset on success, fitness, football, or life, yo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -42,6 +44,7 @@ Whether you want to share his mindset on success, fitness, football, or life, yo
 Cristiano Ronaldo is more than just a football legend; he is a global icon. Millions of fans follow his journey for motivation, inspiration, and life lessons. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Cristiano Ronaldo is more than just a football legend; he is a global icon. Mill
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -62,6 +66,7 @@ His words, like his performances on the field, are powerful and influential. Man
 These quotes not only make your posts stand out but also reflect strength, discipline, and ambition.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ These quotes not only make your posts stand out but also reflect strength, disci
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In this detailed blog, we’ll cover:

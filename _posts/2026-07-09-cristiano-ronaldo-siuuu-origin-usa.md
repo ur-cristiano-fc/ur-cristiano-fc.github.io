@@ -21,6 +21,7 @@ cr7s-iconic-siuuu-born-in-the-usa.md
 CR7's Siuuu: USA Secret! You know Cristiano Ronaldo, right? He's one of the greatest football players ever. And you definitely know his famous "Siuuu" celebration!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's Siuuu: USA Secret! You know Cristiano Ronaldo, right? He's one of the grea
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many people wonder about the **Cristiano Ronaldo Siuuu origin**. Where did this incredible move come from? Get ready for a surprise, because the answer is actually quite amazing.
@@ -41,6 +43,7 @@ Many people wonder about the **Cristiano Ronaldo Siuuu origin**. Where did this 
 The "Siuuu" is more than just a shout. It's a powerful jump, a perfect turn, and a loud cry that echoes in stadiums around the world. Every time Cristiano Ronaldo scores, you see him leap into the air. Then he spins and lands with his arms outstretched.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The "Siuuu" is more than just a shout. It's a powerful jump, a perfect turn, and
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 And just as he lands, he lets out that iconic "Siuuu!" This **Cristiano Ronaldo celebration** makes crowds go wild. It is a signature move that everyone recognizes instantly.
@@ -61,6 +65,7 @@ You might think such a legendary celebration started on a grand stage like the C
 ## The USA Connection: Where It All Began
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You might think such a legendary celebration started on a grand stage like the C
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Guess what? The **Cristiano Ronaldo Siuuu origin** actually happened in the United States of America! That's right, the land of burgers and baseball gave birth to this global football phenomenon. It was during a pre-season tour with his club, Real Madrid.

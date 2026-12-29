@@ -21,6 +21,7 @@ Do you ever wonder how famous people, especially those always in the spotlight, 
 Cristiano Ronaldo, known around the globe as CR7, is not just a superstar athlete. He is also a super dad to five amazing children. You might see him scoring goals and winning trophies, but off the pitch, his biggest wins are with his **CR7 family**. He has a beautiful way of making sure his children always feel loved and close to him, no matter how busy his life gets. This article will show you just how **Cristiano Ronaldo kids close** are to their famous father.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Cristiano Ronaldo, known around the globe as CR7, is not just a superstar athlet
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Heart of the CR7 Family
@@ -41,6 +43,7 @@ Cristiano Ronaldo is a father to Cristiano Jr., the twins Eva and Mateo, Alana M
 He makes sure that even with his demanding career, they are always a top priority. His life truly revolves around his **Ronaldo children**. It's clear that for him, family isn't just important; it's everything. His dedication to them is inspiring.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He makes sure that even with his demanding career, they are always a top priorit
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Everyday Moments: Ronaldo's Parenting Rituals
@@ -61,6 +65,7 @@ It’s easy to think a global superstar wouldn't have time for everyday things. 
 These routines are proof of how dedicated he is to **Ronaldo's fatherhood**. You can see how much effort he puts into these moments. It shows how much he loves his family.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ These routines are proof of how dedicated he is to **Ronaldo's fatherhood**. You
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Game Day Greetings

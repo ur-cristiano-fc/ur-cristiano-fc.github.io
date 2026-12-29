@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 ### CR7's Financial Dominance Grows
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Best Selling"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine a superstar whose earnings are so big, they keep growing bigger and bigger. That’s Cristiano Ronaldo for you, often called CR7. He’s not just a football legend; he’s a money-making machine. His financial power is truly amazing.
@@ -41,6 +43,7 @@ You might wonder how someone can earn so much. Cristiano Ronaldo’s income stre
 ### The King of Earnings: How CR7 Does It
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might wonder how someone can earn so much. Cristiano Ronaldo’s income stre
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo makes money from many different places. It's not just his football salary, though that's a huge part. He also earns big from famous brands and his own businesses. This is how he builds his amazing **CR7 wealth**.
@@ -61,6 +65,7 @@ His ability to earn so much makes him one of the **highest paid footballers** in
 #### Salary Powerhouse: A Golden Contract
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His ability to earn so much makes him one of the **highest paid footballers** in
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When Cristiano Ronaldo joined Al Nassr in Saudi Arabia, his salary exploded. He signed a deal that pays him an incredible amount each year. This move dramatically increased his **CR7 income**. It instantly made him one of the highest-paid athletes on the planet.

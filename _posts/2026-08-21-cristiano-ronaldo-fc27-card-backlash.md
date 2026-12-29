@@ -21,6 +21,7 @@ CR7 FC 27 card joke! That's what many fans are screaming from the rooftops. The 
 It seems EA Sports FC has made a decision that has truly upset the gaming community. This new card for a legendary player has sparked a huge debate. People are using words like "outrage" and "joke" to describe their feelings.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ It seems EA Sports FC has made a decision that has truly upset the gaming commun
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just about a game; it's about a football icon. Fans expect greatness from Cristiano Ronaldo, even in a video game. But his supposed FC 27 ratings have left many scratching their heads.
@@ -41,6 +43,7 @@ What exactly is going on with the Cristiano Ronaldo FC 27 card? Why is there so 
 ## Unpacking the Cristiano Ronaldo FC 27 Card Controversy
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ What exactly is going on with the Cristiano Ronaldo FC 27 card? Why is there so 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The air is thick with disappointment regarding the Cristiano Ronaldo FC 27 card. Early leaks and rumors about his FC 27 ratings suggest a significant drop. This decrease has not been taken lightly by his loyal fanbase.
@@ -61,6 +65,7 @@ Many believe that EA Sports FC has gone too far this time. They feel that even a
 The focus keyword, Cristiano Ronaldo FC 27 card, is everywhere online. People are furiously searching for answers and confirmation. They want to know if these low stats are really true.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The focus keyword, Cristiano Ronaldo FC 27 card, is everywhere online. People ar
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### What's Ronaldo's FC 27 Rating and Why It Matters

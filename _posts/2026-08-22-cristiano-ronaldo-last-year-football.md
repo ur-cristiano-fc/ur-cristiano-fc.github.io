@@ -21,6 +21,7 @@ CR7's Final Season Beckons?
 Imagine a football world without Cristiano Ronaldo. It might be hard to picture, right? Well, recent hints from the superstar himself suggest that his incredible journey on the pitch might be closer to its end than we thought. Fans everywhere are starting to wonder: is this truly his last season playing the beautiful game?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine a football world without Cristiano Ronaldo. It might be hard to picture,
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This news has made many people think about **Cristiano Ronaldo retirement**. You might be feeling a mix of sadness and excitement for what comes next in his life. Let's explore what he said and what it could mean for his amazing **Ronaldo career**.
@@ -41,6 +43,7 @@ This news has made many people think about **Cristiano Ronaldo retirement**. You
 Lately, Cristiano Ronaldo has dropped some clues about his future. These hints weren't super direct, like a big announcement, but more like thoughtful comments. He spoke about his life, his family, and how much longer he feels he can play at the very top level.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Lately, Cristiano Ronaldo has dropped some clues about his future. These hints w
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 These statements have made everyone ask: "is CR7 retiring?" He mentioned feeling happy and fulfilled with his **football future** and his current club, **Al Nassr**. This kind of talk often comes from athletes who are thinking about their next steps.
@@ -61,6 +65,7 @@ It's a huge moment for fans because it signals a potential end to an era. You mi
 ## H2: A Legendary Journey: The Ronaldo Career Unfolds
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ It's a huge moment for fans because it signals a potential end to an era. You mi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 To understand why this potential retirement is so big, we need to look back at his amazing **Ronaldo career**. Cristiano Ronaldo started as a dazzling young winger at Sporting Lisbon in Portugal. He quickly showed everyone he was special with his speed and tricks.

@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 ### Unexpected CR7 glory?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine a football legend making a big move to a new league, and suddenly, everyone is talking about them again. That's exactly what's happening with Cristiano Ronaldo, often called CR7, in Saudi Arabia. Many thought his time at the very top was winding down, but he's proving everyone wrong in spectacular fashion. You might be surprised by how well he's doing.
@@ -42,6 +44,7 @@ His journey with **Al Nassr** in the **Saudi Pro League** has become a truly cap
 ### The Golden Age of CR7 in Saudi Arabia
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ His journey with **Al Nassr** in the **Saudi Pro League** has become a truly cap
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When **Cristiano Ronaldo** joined **Al Nassr**, it was huge news around the world. People wondered if he could still perform at an elite level, or if this was just a final chapter. He quickly silenced the doubters with a flurry of amazing **CR7 goals**. His scoring prowess has been absolutely remarkable.
@@ -62,6 +66,7 @@ He arrived with immense pressure, but he has thrived under it, leading his team 
 ### The Unfolding Golden Boot Race
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ He arrived with immense pressure, but he has thrived under it, leading his team 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The battle for the **Cristiano Ronaldo Golden Boot** is heating up, and it's one of the most exciting parts of the **Saudi Pro League** season. CR7 has been absolutely relentless in front of goal. His **CR7 goals** have consistently put him at the top of the scoring charts, showcasing his legendary finishing ability.

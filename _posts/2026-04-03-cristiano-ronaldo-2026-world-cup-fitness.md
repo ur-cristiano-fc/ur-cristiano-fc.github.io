@@ -21,6 +21,7 @@ CR7's World Cup Future?
 Is Cristiano Ronaldo aiming for another World Cup? Many fans, like you, are wondering if we will see the legendary player at the **Cristiano Ronaldo 2026 World Cup**. His current manager, Roberto Martinez, has recently shared some very interesting thoughts on this topic. It’s a question that sparks huge excitement across the football world.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Is Cristiano Ronaldo aiming for another World Cup? Many fans, like you, are wond
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Roberto Martinez's Views on Cristiano Ronaldo 2026 World Cup
@@ -41,6 +43,7 @@ Portugal's head coach, Roberto Martinez, has openly discussed the possibility of
 He has shared his trust in **Cristiano Ronaldo fitness**. Martinez thinks that if Ronaldo continues his current level, he could absolutely be part of the squad. This isn't just wishful thinking; it's based on what he sees every day. The coach is truly impressed by Ronaldo's dedication and physical condition.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He has shared his trust in **Cristiano Ronaldo fitness**. Martinez thinks that i
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Martinez's **Roberto Martinez comments** suggest that age is just a number for Ronaldo. He focuses more on performance and impact. This perspective is a huge boost for anyone asking, "will ronaldo play 2026 world cup?"
@@ -61,6 +65,7 @@ Martinez's **Roberto Martinez comments** suggest that age is just a number for R
 When we talk about **Cristiano Ronaldo fitness**, we're not just talking about being in good shape. We're talking about an elite level of athletic prowess. Martinez understands this unique aspect of Ronaldo's career. He knows that Ronaldo’s commitment to his body is second to none.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ When we talk about **Cristiano Ronaldo fitness**, we're not just talking about b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This dedication is what allows him to compete with much younger players. His ability to recover and perform consistently is key. You can see this in his performances week in, week out. It truly sets him apart from many others.

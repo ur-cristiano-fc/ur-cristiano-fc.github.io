@@ -23,6 +23,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 **CR7's Legacy Lives On**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Football fans everywhere just witnessed a truly amazing moment. A young star, Kylian Mbappe, did something incredible. He broke a goal-scoring record that belonged to the legendary Cristiano Ronaldo in the Champions League. This news got everyone talking, but it also made us remember just how amazing Cristiano Ronaldo truly is.
@@ -43,6 +45,7 @@ This blog post will explore Mbappe's new achievement and then dive deep into the
 ### Kylian Mbappe's Stunning Achievement
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ This blog post will explore Mbappe's new achievement and then dive deep into the
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Kylian Mbappe is a football superstar who plays for Paris Saint-Germain. He is incredibly fast and scores a lot of goals. Recently, he achieved a new milestone in the **Champions League**.
@@ -63,6 +67,7 @@ Mbappe scored his 40th goal in the competition before his 24th birthday. This is
 ### The Mbappe CR7 Goals Record Explained
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Mbappe scored his 40th goal in the competition before his 24th birthday. This is
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo previously held the record for the most **Champions League** goals before turning 24. Ronaldo had 37 goals when he was that age. Mbappe, with his stunning pace and skill, has now surpassed that number. He set a new benchmark for young goalscorers.

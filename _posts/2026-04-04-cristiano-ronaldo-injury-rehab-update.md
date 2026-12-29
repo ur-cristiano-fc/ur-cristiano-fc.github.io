@@ -21,6 +21,7 @@ Ronaldo's comeback is near! Football fans everywhere are buzzing with excitement
 He has been working incredibly hard, dedicating himself completely to his recovery. This focus shows just how much he loves the game and his team, Al Nassr. Everyone is eager to see him back, playing the beautiful game we all adore.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ He has been working incredibly hard, dedicating himself completely to his recove
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 <br>
@@ -41,6 +43,7 @@ He has been working incredibly hard, dedicating himself completely to his recove
 When a player like Cristiano Ronaldo gets injured, it's a big deal. You might wonder what happens next for a superstar after an injury occurs. The answer is a lot of dedicated *sports rehab* work, every single day.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ When a player like Cristiano Ronaldo gets injured, it's a big deal. You might wo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo, often called CR7, is known for his amazing fitness and hard work ethic. This spirit is exactly what's helping him now during his *Ronaldo recovery* period. He’s pushing himself to get stronger, quicker, and ready to play again.
@@ -61,6 +65,7 @@ Ronaldo, often called CR7, is known for his amazing fitness and hard work ethic.
 ### Understanding the Injury: What Happened?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Ronaldo, often called CR7, is known for his amazing fitness and hard work ethic.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 While specific details about Ronaldo's injury are often kept somewhat private, we know it affected his ability to play. It was enough to keep him off the field, which is rare for someone who plays so much. This situation definitely sent ripples through the *football injury news* world.

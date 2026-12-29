@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 Şu an dünya futbolunun en büyük yıldızlarından Cristiano Ronaldo'nun hangi takımda olduğunu merak mı ediyorsunuz? Birçok futbolsever gibi siz de bu efsanevi oyuncunun güncel durumu hakkında bilgi arıyorsunuz. Merak etmeyin, tüm detayları sizin için derledik.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Peki, **ronaldo hangi takımda şimdi**? **Şu an** oynamakta olduğu kulüp ve ligin tüm ayrıntılarını bu yazıda bulacaksınız. Gelin, Ronaldo'nun kariyerindeki bu yeni ve heyecan verici döneme yakından bakalım.
@@ -42,6 +44,7 @@ Peki, **ronaldo hangi takımda şimdi**? **Şu an** oynamakta olduğu kulüp ve 
 Cristiano Ronaldo, kariyerinin son dönemecinde Suudi Arabistan'ın köklü kulüplerinden birinde top koşturuyor. Bu transfer, dünya futbol gündemine bomba gibi düşmüştü. Şimdi detaylara inelim.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Cristiano Ronaldo, kariyerinin son dönemecinde Suudi Arabistan'ın köklü kul�
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 **ronaldo şu an hangi kulüpte** diye soracak olursanız, cevabı Al Nassr FC'dir. Bu takım, Suudi Arabistan'ın başkenti Riyad'da yer alıyor. Ronaldo, Aralık 2022'de bu önemli kulübe katıldı.
@@ -62,6 +66,7 @@ Cristiano Ronaldo, kariyerinin son dönemecinde Suudi Arabistan'ın köklü kul�
 Al Nassr FC, Suudi Arabistan'ın en başarılı futbol kulüplerinden biridir. Sarı-lacivert renklere sahip olan bu kulüp, taraftar desteğiyle de biliniyor. Ronaldo'nun gelişiyle birlikte kulübün popülaritesi dünya çapında arttı.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Al Nassr FC, Suudi Arabistan'ın en başarılı futbol kulüplerinden biridir. S
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo, Al Nassr formasıyla sahaya çıktığından beri takımın en önemli oyuncularından biri haline geldi. O, sadece bir golcü değil, aynı zamanda takımın lideri konumunda. Takıma büyük bir deneyim ve motivasyon getirdi.

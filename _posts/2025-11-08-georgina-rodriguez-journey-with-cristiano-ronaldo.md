@@ -22,6 +22,7 @@ Georgina Rodríguez has become a familiar name around the world, not only as the
 ## Introduction
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Georgina Rodríguez has become a familiar name around the world, not only as the
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When the name Georgina Rodríguez appears in global conversation, it often comes with references to fame, lifestyle, and football culture. However, behind the spotlight exists a complex personal story marked by resilience, personal growth, and dedication. Georgina is widely known as the partner of Cristiano Ronaldo, but her identity and influence extend far beyond that role.
@@ -48,6 +50,7 @@ This exploration focuses on:
 - Her evolving role as a public figure
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -59,6 +62,7 @@ This exploration focuses on:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The goal is to understand Georgina Rodríguez not simply as a partner to a global athlete, but as a woman who continues to form her own path.
@@ -68,6 +72,7 @@ The goal is to understand Georgina Rodríguez not simply as a partner to a globa
 Georgina Rodríguez was born in Argentina and raised in the Spanish region of Aragon. Her childhood was not surrounded by luxury or global recognition. Instead, her formative years mirrored the upbringing of many young individuals who grow up valuing hard work, community, and family stability.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -79,6 +84,7 @@ Georgina Rodríguez was born in Argentina and raised in the Spanish region of Ar
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Growing up, Georgina developed:

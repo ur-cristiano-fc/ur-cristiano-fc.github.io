@@ -22,6 +22,7 @@ Cristiano Ronaldo’s family life often attracts as much attention as his footba
 Cristiano Ronaldo is one of football’s most recognisable figures, but beyond the stadium lights and record-breaking goals lies a family life that fans worldwide follow closely. Central to that interest are **Eva and Mateo**, the twins born in June 2017. They’ve grown from infants who grabbed headlines into lively children who regularly feature in family photos and public celebrations.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Cristiano Ronaldo is one of football’s most recognisable figures, but beyond t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -44,6 +46,7 @@ Eva Maria and Mateo Ronaldo were born on June 8, 2017. The arrival of the twins 
 <script async src="//www.instagram.com/embed.js"></script>
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ Eva Maria and Mateo Ronaldo were born on June 8, 2017. The arrival of the twins 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 From their first photos, Eva and Mateo immediately caught public attention — Eva with her sweet smile and Mateo with his playful spirit. Both children have appeared in family gatherings, birthday celebrations, and on social media posts shared by their parents.
@@ -64,6 +68,7 @@ From their first photos, Eva and Mateo immediately caught public attention — E
 While Cristiano Ronaldo is their biological father, Georgina Rodríguez plays an important role as their primary caregiver and public-facing parent figure. Georgina and Ronaldo met in 2016 and have built a blended family together that includes:
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -75,6 +80,7 @@ While Cristiano Ronaldo is their biological father, Georgina Rodríguez plays an
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 * Cristiano Jr. (born 2010)

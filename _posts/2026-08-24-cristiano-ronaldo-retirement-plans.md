@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 ### Is this CR7's farewell?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Best Selling"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine a world without Cristiano Ronaldo on the football field. For over two decades, he has been a shining star, scoring incredible goals and winning countless trophies. Now, the football world is buzzing with some surprising news.
@@ -41,6 +43,7 @@ Cristiano Ronaldo, often called CR7, recently dropped a hint that sent shockwave
 ### The Whisper Heard Around the World: "Probably My Last Year"
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo, often called CR7, recently dropped a hint that sent shockwave
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo shared his thoughts during a recent event. He spoke about his long career and what might be next. He said, "I'm still loving football, even at this age."
@@ -61,6 +65,7 @@ Then, he added a phrase that made everyone pause. He mentioned that this might b
 You can feel the excitement and sadness among fans worldwide. This isn't just about a player; it's about an era possibly concluding. Everyone is now wondering about the exact Cristiano Ronaldo retirement date.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You can feel the excitement and sadness among fans worldwide. This isn't just ab
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Look Back at a Legendary Career

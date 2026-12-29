@@ -21,6 +21,7 @@ Have you ever wondered how much money your favorite soccer stars make? Well, get
 This makes him the **highest-paid soccer player** in the world. It's a huge moment in sports, showing just how much impact one player can have. You're about to learn all about his amazing **Cristiano Ronaldo earnings record**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This makes him the **highest-paid soccer player** in the world. It's a huge mome
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Big Move: CR7 Joins Al-Nassr
@@ -41,6 +43,7 @@ Imagine moving to a new country and starting a new job, but your new job pays yo
 The **Al-Nassr contract** he signed was not just a simple agreement. It was a deal that changed the game for athlete salaries everywhere. This contract made headlines because of the incredible amount of money involved. It really showed the power of a global superstar like CR7.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The **Al-Nassr contract** he signed was not just a simple agreement. It was a de
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might be asking, "How much did he really make?" Well, his **CR7 salary** at Al-Nassr is truly astonishing. It shows how much value clubs place on top talent, especially someone with Ronaldo's incredible fame. This move was a game-changer for his finances and for the league he joined.
@@ -61,6 +65,7 @@ You might be asking, "How much did he really make?" Well, his **CR7 salary** at 
 When Cristiano Ronaldo joined Al-Nassr, it wasn't just about playing football. His **Al-Nassr contract** was a massive package deal. It included a huge annual salary, but also many other benefits and agreements. These added up to make him the world's top earner.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ When Cristiano Ronaldo joined Al-Nassr, it wasn't just about playing football. H
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The contract details involved not only playing for the club but also being an ambassador for the country. This means he helps promote Saudi Arabia's bid to host future major football events. Such an important role adds even more value to his overall earnings. You can often find reports on these massive deals from places like [Forbes.com](https://www.forbes.com).

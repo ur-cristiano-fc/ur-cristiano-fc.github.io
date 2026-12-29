@@ -21,6 +21,7 @@ Cristiano Ronaldo has done it again! He's just smashed a huge goal-scoring recor
 This is big news for all football fans, especially those who follow the Saudi Pro League. Cristiano Ronaldo Al Nassr record is now a staggering 104 goals. Can you believe it? He achieved this incredible milestone in just 117 appearances.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This is big news for all football fans, especially those who follow the Saudi Pr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 That's right, 104 amazing goals for his club, Al Nassr. This makes him the top scorer for Al Nassr in the history of the Saudi Pro League. He is truly becoming an Al Nassr legend with these impressive numbers.
@@ -41,6 +43,7 @@ That's right, 104 amazing goals for his club, Al Nassr. This makes him the top s
 Ronaldo joined Al Nassr in late 2022, and he has been scoring goals ever since. Everyone wondered if he could still perform at the highest level. He quickly showed everyone that he absolutely could. His arrival changed everything for the team and the league.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Ronaldo joined Al Nassr in late 2022, and he has been scoring goals ever since. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When we talk about Cristiano Ronaldo Al Nassr goals, we are talking about a lot of different types of goals. He scores with powerful shots, clever headers, and penalty kicks too. Each goal adds to his growing legend in Saudi Arabia.
@@ -61,6 +65,7 @@ His journey to 104 goals has been spectacular. You might remember some of his am
 He has been a consistent goal-scorer from day one. He didn't take long to find his rhythm. Many people watched his first games with great interest to see his magic. He certainly didn't disappoint anyone.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He has been a consistent goal-scorer from day one. He didn't take long to find h
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Every match he plays, there's a chance for more goals. This makes watching Al Nassr games very exciting for you and all his fans. You never know when he will pull off another incredible moment. His presence boosts the team's spirit and performance.

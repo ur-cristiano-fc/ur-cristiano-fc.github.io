@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Have you ever seen someone get a little bit cheeky, only for a superstar to remind them who's boss? That's exactly what happened with **Cristiano Ronaldo Al Nassr** recently. After a thrilling **Al Nassr vs Al Ahli** match, some post-match drama unfolded, and Ronaldo had the perfect response. He didn't just win the game; he won the argument with a powerful statement: "I have five."
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Have you ever seen someone get a little bit cheeky, only for a superstar to remi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This wasn't just any football news; it was a moment that perfectly captured **Ronaldo's attitude** and his incredible **CR7 legacy**. You might be wondering what exactly happened and why "five" is such a big deal. Let's dive into the world of one of football's greatest legends and understand this iconic moment.
@@ -41,6 +43,7 @@ This wasn't just any football news; it was a moment that perfectly captured **Ro
 The football pitch is a place of passion, excitement, and sometimes, a little bit of drama. Recently, **Cristiano Ronaldo Al Nassr** was playing in a high-stakes game against Al Ahli in the **Saudi Pro League**. These matches are always intense, with both teams fighting hard for victory. The fans are electric, and every move on the field is watched closely.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The football pitch is a place of passion, excitement, and sometimes, a little bi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The game was full of action, as you'd expect when Ronaldo is playing. Goals were scored, tackles were made, and the tension was palpable right up until the final whistle. It was after this exciting **Al Nassr vs Al Ahli** encounter that the famous moment happened, showing the world **Ronaldo's attitude** when faced with perceived disrespect.
@@ -61,6 +65,7 @@ The game was full of action, as you'd expect when Ronaldo is playing. Goals were
 After the final whistle blew, marking the end of the thrilling **Al Nassr vs Al Ahli** contest, players were walking off the field. This is often a time for handshakes and congratulations, but sometimes emotions run high. During this **post-match drama**, a specific incident caught everyone's attention, especially involving **Cristiano Ronaldo Al Nassr**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ After the final whistle blew, marking the end of the thrilling **Al Nassr vs Al 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Reports suggest that a fan or someone near the tunnel made a gesture or comment directed at Ronaldo. This action seemed to imply that another player, Lionel Messi, was superior. It was a direct challenge to the great forward's status and an attempt to belittle his achievements. Ronaldo, never one to back down, had to respond.

@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 Get ready to cheer, football fans! The incredible Cristiano Ronaldo has just been recognized for his amazing skills. He received a special award from the Saudi Pro League. This award celebrates one of his most spectacular goals for Al Nassr.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Get ready to cheer, football fans! The incredible Cristiano Ronaldo has just bee
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might have seen many of his goals before. But this one was truly out of this world. It was a moment of pure magic that left everyone speechless. The Saudi Pro League officially recognized his incredible *Cristiano Ronaldo acrobatic goal*.
@@ -41,6 +43,7 @@ You might have seen many of his goals before. But this one was truly out of this
 Imagine watching a football match, and suddenly something unbelievable happens. That's exactly what it felt like when Cristiano Ronaldo scored this particular goal. It was a *spectacular finish* that defied gravity and age. You could see the skill and power in every move he made.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine watching a football match, and suddenly something unbelievable happens. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The ball came flying towards him, seeming impossible to reach. But Ronaldo, with his famous athletic ability, jumped high into the air. He then perfectly connected with the ball using an amazing bicycle kick. This *Cristiano Ronaldo acrobatic goal* was a work of art.
@@ -61,6 +65,7 @@ The stadium erupted in cheers, and fans everywhere were amazed. Many people imme
 ### Why This Goal Earned the CR7 Acrobatic Goal Award
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The stadium erupted in cheers, and fans everywhere were amazed. Many people imme
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might wonder what makes a goal so special that it wins an award. Well, for the *CR7 acrobatic goal award*, it's about more than just scoring. It's about the difficulty, the artistry, and the impact of the goal. Ronaldo's goal checked all those boxes and more.

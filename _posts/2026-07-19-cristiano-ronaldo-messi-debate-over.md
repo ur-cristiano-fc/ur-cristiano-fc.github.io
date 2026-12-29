@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Is the GOAT debate over? For many years, football fans around the world have asked **who is the best footballer**. This question often sparks intense discussions about **soccer legends** Lionel Messi and Cristiano Ronaldo. People have argued fiercely in the ongoing **Messi Ronaldo debate**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Is the GOAT debate over? For many years, football fans around the world have ask
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might have heard your friends, family, or even commentators arguing about these two amazing players. It's a discussion that has shaped modern football for over a decade. Now, with recent events, many are wondering if the **Messi vs Ronaldo debate over** phrase is becoming true.
@@ -41,6 +43,7 @@ You might have heard your friends, family, or even commentators arguing about th
 The **Messi Ronaldo debate** isn't just about who scores more goals. It’s about different styles, different kinds of greatness, and what you value most in a player. Both players have pushed the limits of what we thought was possible in football. They have broken countless records.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The **Messi Ronaldo debate** isn't just about who scores more goals. It’s abou
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When you think about the **greatest of all time**, these two names always come up first. Their incredible careers have given us so many moments to cherish. They truly stand out as modern **soccer legends**.
@@ -61,6 +65,7 @@ When you think about the **greatest of all time**, these two names always come u
 **Lionel Messi** is often described as a wizard with the ball. He can dribble past many defenders as if they aren't even there. His ability to create goals for himself and his teammates is truly unique. You rarely see a player with such vision and control.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ When you think about the **greatest of all time**, these two names always come u
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Messi's Amazing Skills

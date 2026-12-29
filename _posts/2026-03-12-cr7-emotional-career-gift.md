@@ -22,6 +22,7 @@ Imagine a journey so incredible, so full of ups and downs, that it feels like a 
 His path is more than just about goals and trophies; it's about hard work, never giving up, and inspiring millions. This whole adventure is a wonderful **Cristiano Ronaldo emotional gift**, showing us what's possible. Get ready to explore the many chapters of his incredible **CR7 journey**, from humble beginnings to global superstardom. It's a journey filled with passion, dedication, and unforgettable moments that make it a genuine **Cristiano Ronaldo journey gift**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ His path is more than just about goals and trophies; it's about hard work, never
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Spark in Portugal: Sporting CP
@@ -42,6 +44,7 @@ Our story begins in a beautiful country called Portugal, where a young boy named
 Even at a young age, you could see he was special. He was fast, tricky, and loved to score goals. He quickly moved up through the youth teams, showing everyone his incredible talent. This early part of his **Cristiano Ronaldo career retrospective** is often overlooked, but it's where the foundation was built.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Even at a young age, you could see he was special. He was fast, tricky, and love
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He made his debut for the senior team at just 17 years old, which is super young for a professional player. People were already talking about him as someone to watch. This short time at Sporting CP was crucial, a brilliant starting point for what would become an amazing **football legacy**.
@@ -62,6 +66,7 @@ He made his debut for the senior team at just 17 years old, which is super young
 Soon, big clubs from all over Europe noticed this amazing talent. Sir Alex Ferguson, the legendary manager of Manchester United, was particularly impressed. In 2003, Cristiano Ronaldo moved to England to play for Manchester United, a huge club you might know. You can find out more about them here: [Manchester United Official Website](https://www.manutd.com/). This move was a huge step in his **CR7 journey**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Soon, big clubs from all over Europe noticed this amazing talent. Sir Alex Fergu
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When he arrived, he was given the famous number 7 shirt, which used to belong to legends like George Best and David Beckham. This was a lot of pressure, but Cristiano loved a challenge. He worked incredibly hard every single day, trying to get better and stronger. This period truly shaped his **Cristiano Ronaldo career retrospective**.

@@ -23,6 +23,7 @@ Are you a Cristiano Ronaldo fan or just curious about his legendary career? This
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Are you a Cristiano Ronaldo fan or just curious about his legendary career? This
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You will discover his most famous goals, record-breaking achievements, and unforgettable performances. Whether you are new to football or a long-time supporter, this guide will help you relive the best highlights of Cristiano Ronaldo’s journey.
@@ -43,6 +45,7 @@ You will discover his most famous goals, record-breaking achievements, and unfor
 ## Who Is Cristiano Ronaldo?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ You will discover his most famous goals, record-breaking achievements, and unfor
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is one of the greatest football players in history. Born in Portugal, he has played for top clubs like Manchester United, Real Madrid, Juventus, and Al Nassr. He is known for his incredible scoring ability, athleticism, and leadership on and off the field. Ronaldo has won many awards, including five Ballon d'Or trophies, and holds records for goals and appearances in major tournaments.
@@ -63,6 +67,7 @@ Cristiano Ronaldo is one of the greatest football players in history. Born in Po
 ## Why Are Cristiano Ronaldo’s Moments So Special?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Cristiano Ronaldo is one of the greatest football players in history. Born in Po
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo’s moments are special because he performs at the highest level under pressure. He scores in big games, breaks records, and inspires millions of fans. His work ethic, confidence, and skill make his career highlights unforgettable for anyone who loves football.

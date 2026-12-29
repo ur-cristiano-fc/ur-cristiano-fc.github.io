@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Welcome, football fans! Get ready, because we are about to witness something truly special. This is Ronaldo's last dance on the biggest stage of all. You're here to discover if this is Ronaldo's last World Cup, and what it means for Portugal.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Welcome, football fans! Get ready, because we are about to witness something tru
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The World Cup 2022 was a tournament filled with excitement and unforgettable moments. For many, it marked a potential farewell for one of football's greatest. We are talking about Cristiano Ronaldo and his incredible journey with the Portugal national team.
@@ -41,6 +43,7 @@ This was not just any tournament; it was a defining chapter. People everywhere w
 ## A Football Legend's Journey: Cristiano Ronaldo
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This was not just any tournament; it was a defining chapter. People everywhere w
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is more than just a player; he is a football legend. His CR7 legacy spans decades, filled with goals, trophies, and incredible records. You have probably watched him score countless times.
@@ -61,6 +65,7 @@ From a young talent to a global icon, his career has been astonishing. He has in
 Every time he steps onto the pitch, history seems to follow. This is why the thought of Ronaldo last World Cup brings so much emotion. He has truly shaped the game.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Every time he steps onto the pitch, history seems to follow. This is why the tho
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Portugal National Team: More Than Just CR7

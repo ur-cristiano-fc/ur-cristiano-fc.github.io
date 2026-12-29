@@ -21,6 +21,7 @@ CR7 back in Madrid! The iconic football superstar, Cristiano Ronaldo, has made a
 You might be wondering why **CR7 Madrid** is trending right now. Well, the living legend is in town before joining up with the **Portugal national team**. He's getting ready to represent his country in the prestigious **UEFA Nations League**. This is a big moment for fans everywhere!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You might be wondering why **CR7 Madrid** is trending right now. Well, the livin
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo's Madrid Pit Stop
@@ -41,6 +43,7 @@ It's always special when Cristiano Ronaldo comes back to Madrid. This city holds
 This quick stopover shows his dedication to staying in top shape. Even though he's not playing for Real Madrid anymore, he still uses their fantastic training grounds. It highlights his professionalism and commitment to peak performance. You can see his passion for the game remains as strong as ever.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This quick stopover shows his dedication to staying in top shape. Even though he
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Familiar Training Ground
@@ -61,6 +65,7 @@ The Valdebebas training complex is like a second home for Ronaldo. He spent many
 You can imagine the buzz among staff and players at Valdebebas. Seeing him back on those pitches, even just for a short time, is inspiring. It's a reminder of the many trophies and goals he scored in white. This kind of connection is truly unique in football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You can imagine the buzz among staff and players at Valdebebas. Seeing him back 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Call of the Portugal National Team

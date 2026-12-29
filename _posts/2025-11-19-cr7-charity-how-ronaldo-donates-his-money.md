@@ -22,6 +22,7 @@ Cristiano Ronaldo is not only one of the greatest footballers in history but als
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Cristiano Ronaldo is not only one of the greatest footballers in history but als
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## What Are Cristiano Ronaldo’s Main Charity Contributions?
@@ -42,6 +44,7 @@ Cristiano Ronaldo is not only one of the greatest footballers in history but als
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Cristiano Ronaldo is not only one of the greatest footballers in history but als
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Comparison Table: Ronaldo Charity vs Messi Charity
@@ -68,6 +72,7 @@ Cristiano Ronaldo is not only one of the greatest footballers in history but als
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -79,6 +84,7 @@ Cristiano Ronaldo is not only one of the greatest footballers in history but als
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo Charity List: Every Major Contribution

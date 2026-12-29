@@ -22,6 +22,7 @@ Can CR7 defy the odds? The greatest goalscorer in football history, Cristiano Ro
 ## Ronaldo World Cup Curse: The Challenge Ahead
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Can CR7 defy the odds? The greatest goalscorer in football history, Cristiano Ro
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many football fans are talking about the **Ronaldo World Cup curse**. This isn't a spooky magic spell, but a big challenge that Cristiano Ronaldo has never overcome. It means that despite all his incredible career achievements, he has never lifted the most famous trophy in international football. This is his final chance to win the FIFA World Cup with Portugal.
@@ -42,6 +44,7 @@ He has won so many other big prizes in football, but the World Cup has always be
 ### What Curse is Ronaldo Trying to Break?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ He has won so many other big prizes in football, but the World Cup has always be
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 So, **what curse is Ronaldo trying to break** exactly? It's the curse of never winning the FIFA World Cup for his country, Portugal. While he has led Portugal to victory in the UEFA European Championship and the UEFA Nations League, the World Cup trophy remains elusive. No Portuguese team, even with its best players, has ever won this big tournament.
@@ -62,6 +66,7 @@ This "curse" also relates to Portugal's past performance in the FIFA World Cup. 
 ### Ronaldo's Unfinished Business
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ This "curse" also relates to Portugal's past performance in the FIFA World Cup. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo has played in four previous World Cups, and each time he has given his all. However, the ultimate prize has always slipped away. This makes Qatar 2022 incredibly important for him.

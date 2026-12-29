@@ -21,6 +21,7 @@ Ronaldo Father-Son Dream Duo!
 Imagine this incredible picture: Cristiano Ronaldo and his son, Cristiano Jr., both wearing the same famous jersey, playing side-by-side on a giant football pitch. You can almost hear the roar of the crowd, can't you? This isn't just a fantasy; it's a dream that many football fans around the world, including you, truly hope to see come true one day.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine this incredible picture: Cristiano Ronaldo and his son, Cristiano Jr., b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It's the ultimate "father son football" dream, something truly special in the world of sports. The idea of the legendary CR7 passing the ball to his son, or even celebrating a goal together, gives us all goosebumps. This article will explore if "Cristiano Ronaldo Jr play" could one day lead to him playing alongside his famous dad.
@@ -41,6 +43,7 @@ It's the ultimate "father son football" dream, something truly special in the wo
 You might be wondering, "where does Cristiano Ronaldo Jr play currently?" Well, he's already following in his father's gigantic footsteps, making a name for himself in youth football. Cristiano Jr. has been part of several prestigious academies. These include Juventus and now Manchester United's youth setups, showing serious dedication to his "cr7 jr football career".
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might be wondering, "where does Cristiano Ronaldo Jr play currently?" Well, 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He has consistently shown a knack for scoring goals, just like his dad. Videos often pop up online showing his impressive skills, dribbling, and powerful shots. It's clear that the talent runs strong in the "ronaldo family legacy".
@@ -61,6 +65,7 @@ Young Cristiano is often seen training diligently, sometimes even with his fathe
 He joined the Manchester United academy in early 2022, playing alongside other talented youngsters. This move came shortly after his dad returned to the club. It further solidified his journey towards becoming a "professional football" player.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He joined the Manchester United academy in early 2022, playing alongside other t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His goal-scoring records at various youth levels are often highlighted by media outlets. He’s scored hat-tricks and even four goals in a single match on multiple occasions. These performances definitely hint at a promising "cristiano jr future". You can tell he’s got that competitive fire.

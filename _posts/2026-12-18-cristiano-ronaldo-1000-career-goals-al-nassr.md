@@ -25,6 +25,7 @@ title: "Cristiano Ronaldo Sets Sights on 1,000 Goals: He Won't Stop!"
 Did you know that your favorite soccer superhero is trying to score a giant mountain of points? CR7 eyes 1000 goals and he is not planning to stop playing anytime soon! You are about to read an amazing story about a real-life sports legend.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -36,6 +37,7 @@ Did you know that your favorite soccer superhero is trying to score a giant moun
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Epic Quest for Cristiano Ronaldo 1000 Goals
@@ -45,6 +47,7 @@ You might wonder how many goals does ronaldo have right now in his amazing caree
 The Al Nassr star is working super hard every single day to make his big dream come true. You can see his passion on the TV screen when he celebrates scoring a brilliant point for his team. This chase for **1000 career goals** is the most exciting thing happening in sports today.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -56,6 +59,7 @@ The Al Nassr star is working super hard every single day to make his big dream c
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why the CR7 Goals Record Matters to You
@@ -65,6 +69,7 @@ You are witnessing a very special time in sports history because of this incredi
 Think about how hard it is to score just one goal in a big professional soccer match. Now, imagine doing that almost every single week for more than twenty years! That is why the **CR7 career tally** is so mind-blowing and special for kids and adults alike.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -76,6 +81,7 @@ Think about how hard it is to score just one goal in a big professional soccer m
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Journey of Cristiano Ronaldo Career Goals

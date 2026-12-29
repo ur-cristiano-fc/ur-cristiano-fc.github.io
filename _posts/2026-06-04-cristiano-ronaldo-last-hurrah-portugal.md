@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 Get ready, football fans! We are witnessing something truly special right now. It's `Ronaldo's last dance with Portugal`, a moment that feels big and full of emotion. This journey might just be `Cristiano Ronaldo's last hurrah` on the international stage. You won't want to miss a single moment of this amazing adventure with the `Portugal national team`.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Get ready, football fans! We are witnessing something truly special right now. I
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine watching a superhero play his final, biggest game. That's a bit like what it feels like to follow `Cristiano Ronaldo` now. He's been a `football legend` for so long, and his story with Portugal is incredible. Let's dive into this unforgettable journey together.
@@ -41,6 +43,7 @@ Imagine watching a superhero play his final, biggest game. That's a bit like wha
 Do you remember when you first saw `Cristiano Ronaldo` play? Maybe you've seen him score amazing goals for years. His `CR7 career` has been packed with stunning moments and unbelievable achievements that have captivated fans worldwide. He’s truly a global icon in `international football`.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Do you remember when you first saw `Cristiano Ronaldo` play? Maybe you've seen h
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He started as a speedy winger, dazzling everyone with his tricks. Over the years, he changed his game, becoming one of the best goal-scorers ever. His journey is a testament to hard work and never giving up. You can learn a lot from his dedication.
@@ -61,6 +65,7 @@ He started as a speedy winger, dazzling everyone with his tricks. Over the years
 `Cristiano Ronaldo` began his incredible football story in Portugal. He was a bright young player, full of energy and talent. People quickly saw that he was going to be something special. His early days hinted at the `football legend` he would become.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He started as a speedy winger, dazzling everyone with his tricks. Over the years
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He quickly moved to big clubs and started to win important trophies. His skills grew, and so did his fame. Soon, everyone knew the name `Cristiano Ronaldo`, a true superstar in `international football`. You could feel the excitement whenever he touched the ball.

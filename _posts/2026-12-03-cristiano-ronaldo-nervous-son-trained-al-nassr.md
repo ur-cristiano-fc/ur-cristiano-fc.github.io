@@ -22,6 +22,7 @@ Watch Ronaldo get nervous for his son! Yes, even the greatest soccer player in t
 ## The Big Moment at Al-Nassr
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Watch Ronaldo get nervous for his son! Yes, even the greatest soccer player in t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Have you ever felt nervous before a big test? That is exactly how the legendary number 7 felt on the training pitch. When **Cristiano Ronaldo Jr** stepped out to show his skills, his famous dad watched closely. You can imagine the heavy pressure on the young boy. 
@@ -42,6 +44,7 @@ Everyone talks about the amazing **CR7 son football** skills. But playing for a 
 ## Why Was the Legend So Nervous?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Everyone talks about the amazing **CR7 son football** skills. But playing for a 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might wonder why a cool guy like Ronaldo would sweat over a simple training drill. Every father wants his boy to do well in life. When your dad is a global icon, the whole world watches your every move. This adds a lot of weight to **Cristiano Ronaldo children** growing up in the spotlight.
@@ -62,6 +66,7 @@ People compare the young star to his father all the time. That is a heavy backpa
 ### What Happens During Al-Nassr Training?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ People compare the young star to his father all the time. That is a heavy backpa
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The daily routine is very tough and demands high energy. Coaches push the kids to run fast and pass the ball accurately. During **Al-Nassr training**, nobody gets special treatment just because of their famous last name. You have to earn your spot on the team with hard work.

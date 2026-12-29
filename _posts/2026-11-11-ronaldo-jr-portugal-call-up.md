@@ -21,6 +21,7 @@ CR7's son, Portugal bound! Get ready, football fans, because a new star is risin
 ## The Exciting News: Ronaldo Jr Gets His Portugal Call-Up
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's son, Portugal bound! Get ready, football fans, because a new star is risin
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine getting to play for your country, just like your famous dad! That's exactly what's happening for Cristiano Ronaldo Jr, and the football world is buzzing with `Ronaldo Jr Portugal call up news`. This isn't just any call-up; it's a recognition of his hard work and amazing talent on the pitch. You might have seen clips of him scoring brilliant goals, and now the `Portugal national team` coaches have noticed too.
@@ -41,6 +43,7 @@ The `Ronaldo Jr Portugal call-up` is for the youth international setup, specific
 This opportunity will allow `Cristiano Ronaldo Jr` to train and play alongside other top young players from across the nation. It's a chance for him to represent his country, wear the national colors, and gain valuable experience at a high level. You can imagine how proud his father, CR7, must be of this significant milestone in his son's journey.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This opportunity will allow `Cristiano Ronaldo Jr` to train and play alongside o
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## A Legacy Continues: CR7's Son Football Career Takes Off
@@ -61,6 +65,7 @@ Everyone knows Cristiano Ronaldo, one of the greatest footballers ever to grace 
 He has played for the youth teams of some of the biggest clubs in the world, following his father's career path. Think Juventus, Manchester United, and now Al Nassr in Saudi Arabia. At every club, he has consistently impressed coaches and fans with his goal-scoring prowess and dedication. You can often see him practicing extra, just like his dad.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He has played for the youth teams of some of the biggest clubs in the world, fol
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His journey has been closely watched by media and supporters alike, eager to see if he possesses the same magic as his father. The `Cristiano Ronaldo Jr national team` call-up is a strong indicator that he certainly has the talent and potential. It's an exciting time to be a fan of Portuguese football, watching this young talent develop.

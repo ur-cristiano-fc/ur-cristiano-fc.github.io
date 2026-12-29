@@ -23,6 +23,7 @@ Ronaldo Beltrán Dimas is a young Mexican goalkeeper from Ahome, Sinaloa. Born i
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Ronaldo Beltrán Dimas is a young Mexican goalkeeper from Ahome, Sinaloa. Born i
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 As of 2025, he has started making waves as a potential first-team contender in Liga MX with Toluca. This article covers his background, career milestones, recent performances, and what could be next for him.
@@ -43,6 +45,7 @@ As of 2025, he has started making waves as a potential first-team contender in L
 ## Early Life and Background
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ As of 2025, he has started making waves as a potential first-team contender in L
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 - **Full Name**: Ronaldo Beltrán Dimas :contentReference  
@@ -66,6 +70,7 @@ Ronaldo started playing in youth categories early. One of his early youth associ
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -77,6 +82,7 @@ Ronaldo started playing in youth categories early. One of his early youth associ
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Later, he joined the youth system (various age levels: U-15, U-17, U-20, U-23) of **Deportivo Toluca FC**, which is one of the established clubs in Liga MX. :contentReference

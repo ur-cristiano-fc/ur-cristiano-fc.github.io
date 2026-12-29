@@ -22,6 +22,7 @@ Cristiano Ronaldo has never been just a football icon; he is a global style amba
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Cristiano Ronaldo has never been just a football icon; he is a global style amba
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article explores how CR7 turned an everyday essential into a statement of confidence and individuality — from the brand’s origins to its global fashion impact.
@@ -42,6 +44,7 @@ This article explores how CR7 turned an everyday essential into a statement of c
 ## The Origin of Caleçon CR7: Where Sport Meets Style
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ This article explores how CR7 turned an everyday essential into a statement of c
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When Cristiano Ronaldo launched his **CR7 Underwear** brand, it wasn’t just another celebrity endorsement. It was a vision — to bring athletic precision and aesthetic design to men’s underwear. The brand name itself, **Caleçon CR7** (meaning ‘CR7 boxers’ in French), perfectly combines Ronaldo’s global appeal with his dedication to excellence.
@@ -62,6 +66,7 @@ Ronaldo partnered with the renowned Danish designer **Richard Chai** and the JBS
 The goal was simple: to create underwear that performs as well as Ronaldo does on the field — supportive, stylish, and built for confidence.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ The goal was simple: to create underwear that performs as well as Ronaldo does o
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---

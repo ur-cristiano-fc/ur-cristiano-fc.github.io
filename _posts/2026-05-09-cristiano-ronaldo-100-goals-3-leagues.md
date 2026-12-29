@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 CR7: 100 Goals, 3 Leagues! Can you believe it? Cristiano Ronaldo, the football superstar, has done something truly amazing. He just scored his 100th goal in his third different league. This makes him the only player in history to achieve **Cristiano Ronaldo 100 goals leagues** in three major competitions!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7: 100 Goals, 3 Leagues! Can you believe it? Cristiano Ronaldo, the football s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just any record; it's a **CR7 new record** that shows how incredible he is. It means he's been super good at scoring goals, no matter where he plays. You're about to learn all about this fantastic **CR7 goal record** and what it means for football history.
@@ -41,6 +43,7 @@ This isn't just any record; it's a **CR7 new record** that shows how incredible 
 Imagine scoring 100 goals for one team in one league. That's really hard, right? Now, imagine doing that three times, in three totally different leagues, in different countries! That's exactly what Cristiano Ronaldo has done, reaching **Cristiano Ronaldo 100 goals 3 leagues**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine scoring 100 goals for one team in one league. That's really hard, right?
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This incredible achievement highlights his unique talent and hard work. It shows why he is considered one of the greatest **top league scorer** of all time. We will explore each league where he achieved this magnificent **Ronaldo achievement**.
@@ -61,6 +65,7 @@ This incredible achievement highlights his unique talent and hard work. It shows
 Cristiano Ronaldo started his professional career in Portugal, then moved to England as a teenager. He quickly became a star at Manchester United. From there, he moved to Spain, then Italy, and now he plays in Saudi Arabia.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo started his professional career in Portugal, then moved to Eng
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Everywhere he goes, he scores goals and breaks records. His journey is a testament to his dedication and never-ending desire to be the best. This consistent brilliance is what adds to his phenomenal **Ronaldo career goals** tally.

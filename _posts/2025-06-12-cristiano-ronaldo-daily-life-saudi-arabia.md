@@ -23,6 +23,7 @@ Cristiano Ronaldo’s move to Saudi Arabia marked not just a new chapter in his 
 Living in Riyadh with his family, Ronaldo enjoys a billionaire lifestyle filled with luxury mansions, exclusive privileges, and a daily routine that balances football, family, and global business ventures.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Living in Riyadh with his family, Ronaldo enjoys a billionaire lifestyle filled 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -43,6 +45,7 @@ This in-depth article explores every aspect of Cristiano Ronaldo’s daily life 
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ This in-depth article explores every aspect of Cristiano Ronaldo’s daily life 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Arrival: Ronaldo’s Move to Saudi Arabia
@@ -63,6 +67,7 @@ This in-depth article explores every aspect of Cristiano Ronaldo’s daily life 
 When Cristiano Ronaldo signed with Al-Nassr in late 2022, it was more than just a football transfer. The deal, one of the most lucrative in sports history, instantly made headlines and positioned Ronaldo as a global ambassador for Saudi football and culture.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ When Cristiano Ronaldo signed with Al-Nassr in late 2022, it was more than just 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Welcoming the Ronaldo Family

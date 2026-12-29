@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 The `CR7 1000 goals countdown` is truly on fire right now. Cristiano Ronaldo, the football superstar, is so incredibly close to reaching a mind-blowing `football records` milestone. His recent goal in Al-Nassr's 20th win pushed him even closer to this incredible achievement. Get ready, because you are watching history unfold before your eyes!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ The `CR7 1000 goals countdown` is truly on fire right now. Cristiano Ronaldo, th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Legend's Journey: Tracing Cristiano Ronaldo's Incredible Career Goals
@@ -41,6 +43,7 @@ Cristiano Ronaldo's scoring journey started many years ago. He began his profess
 His `career goals` truly exploded when he joined Real Madrid. He became a goal-scoring machine, breaking records almost every week. Many fans remember his incredible performances there. He later brought his scoring prowess to Juventus in Italy.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ His `career goals` truly exploded when he joined Real Madrid. He became a goal-s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Now, he plays for `Al-Nassr FC` in Saudi Arabia. Even at this stage of his career, his `CR7 stats` are simply amazing. He continues to score crucial goals for his club and country. He's also the all-time top scorer in international football for Portugal.
@@ -61,6 +65,7 @@ Now, he plays for `Al-Nassr FC` in Saudi Arabia. Even at this stage of his caree
 Let's look at `How many goals has CR7 scored` right now. The latest count shows he has an astonishing 970 goals. This number includes all his official senior career matches. This puts him just 30 goals away from the magical 1000 mark.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Let's look at `How many goals has CR7 scored` right now. The latest count shows 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The `CR7 1000 goals countdown` is getting more exciting with every game. Each time he steps onto the field, you know a new goal could be coming. It's a testament to his dedication and lasting talent. You can feel the anticipation building among fans worldwide.

@@ -21,6 +21,7 @@ Will Cristiano Ronaldo, one of football's greatest legends, be gracing the pitch
 You want to know if **Cristiano Ronaldo 2026 World Cup** dream is still alive. He’s already played in five World Cups, which is an amazing achievement. Thinking about him playing in a sixth makes everyone wonder about his incredible dedication and what he might still achieve. Let's dive deep into what could happen, looking at all the clues and facts available to us.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You want to know if **Cristiano Ronaldo 2026 World Cup** dream is still alive. H
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Will Cristiano Ronaldo Play in the 2026 World Cup? The Big Question
@@ -41,6 +43,7 @@ It's truly a fascinating thought: **Will CR7 be at World Cup 2026**? For many ye
 The 2026 FIFA World Cup is still a few years away, giving us time to think about this possibility. It will be held in the USA, Canada, and Mexico, a unique event across three nations. The tournament itself will be bigger, with more teams and more games. This expanded format could change things for squad selections, including potentially for a veteran like Ronaldo.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The 2026 FIFA World Cup is still a few years away, giving us time to think about
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo's Unwavering Ambition and Current Form
@@ -61,6 +65,7 @@ You might think that after achieving so much, a player would slow down. But for 
 At Al Nassr, he's been scoring goals and leading his team with passion. His move to Saudi Arabia opened a new chapter in his club career. Many wondered if this would signal a decline, but his goal-scoring record suggests he still has plenty to offer on the pitch. You can check out his current stats on the [Al Nassr Official Website](https://alnassr.sa/).
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ At Al Nassr, he's been scoring goals and leading his team with passion. His move
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 For Portugal, he remains a key player, even if his role has sometimes changed. He still gets called up for important games and contributes significantly. His dedication to representing his country is legendary, and that fire still burns brightly. This strong form keeps the idea of his **CR7 international future** very much alive.

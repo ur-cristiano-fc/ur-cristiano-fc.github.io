@@ -21,6 +21,7 @@ CR7 is back! Get ready, football fans, because the biggest news of the day is he
 This is a massive moment for his team, Al-Nassr, and for everyone who loves watching him play. You can feel the excitement building up, especially with important games like the upcoming Al-Najma match on the horizon. Let's dive into all the exciting details about his comeback!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This is a massive moment for his team, Al-Nassr, and for everyone who loves watc
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Legend Returns: Cristiano Ronaldo's Training Comeback
@@ -41,6 +43,7 @@ The superstar striker, Cristiano Ronaldo, has officially returned to **group tra
 His presence brings a huge boost of energy and skill to the team. Everyone at Al-Nassr is thrilled to have their captain back on the field, leading the way. The **Cristiano Ronaldo training return** means business for Al-Nassr's upcoming games.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ His presence brings a huge boost of energy and skill to the team. Everyone at Al
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Journey Back: Overcoming Cristiano Ronaldo Injury
@@ -61,6 +65,7 @@ Like all top athletes, even Cristiano Ronaldo sometimes faces little setbacks. T
 But Ronaldo is known for his incredible dedication and hard work. He focused intensely on his recovery, making sure he was fit and strong before rejoining his teammates. His determination truly shone through during this period.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ But Ronaldo is known for his incredible dedication and hard work. He focused int
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Now, he's back, proving once again why he's one of the best. His return is a testament to his strong will and commitment to his team and the sport. You can tell he's ready to give his all.

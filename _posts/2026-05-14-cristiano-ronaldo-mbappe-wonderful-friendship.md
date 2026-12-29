@@ -21,6 +21,7 @@ specialfeature: "Bergamot"
 Do you ever look up to someone so much that they inspire your biggest dreams? For football superstar Kylian Mbappé, that person is the legendary Cristiano Ronaldo. It all started with **Mbappé's CR7 Idol Bond**, a connection that blossomed into a beautiful story of respect and admiration.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Do you ever look up to someone so much that they inspire your biggest dreams? Fo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might wonder how two of the biggest **football legends** in the world became connected. Their journey is a heartwarming tale of a young prodigy finding inspiration in an established icon. This isn't just about football; it's about the unique **Cristiano Ronaldo Mbappé friendship** that has captured the hearts of fans everywhere.
@@ -41,6 +43,7 @@ You might wonder how two of the biggest **football legends** in the world became
 Imagine being a little kid with posters of your hero all over your bedroom wall. That's exactly how it was for **Kylian Mbappé** when he was growing up. His hero, his **Mbappé idol**, was none other than **Cristiano Ronaldo**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine being a little kid with posters of your hero all over your bedroom wall.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Young Mbappé would dream of playing like Ronaldo, scoring goals, and winning trophies. This deep **Mbappé admiration** pushed him to train harder and believe in himself. It shows how powerful an idol can be in shaping a young person's future.
@@ -61,6 +65,7 @@ You can often find old pictures showing Mbappé's childhood room filled with Ron
 ### From Idol to Peer: Their First Encounters
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You can often find old pictures showing Mbappé's childhood room filled with Ron
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 As Mbappé grew older and became a football star himself, he started to meet his hero. These first encounters were incredibly special for him. You can imagine the excitement of finally shaking hands with someone you've looked up to your entire life.

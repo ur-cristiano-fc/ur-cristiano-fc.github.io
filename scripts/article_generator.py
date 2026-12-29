@@ -10,6 +10,7 @@ AFFILIATE_PRODS_PATH = "_data/affiliateProds.json"
 client = genai.Client(api_key=GEMINI_API_KEY)
 
 IN_ARTICLE_AD_CODE = """
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -21,6 +22,7 @@ IN_ARTICLE_AD_CODE = """
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 """
 
 
@@ -54,8 +56,8 @@ Rules:
     # Remove any front matter that AI might have added
     content = remove_front_matter(response.text)
     
-    # Insert in-article ads
-    content = insert_ads_into_content(content)
+    # Insert in-article ads (commented out while ads disabled)
+    # content = insert_ads_into_content(content)
     
     # Select a relevant affiliate product
     product = select_affiliate_product(title, focus_kw)

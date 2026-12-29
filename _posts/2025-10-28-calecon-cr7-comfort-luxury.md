@@ -23,6 +23,7 @@ This in-depth review explores why **Caleçon CR7**, Cristiano Ronaldo’s signat
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ This in-depth review explores why **Caleçon CR7**, Cristiano Ronaldo’s signat
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Introduction: The Rise of Caleçon CR7
@@ -43,6 +45,7 @@ When Cristiano Ronaldo launched **Caleçon CR7**, it wasn’t just another celeb
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ When Cristiano Ronaldo launched **Caleçon CR7**, it wasn’t just another celeb
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article takes a closer look at what makes **Caleçon CR7** stand out—its **design philosophy**, **fabric innovation**, **comfort technology**, and **luxury appeal** that resonates with men of all ages.
@@ -63,6 +67,7 @@ This article takes a closer look at what makes **Caleçon CR7** stand out—its 
 ## The Philosophy Behind CR7 Underwear
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ This article takes a closer look at what makes **Caleçon CR7** stand out—its 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 At the core of the CR7 brand lies Cristiano Ronaldo’s belief in **excellence without compromise**. The underwear line reflects the same traits that define him on the field—discipline, performance, and precision.

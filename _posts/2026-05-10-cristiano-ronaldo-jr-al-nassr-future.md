@@ -21,6 +21,7 @@ CR7's dream team-up! Imagine seeing Cristiano Ronaldo, one of the greatest footb
 ## CR7's Ultimate Goal: Ronaldo Jr. to Al-Nassr?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's dream team-up! Imagine seeing Cristiano Ronaldo, one of the greatest footb
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It’s no secret that Cristiano Ronaldo has big dreams for his son, **Cristiano Ronaldo Jr**. He has often spoken about wanting to play alongside him professionally, an amazing goal for any father. This isn't just a fantasy; it's a real conversation happening in the world of football. You can feel the excitement building around this potential **father-son duo**.
@@ -41,6 +43,7 @@ Many eyes are on Al-Nassr FC, the club where CR7 currently shines in the **Saudi
 ### The Special Bond: A Father-Son Duo on the Pitch
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Many eyes are on Al-Nassr FC, the club where CR7 currently shines in the **Saudi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo’s relationship with his son is truly special, especially when it comes to football. Ronaldo Jr. has been by his father's side throughout his incredible career, watching, learning, and dreaming. This close bond fuels the hope of seeing them play together. It’s a story that goes beyond just football; it’s about family and legacy.
@@ -61,6 +65,7 @@ You can often spot Ronaldo Jr. training with his dad, copying his moves, and eve
 Imagine the powerful message it would send: a legend guiding his son in real-time, side by side. This isn't just about a potential **transfer news** story; it's about a unique moment in sporting history. For many, it represents the ultimate football fairy tale.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Imagine the powerful message it would send: a legend guiding his son in real-tim
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### What Cristiano Ronaldo Has Said

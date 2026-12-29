@@ -23,6 +23,7 @@ Bu makalede, "Ronaldo hangi takımda oynuyor?" sorusuna net ve güncel bir yanı
 ## Cristiano Ronaldo 2025'te Hangi Takımda Oynuyor?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Bu makalede, "Ronaldo hangi takımda oynuyor?" sorusuna net ve güncel bir yanı
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo, 2025 yılı itibarıyla **Suudi Arabistan Pro Lig takımlarından Al-Nassr** forması giymektedir. 2022 yılı sonunda Manchester United'dan ayrıldıktan sonra Al-Nassr ile sözleşme imzalamış ve o tarihten bu yana takımın hücum hattının merkezinde yer almıştır.
@@ -43,6 +45,7 @@ Cristiano Ronaldo, 2025 yılı itibarıyla **Suudi Arabistan Pro Lig takımları
 Cristiano Ronaldo'nun Al-Nassr'a transferi dünya futbolunda büyük bir dönüm noktası olarak değerlendirildi. Avrupa'nın elit liglerinde yıllarca oynamış bir futbolcunun kariyerinin son döneminde yeni bir futbol coğrafyasına yönelmesi, hem ekonomik hem de kültürel açıdan ses getirdi. Transfer, sadece bir imza anlamına gelmiyordu; aynı zamanda Suudi Arabistan'ın futbol vizyonunun da bir sembolüydü.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ Cristiano Ronaldo'nun Al-Nassr'a transferi dünya futbolunda büyük bir dönüm
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo, Manchester United'dan ayrıldıktan sonra birçok olasılık gündeme gelmişti. Sporting Lizbon'a duygusal bir dönüş, MLS'e geçiş ya da Katar Ligi'nden teklifler medyada yer aldı. Ancak Ronaldo, Al-Nassr projesinin kendisine hem sportif hem de stratejik bir rol sunduğunu açıkladı. Onun için önemli olan, hala yüksek tempoda oynayabilmek ve takımın ana lideri olabilmekti.
@@ -63,6 +67,7 @@ Ronaldo, Manchester United'dan ayrıldıktan sonra birçok olasılık gündeme g
 ## Suudi Arabistan Pro Ligi'nin Yapısı
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Ronaldo, Manchester United'dan ayrıldıktan sonra birçok olasılık gündeme g
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Suudi Arabistan Pro Ligi, son yıllarda önemli bir dönüşüm geçirmektedir. Hem yerli yeteneklerin gelişimi hem de dünya çapında yıldız futbolcuların lige dahil edilmesi, yarışma seviyesinin artmasını sağlamıştır. Al-Nassr, Al-Hilal, Al-Ittihad ve Al-Ahli gibi takımlar büyük yatırımlar yapmaktadır.

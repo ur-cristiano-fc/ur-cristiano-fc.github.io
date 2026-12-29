@@ -22,6 +22,7 @@ The Saudi Pro League is capturing global attention, and fixtures like Al-Nassr v
 ## Why Al-Nassr vs Al-Kholood Matters
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ The Saudi Pro League is capturing global attention, and fixtures like Al-Nassr v
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Al-Nassr is one of the most decorated clubs in Saudi Arabia, boasting a rich history and a growing international following. Al-Kholood, meanwhile, represents the new wave of clubs rising in prominence, especially with potential US investment reshaping its future. The fixture encapsulates the old guard vs. the ambitious newcomer narrative.
@@ -43,6 +45,7 @@ Al-Nassr is one of the most decorated clubs in Saudi Arabia, boasting a rich his
 For Cristiano Ronaldo, matches like this are crucial to maintaining his reputation as one of football’s greatest icons. With global viewership growing, particularly from the US, these games serve as an opportunity to showcase his enduring brilliance.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ For Cristiano Ronaldo, matches like this are crucial to maintaining his reputati
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo Goals and Impact
@@ -63,6 +67,7 @@ Cristiano Ronaldo’s arrival in Saudi football has transformed the league’s i
 ### Key Stats to Note:
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Cristiano Ronaldo’s arrival in Saudi football has transformed the league’s i
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 * **Goals per Match:** Ronaldo averages over a goal per game in Saudi competitions.

@@ -21,6 +21,7 @@ CR7's Golden Touch for Almeria
 ## The CR7 Effect: Ronaldo's Investment Boosts Almeria's Fortunes
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's Golden Touch for Almeria
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine your favorite team getting a superpower. That's a bit like what's happening with Almeria, a football club in Spain, thanks to a huge star. The legendary **Al-Nassr hero**, Cristiano Ronaldo, has reportedly made a big **Cristiano Ronaldo Almeria investment**, and it’s sending waves of excitement across the football world. You might be wondering, "How does one person's money make such a difference?"
@@ -41,6 +43,7 @@ Well, when someone as famous and successful as Ronaldo puts his faith and resour
 ### Ronaldo's Business Brain: More Than Just Goals
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Well, when someone as famous and successful as Ronaldo puts his faith and resour
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You know Cristiano Ronaldo as a football wizard, scoring amazing goals and winning many trophies. But did you know he’s also super smart with money and business? He has many **CR7 business ventures** outside of football, like hotels, clothing lines, and even hair clinics.
@@ -61,6 +65,7 @@ This shows he thinks big and knows how to make things grow. His decision to make
 #### Why Almeria? A Smart Football Investment
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This shows he thinks big and knows how to make things grow. His decision to make
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 So, why would one of the world's most famous athletes choose Almeria? It's a great question, and it shows Ronaldo's sharp business sense. Almeria is a club with a lot of potential, located in a beautiful part of Spain.

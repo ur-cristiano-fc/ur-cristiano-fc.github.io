@@ -21,6 +21,7 @@ Ronaldo chases Al-Nassr history! Imagine being so good at football that you're a
 He recently had a moment where a big record slipped away, but don't worry! A new and exciting Cristiano Ronaldo Al-Nassr milestone is now right in his sights. You won't believe what he's about to achieve. It's a testament to his amazing talent and hard work.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ He recently had a moment where a big record slipped away, but don't worry! A new
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Story So Far: A Near Miss and a New Hunt for History
@@ -41,6 +43,7 @@ You might remember a time when Ronaldo was on the verge of breaking yet another 
 Sometimes, even the greatest players don't quite get there on the first try. This particular record was about becoming the highest goal scorer in a specific league season, across all leagues, which is a truly huge achievement. He came incredibly close, showing his amazing scoring power, but it just wasn't meant to be that time. It was a tough one to miss.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Sometimes, even the greatest players don't quite get there on the first try. Thi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Remembering the Missed Record
@@ -61,6 +65,7 @@ The record he narrowly missed was becoming the highest single-season league goal
 This specific football record would have been another jewel in his already sparkling crown. It showed that even at his age, he could still outscore many younger players in top leagues. He was incredibly focused on this goal, and you could see his determination in every match he played. Even though he wasn't playing in Europe, his goals for Al-Nassr were so numerous that they put him in contention.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This specific football record would have been another jewel in his already spark
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He ended up as one of the top scorers globally for that season, but not *the* very top according to the European Golden Shoe rules which favour goals in stronger leagues. It was a super close call, making fans wonder "what if?". This kind of near miss only makes a player like Ronaldo even hungrier for the next challenge. You can always count on him to bounce back stronger.

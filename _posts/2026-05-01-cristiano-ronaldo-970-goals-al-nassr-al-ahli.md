@@ -21,6 +21,7 @@ Ronaldo's 970th Goal Milestone! You just witnessed football history in the makin
 It was a truly crucial match for Al Nassr. They faced a tough opponent in Al Ahli. Every game in the Saudi Pro League is important, and this one was no different. The atmosphere was electric, with fans eagerly watching every move. You could feel the tension and excitement in the air.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ It was a truly crucial match for Al Nassr. They faced a tough opponent in Al Ahl
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This goal, Cristiano Ronaldo's 970th, came at a vital moment. It helped Al Nassr secure a significant victory. His performance shone brightly, just like always. The world of football news is buzzing with this latest incredible feat. You can tell everyone is talking about **cristiano ronaldo 970 goals**.
@@ -41,6 +43,7 @@ This goal, Cristiano Ronaldo's 970th, came at a vital moment. It helped Al Nassr
 The stadium erupted when the ball found the back of the net. It was a classic **CR7 latest goal**, showing his amazing ability. The play started with a clever pass from a teammate. Ronaldo moved perfectly into position, finding a gap in the defense. You could see his focus and determination.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The stadium erupted when the ball found the back of the net. It was a classic **
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 With precision and power, he unleashed a shot that left the goalkeeper with no chance. It was a moment of pure magic, a testament to his goal-scoring prowess. This particular goal added to the growing tally of **Al Nassr goals** for the season. The fans roared their approval, celebrating their hero.
@@ -61,6 +65,7 @@ If you haven't seen it yet, you'll definitely want to search for the **Cristiano
 ### The Crucial Al Ahli Match Context
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ If you haven't seen it yet, you'll definitely want to search for the **Cristiano
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The match against Al Ahli was incredibly important for Al Nassr. It was a top-of-the-table clash in the highly competitive **Saudi Pro League**. Both teams were fighting hard for valuable points. Winning this game was essential for Al Nassr's title ambitions.

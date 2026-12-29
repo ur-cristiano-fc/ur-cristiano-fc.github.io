@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Why Did Ronaldo Walk Out? This question baffled football fans around the world during the 2022 World Cup. It was a moment that stopped everyone in their tracks. We saw one of football's biggest stars, Cristiano Ronaldo, on the bench for key games.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Why Did Ronaldo Walk Out? This question baffled football fans around the world d
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This decision led to a huge discussion. Everyone wanted to know what was truly happening with the Portugal national team. Let's dive into the real reasons behind the "Cristiano Ronaldo Portugal walkout" drama.
@@ -41,6 +43,7 @@ This decision led to a huge discussion. Everyone wanted to know what was truly h
 Cristiano Ronaldo, known as CR7, has been a giant in football for many years. He is a legend for the Portugal national team. His journey with Portugal is filled with incredible moments and historic wins.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo, known as CR7, has been a giant in football for many years. He
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He helped Portugal win their first-ever major trophy, the UEFA Euro in 2016. Later, he also led them to victory in the UEFA Nations League. These achievements cemented his place as an icon in his home country. He is loved by millions of fans who follow his every move.
@@ -61,6 +65,7 @@ He helped Portugal win their first-ever major trophy, the UEFA Euro in 2016. Lat
 CR7’s time with the Portugal national team spans many years. He debuted when he was just a teenager, full of raw talent and ambition. Over the years, he broke countless records for goals and appearances. He is the most capped male international player ever.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ CR7’s time with the Portugal national team spans many years. He debuted when h
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You can hardly talk about Portuguese football without mentioning his name. He inspired a generation of players and fans. His dedication and passion were always clear for everyone to see. He carried the hopes of a nation on his shoulders for so long.

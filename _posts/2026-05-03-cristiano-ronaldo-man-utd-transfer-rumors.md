@@ -21,6 +21,7 @@ specialfeature: "Crew Neck Jersey"
 Is CR7 returning to Old Trafford? That's the big question on every football fan's mind right now. We're seeing so many exciting **Ronaldo Man Utd return rumors** floating around. Everyone is talking about the possibility of a **Cristiano Ronaldo Man Utd transfer**. It's big news that has fans buzzing with excitement and hope.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Is CR7 returning to Old Trafford? That's the big question on every football fan'
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article will dive deep into these whispers. We will unpack all the talk about **Cristiano Ronaldo transfer news**. You'll find out what's really going on with the idea of a beloved **Old Trafford return**. Get ready to explore the exciting world of **football rumors** with us.
@@ -41,6 +43,7 @@ This article will dive deep into these whispers. We will unpack all the talk abo
 Why are people even thinking about a **Cristiano Ronaldo Man Utd transfer**? Well, he's a true legend of the game. His first time playing for **Manchester United** was simply unforgettable. He made history and won so many trophies with the club.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Why are people even thinking about a **Cristiano Ronaldo Man Utd transfer**? Wel
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The thought of an **Old Trafford return** brings back so many happy memories. Fans remember the magic he created on the field. It’s no wonder these **football rumors** get everyone so excited. **Manchester United** always looks for top players, and Ronaldo is definitely one of them.
@@ -61,6 +65,7 @@ The thought of an **Old Trafford return** brings back so many happy memories. Fa
 Do you remember Cristiano Ronaldo's first time at **Manchester United**? He joined as a young, skinny winger with incredible skills. He quickly became one of the best players in the world right there at **Old Trafford**. He helped the team win lots of big competitions.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Do you remember Cristiano Ronaldo's first time at **Manchester United**? He join
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Here are some amazing things he achieved:

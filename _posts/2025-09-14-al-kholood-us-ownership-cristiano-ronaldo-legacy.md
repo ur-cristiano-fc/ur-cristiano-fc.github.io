@@ -22,6 +22,7 @@ The Saudi Pro League has become one of the fastest-growing football leagues in t
 In this article, we’ll examine how US investment in Saudi Pro League clubs aligns with the broader privatization efforts, the specific role of Al-Kholood Club in this transformation, and how these factors could redefine Cristiano Ronaldo’s impact on Saudi football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ In this article, we’ll examine how US investment in Saudi Pro League clubs ali
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -43,6 +45,7 @@ In this article, we’ll examine how US investment in Saudi Pro League clubs ali
 The Saudi Pro League (SPL) has been undergoing a remarkable transformation since the mid-2010s. Backed by the Kingdom’s Vision 2030 initiative, Saudi Arabia has committed billions to sports, entertainment, and infrastructure, aiming to diversify its economy beyond oil. Football sits at the heart of this transformation. High-profile signings—including Cristiano Ronaldo—have been central to the SPL’s strategy to draw global attention.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ The Saudi Pro League (SPL) has been undergoing a remarkable transformation since
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This expansion isn’t just about on-field success. It’s also about elevating Saudi football to global commercial standards. By opening the door to international investment, including from US-based firms, the SPL is laying the groundwork for long-term sustainability and global relevance.
@@ -63,6 +67,7 @@ This expansion isn’t just about on-field success. It’s also about elevating 
 Privatization is the linchpin of Saudi Arabia’s new sports policy. Under this initiative, the government transfers ownership of clubs from public entities to private investors. This policy aims to:
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Privatization is the linchpin of Saudi Arabia’s new sports policy. Under this 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 * Improve financial sustainability.

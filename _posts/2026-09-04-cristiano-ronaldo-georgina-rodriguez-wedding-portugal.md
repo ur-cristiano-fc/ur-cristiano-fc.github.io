@@ -21,6 +21,7 @@ Get ready for some truly exciting news! Our favorite football legend, Cristiano 
 ## A Dream Come True: The Cristiano Ronaldo Georgina Wedding
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Get ready for some truly exciting news! Our favorite football legend, Cristiano 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The air in Portugal was buzzing with excitement as the big day arrived. Everyone was eager to hear the latest CR7 family news. This special occasion marked a beautiful new chapter for the football legend and his beloved Georgina.
@@ -41,6 +43,7 @@ It truly was a day straight out of a fairytale, filled with love and happiness. 
 ### The Special Location in Portugal
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It truly was a day straight out of a fairytale, filled with love and happiness. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The beautiful country of Portugal played host to this magnificent celebration. It's a place very special to Cristiano, being his home country. Choosing Portugal made the day even more meaningful for the couple.
@@ -61,6 +65,7 @@ The specific location was breathtaking, offering stunning views and a private se
 Imagine the gorgeous scenery, perhaps near the coast or in a historic villa. Such a wonderful choice for a memorable Cristiano Ronaldo marriage. Everything was set for an incredible day.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Imagine the gorgeous scenery, perhaps near the coast or in a historic villa. Suc
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### When Did It Happen? The Cristiano Ronaldo Georgina Wedding Date

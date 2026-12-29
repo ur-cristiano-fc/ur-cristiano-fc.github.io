@@ -21,6 +21,7 @@ specialfeature: "Polyurethane"
 CR7's Trophy Wait Continues, and it's a story many football fans are talking about. You might have heard the big news: Cristiano Ronaldo and Al Nassr FC faced another tough loss. This means the superstar's hunt for a major trophy with his Saudi club is still ongoing. It was a heartbreaking night for fans of Al Nassr FC.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's Trophy Wait Continues, and it's a story many football fans are talking abo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The King's Cup Final Drama Unfolds
@@ -41,6 +43,7 @@ The King's Cup final was a super exciting match, full of drama and suspense. Al 
 Both teams scored early goals, making the game very open and fast-paced. Ronaldo goals were not seen in this specific match, but he tried his very best. The Al Nassr King's Cup result came down to those nerve-wracking penalties. You could feel the tension in the air.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Both teams scored early goals, making the game very open and fast-paced. Ronaldo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Al Nassr ultimately lost the penalty shootout, which was a huge disappointment for the team and their fans. This meant no trophy for Cristiano Ronaldo Al Nassr this time. The Al Nassr defeat was a bitter pill to swallow for everyone involved. It highlighted the challenges of competitive football.
@@ -61,6 +65,7 @@ Al Nassr ultimately lost the penalty shootout, which was a huge disappointment f
 You probably remember when Cristiano Ronaldo joined Al Nassr FC, it was huge news around the world. He came to the Saudi Pro League with big hopes and dreams. His arrival instantly put the Saudi Pro League on the global map, making more people watch football news from the region. Everyone expected him to lead Al Nassr to many trophies.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You probably remember when Cristiano Ronaldo joined Al Nassr FC, it was huge new
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo signed with Al Nassr in late 2022, and since then, he has been a key player for the team. He has scored many spectacular Ronaldo goals, showing he still has that magic touch. His presence brought a lot of excitement and new fans to Al Nassr FC. People love watching CR7 performance, no matter where he plays.

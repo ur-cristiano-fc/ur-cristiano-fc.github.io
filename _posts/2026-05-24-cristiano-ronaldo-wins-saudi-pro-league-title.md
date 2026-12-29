@@ -21,6 +21,7 @@ CR7 breaks 5-year drought! You heard it right, football fans around the globe ar
 You must be thrilled to learn about this huge piece of football news. It's a moment many thought might not come again for the Portuguese icon in a top-flight league. But Ronaldo, ever the record-breaker, proved everyone wrong with an amazing season. This truly is a historic moment for the Cristiano Ronaldo Saudi Pro League journey.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You must be thrilled to learn about this huge piece of football news. It's a mom
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Long Road to Becoming a Saudi Pro League Champion
@@ -41,6 +43,7 @@ The journey for Al Nassr and Cristiano Ronaldo in the Saudi Pro League this seas
 You saw countless moments of brilliance, especially from their star player. The team played with passion and skill, showing great teamwork throughout the entire campaign. This collective effort was key to them becoming Saudi Pro League champion.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You saw countless moments of brilliance, especially from their star player. The 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### How Al Nassr Clinched the Title
@@ -61,6 +65,7 @@ The crucial match that sealed the deal was an absolute thriller. Playing against
 The game itself was a showcase of attacking football, with both teams creating many chances. But it was Al Nassr who found the back of the net when it mattered most. The final whistle blew, and the stadium erupted in cheers, confirming Al Nassr as the new Saudi Pro League champion. This moment was the culmination of months of hard work.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The game itself was a showcase of attacking football, with both teams creating m
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### The Deciding Match: A Closer Look

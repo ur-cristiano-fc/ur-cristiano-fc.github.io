@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 Have you ever wondered if Cristiano Ronaldo will ever stop scoring goals? The legendary player just broke another amazing record in the **Cristiano Ronaldo Saudi Pro League** matches. You can read more about his incredible journey on [ESPN](https://www.espn.com).
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Have you ever wondered if Cristiano Ronaldo will ever stop scoring goals? The le
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He scored two goals in a single game once again to help his team win big. Let us look at why everyone is talking about **CR7 Al-Nassr** right now. You are going to love this exciting update!
@@ -41,6 +43,7 @@ He scored two goals in a single game once again to help his team win big. Let us
 You know that Ronaldo always wants to be the best player on the pitch. During the recent game, he scored not one, but two brilliant goals for his club. These **Saudi Pro League braces** prove that age is just a number for the star. You can check live match updates on [Goal.com](https://www.goal.com) to see how it happened.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You know that Ronaldo always wants to be the best player on the pitch. During th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His amazing performance added more to his incredible **Cristiano Ronaldo goals** tally. Fans in the stadium went wild when the ball hit the back of the net twice. You can feel the energy just by watching the highlights online.
@@ -61,6 +65,7 @@ His amazing performance added more to his incredible **Cristiano Ronaldo goals**
 You might be wondering what makes this new milestone so special. Ronaldo has now scored more braces than almost anyone else in the tournament's history. These **Al-Nassr records** show just how dominant he is in the Middle East. You can learn more about football history on [Wikipedia](https://www.wikipedia.org).
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You might be wondering what makes this new milestone so special. Ronaldo has now
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Other famous players like **Ivan Toney Saudi Arabia** stars are also trying to score as much as him. However, nobody catches up to the sheer determination of the Portuguese legend. You have to admit that his drive to win is truly inspiring.

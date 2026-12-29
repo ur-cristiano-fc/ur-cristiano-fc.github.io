@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 You know Cristiano Ronaldo, right? He’s one of the best football players ever. Now, he plays for Al Nassr in Saudi Arabia, and guess what? He just helped calm a big storm. This is all about **CR7 calms Al Nassr storm** with his strong words and actions.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ You know Cristiano Ronaldo, right? He’s one of the best football players ever.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You see, **Cristiano Ronaldo Al Nassr** has been facing some tricky times. It wasn't always smooth sailing for the team. There were whispers and concerns about how things were going.
@@ -42,6 +44,7 @@ Sometimes, teams face difficulties, and **Al Nassr controversy** had been bubbli
 <br>
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Sometimes, teams face difficulties, and **Al Nassr controversy** had been bubbli
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Challenges Before Ronaldo's Intervention
@@ -62,6 +66,7 @@ Before the great **Ronaldo message**, Al Nassr was going through a tough patch. 
 You might have seen some `Al Nassr news` reports talking about these problems. Players sometimes feel down when they don't win. It’s natural to feel frustrated when things aren't working out perfectly on the field.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ You might have seen some `Al Nassr news` reports talking about these problems. P
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 These challenges can really affect `team morale`. When spirits are low, it's harder to play your best. Everyone looks for someone to inspire them during such times.

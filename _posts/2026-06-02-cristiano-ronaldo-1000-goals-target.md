@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 CR7 aims for 1,000! Imagine scoring goals not just for one season, but for your entire life in football. Cristiano Ronaldo, a name known across the globe, is thinking even bigger. He has set his sights on a mind-blowing target: 1,000 career goals before he hangs up his boots. This isn't just any goal; it's a massive challenge that shows how amazing he truly is.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 aims for 1,000! Imagine scoring goals not just for one season, but for your 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Big Dream: Cristiano Ronaldo 1000 Goals
@@ -41,6 +43,7 @@ You might be wondering, "Is that even possible?" Well, with Cristiano Ronaldo, a
 This huge goal captures the imagination of fans everywhere. It’s not just about scoring; it's about making history. When you think about the **Ronaldo 1000 goals challenge**, you understand the sheer ambition involved. It will be a journey filled with excitement, drama, and hopefully, many more amazing moments.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This huge goal captures the imagination of fans everywhere. It’s not just abou
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### How Many Goals Does Ronaldo Have Right Now?
@@ -61,6 +65,7 @@ Let's talk numbers! As you read this, Cristiano Ronaldo has scored an incredible
 But 870 is not 1,000. He still needs to score around 130 more goals to reach his incredible target. This means every game he plays, every goal he scores, brings him closer to this monumental achievement. Fans everywhere are watching his every move, counting down the goals. It’s an exciting time to follow his career.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ But 870 is not 1,000. He still needs to score around 130 more goals to reach his
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### CR7's Incredible Journey: A Look at CR7 Career Goals

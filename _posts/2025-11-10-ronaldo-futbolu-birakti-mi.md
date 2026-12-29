@@ -22,6 +22,7 @@ Bu makale, taraftarların sıkça sorduğu "Ronaldo futbolu bıraktı mı?" soru
 # Ronaldo Futbolu Bıraktı mı? İşte Cristiano Ronaldo’nun Kariyer Durumu ve Son Açıklamalar
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Bu makale, taraftarların sıkça sorduğu "Ronaldo futbolu bıraktı mı?" soru
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo, dünya futbol tarihinin en tanınmış ve en başarılı oyuncularından biridir. Kariyeri boyunca sayısız ödül, rekor ve başarı elde eden yıldız futbolcu, yıllar geçmesine rağmen farklı kulüplerde gösterdiği performansla adından söz ettirmeye devam etmektedir. Ancak son dönemlerde sıkça gündeme gelen bir soru var: "Ronaldo futbolu bıraktı mı?" Bu soru özellikle sosyal medyada, spor programlarında ve futbol haber sitelerinde geniş yankı uyandırmaktadır.
@@ -42,6 +44,7 @@ Bu makalede Ronaldo’nun kariyerinin güncel durumu, son açıklamaları, tekni
 ## Cristiano Ronaldo'nun Mevcut Kulüp Durumu
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Bu makalede Ronaldo’nun kariyerinin güncel durumu, son açıklamaları, tekni
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo, son olarak Suudi Arabistan Pro League ekiplerinden Al-Nassr forması giymektedir. Transferi dünya çapında büyük bir olay haline geldi. Hem lig kalitesine hem de ekonomik boyutuna yönelik tartışmalar sürse de Ronaldo, gol performansı ve profesyonel yaklaşımı ile dikkat çekmektedir.
@@ -62,6 +66,7 @@ Suudi Arabistan ligi, son yıllarda uluslararası futbol yıldızlarını transf
 ## Ronaldo Futbolu Bıraktı mı? Sorunun Ortaya Çıkış Nedeni
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Suudi Arabistan ligi, son yıllarda uluslararası futbol yıldızlarını transf
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 "Ronaldo futbolu bıraktı mı" sorusunun sıkça sorulmasının birkaç nedeni bulunmaktadır:

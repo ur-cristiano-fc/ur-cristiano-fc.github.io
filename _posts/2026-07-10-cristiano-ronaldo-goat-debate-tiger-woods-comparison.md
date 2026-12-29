@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Have you ever wondered who the absolute best is in sports? It's a fun question that sparks exciting debates among fans everywhere. Today, we are diving into the heart of the **Cristiano Ronaldo GOAT debate**, comparing his legacy not just to **Lionel Messi** in football, but also to two legends of golf: **Tiger Woods Phil Mickelson**. Get ready to explore what makes an athlete the **greatest of all time**!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Have you ever wondered who the absolute best is in sports? It's a fun question t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### What Does "GOAT" Really Mean?
@@ -41,6 +43,7 @@ The term "GOAT" stands for "Greatest Of All Time." It's used to describe someone
 Thinking about who the GOAT is involves looking at many things. We consider their skills, their wins, and how long they stayed at the top. It's not just about numbers; it's about their impact on the game itself. This is why the **Cristiano Ronaldo GOAT debate** is so passionate for football fans.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Thinking about who the GOAT is involves looking at many things. We consider thei
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Unpacking the Cristiano Ronaldo GOAT Debate in Football
@@ -61,6 +65,7 @@ When people talk about the greatest football players ever, one name always shine
 His journey from a young player to a global superstar is inspiring. He worked incredibly hard to become one of the most feared attackers in history. This dedication is a big reason why the **CR7 legacy** is so strong and widely discussed. You can see his passion in every game he plays.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His journey from a young player to a global superstar is inspiring. He worked in
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Cristiano Ronaldo: A Goal-Scoring Machine

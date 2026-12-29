@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Every CR7 trophy listed!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Every CR7 trophy listed!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Are you ready to dive into the amazing world of Cristiano Ronaldo's football achievements? You're about to discover a truly mind-blowing collection of awards. We're talking about all the shiny cups, medals, and shields that make up the incredible **Cristiano Ronaldo trophies** cabinet. Get ready to see exactly how many trophies has Ronaldo won throughout his amazing career!
@@ -41,6 +43,7 @@ This superstar has played for some of the biggest clubs on the planet and led hi
 ### The Phenomenal Rise of CR7: A Glimpse into His Trophy-Laden Journey
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This superstar has played for some of the biggest clubs on the planet and led hi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is not just a footballer; he's a living legend. His dedication, hard work, and incredible talent have earned him a place in history. From the early days in Portugal to the bright lights of Manchester, Madrid, Turin, and now Saudi Arabia, his journey is filled with success.
@@ -61,6 +65,7 @@ You might be wondering, "what trophies has ronaldo won?" Well, get comfortable, 
 ### Sporting CP: Where the Dream Began
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You might be wondering, "what trophies has ronaldo won?" Well, get comfortable, 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo's professional journey started at Sporting Clube de Portugal in his home country. Even as a teenager, his talent was clear for everyone to see. He quickly showed glimpses of the superstar he would become.

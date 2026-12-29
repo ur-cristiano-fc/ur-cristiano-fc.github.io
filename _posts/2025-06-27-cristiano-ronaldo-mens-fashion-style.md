@@ -23,6 +23,7 @@ Cristiano Ronaldo isn’t just a football legend—he’s a global fashion icon 
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo isn’t just a football legend—he’s a global fashion icon 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In this article, we explore how Cristiano Ronaldo has shaped men’s fashion, inspired millions of fans, and built a multi-million dollar fashion empire through sheer style and strategic vision.
@@ -47,6 +49,7 @@ The keyword "Cristiano Ronaldo" is often searched not only for his sports achiev
 - Is Cristiano Ronaldo considered a style icon?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -58,6 +61,7 @@ The keyword "Cristiano Ronaldo" is often searched not only for his sports achiev
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article answers all these questions in detail.
@@ -67,6 +71,7 @@ This article answers all these questions in detail.
 ## Early Fashion Evolution: The Rise of Cristiano Ronaldo’s Style
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -78,6 +83,7 @@ This article answers all these questions in detail.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### From Madeira to Manchester: The Humble Beginnings

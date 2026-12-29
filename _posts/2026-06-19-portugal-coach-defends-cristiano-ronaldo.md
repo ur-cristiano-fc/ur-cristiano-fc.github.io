@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 The coach truly believes in Cristiano Ronaldo, even after a recent game where he didn't score. This powerful support shows just how much CR7 still means to the Portugal national team. You might be wondering if the football legend is still as important as he once was. Let's dive into why the Cristiano Ronaldo Portugal coach stands firmly by his captain.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ The coach truly believes in Cristiano Ronaldo, even after a recent game where he
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Coach Backs CR7's Importance: A Strong Message
@@ -41,6 +43,7 @@ Imagine your team's leader, someone everyone looks up to, has a quiet game. Many
 Roberto Martínez, the current Cristiano Ronaldo Portugal coach, quickly stepped up to defend his star player. He made it very clear that Ronaldo's importance goes far beyond just scoring goals. This kind of support means a lot to a player and the team.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Roberto Martínez, the current Cristiano Ronaldo Portugal coach, quickly stepped
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Roberto Martínez Ronaldo Comments: More Than Just Goals
@@ -61,6 +65,7 @@ After a recent friendly match against DR Congo where Ronaldo played but didn't f
 "Cristiano's influence is immense," Martínez reportedly said, emphasizing his role as a true team captain. "His experience, his leadership on the field, and his ability to draw defenders open up so much space for others." You can see how this perspective looks at the bigger picture of Ronaldo's contribution.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ After a recent friendly match against DR Congo where Ronaldo played but didn't f
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It's not just about the numbers on the scoreboard anymore for the football legend. It's about how he shapes the game and empowers his teammates. This fresh take from the Cristiano Ronaldo Portugal coach gives you a clearer understanding of modern football roles.

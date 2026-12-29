@@ -21,6 +21,7 @@ Ronaldo's final bound!
 ### Cristiano Ronaldo Leads Al Nassr to AFC Champions League Two Final!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo's final bound!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Get ready for some truly amazing football news! Your favorite superstar, Cristiano Ronaldo, has done it again. He's led his incredible team, Al Nassr, all the way to the AFC Champions League Two final! This is a massive achievement for everyone involved. It shows just how powerful Al Nassr has become with Ronaldo leading the charge. You must be super excited to hear all about it!
@@ -41,6 +43,7 @@ This fantastic news means Al Nassr is just one step away from lifting a huge tro
 ### The Amazing Journey to the Final
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This fantastic news means Al Nassr is just one step away from lifting a huge tro
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Al Nassr's road to the AFC Champions League Two final has been filled with incredible moments. They started their journey with big dreams and lots of practice. Every game was important, and the team played with passion. You saw them fighting for every ball, trying their best.
@@ -61,6 +65,7 @@ They went through many group stage matches, showing everyone how good they are. 
 As the tournament got tougher, Al Nassr kept shining. They faced some strong teams in the knockout rounds. These were games where only the best could win and move forward. The **AFC Champions League Two results** show how consistently strong Al Nassr has been.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ As the tournament got tougher, Al Nassr kept shining. They faced some strong tea
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 One of the most thrilling matches was their semi-final game. They played with incredible skill and determination. Everyone was on the edge of their seats, watching every kick. It was a true test of their abilities.

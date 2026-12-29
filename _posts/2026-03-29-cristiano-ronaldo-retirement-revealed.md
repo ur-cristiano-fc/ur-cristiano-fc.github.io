@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Not age! CR7's real end is a secret many wonder about. You might think that being a football player means you stop when you get old. But for a superstar like Cristiano Ronaldo, things are a bit different. We're going to dive into what truly might lead to Cristiano Ronaldo retirement, not just his birth year.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Not age! CR7's real end is a secret many wonder about. You might think that bein
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many fans worry about when will Cristiano Ronaldo retire. They see him as a forever young athlete. But even the greatest careers have an end, and it's often for reasons you might not expect. Let's explore the hidden truths behind the future of this football legend.
@@ -41,6 +43,7 @@ Many fans worry about when will Cristiano Ronaldo retire. They see him as a fore
 Cristiano Ronaldo is super strong and fit, even in his late thirties. He trains harder than almost anyone else in the world. His body is like a finely-tuned machine, showing incredible CR7 longevity. This helps him keep playing at a very high level.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo is super strong and fit, even in his late thirties. He trains 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You see him scoring goals and making amazing plays every week. He defies what people usually think about football retirement. He pushes the limits of what a player can do at his age, proving age is just a number.
@@ -61,6 +65,7 @@ Think about other great players who retired much earlier. Ronaldo's career has s
 He spends a lot of time on recovery and special diets. This careful lifestyle keeps his body ready for tough games. It's a big reason why the idea of him retiring due to age alone seems unlikely right now.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He spends a lot of time on recovery and special diets. This careful lifestyle ke
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Big Question: Cristiano Ronaldo 2026 World Cup?

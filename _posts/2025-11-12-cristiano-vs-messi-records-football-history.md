@@ -22,6 +22,7 @@ The debate of **Cristiano vs Messi** continues to captivate football fans around
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ The debate of **Cristiano vs Messi** continues to captivate football fans around
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Introduction: A Rivalry Written in Records
@@ -42,6 +44,7 @@ Football has witnessed countless legends, but none have defined an era quite lik
 While Ronaldo’s unmatched athleticism and longevity have led to records across multiple leagues, Messi’s artistry and consistency have earned him milestones that few could dream of. In this in-depth look, we explore **Cristiano vs Messi** from every angle — club records, international feats, awards, and legacy-defining achievements.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ While Ronaldo’s unmatched athleticism and longevity have led to records across
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -76,6 +80,7 @@ While Ronaldo’s unmatched athleticism and longevity have led to records across
 | Leagues Played In             | 4 (Portugal, England, Spain, Italy, Saudi Arabia) | 2 (Spain, USA)                                          |
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -87,6 +92,7 @@ While Ronaldo’s unmatched athleticism and longevity have led to records across
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---

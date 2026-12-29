@@ -21,6 +21,7 @@ Are you ready to dive into the amazing world of Champions League football? Today
 Imagine scoring a goal in the biggest club competition in the world. Now, imagine doing that over and over again, more times than anyone else. That’s exactly what Cristiano Ronaldo has done in the Champions League, making him an all-time top scorer. His journey is filled with incredible moments and jaw-dropping CR7 goals.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine scoring a goal in the biggest club competition in the world. Now, imagin
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He isn't just a great player; he's a record breaker. Every time he stepped onto the pitch in the Champions League, you knew something special might happen. He has shaped the history of the competition, leaving an unmatched mark. Let's explore why Cristiano Ronaldo Champions League performances are simply legendary.
@@ -41,6 +43,7 @@ He isn't just a great player; he's a record breaker. Every time he stepped onto 
 Cristiano Ronaldo is not just a player; he's a phenomenon. When you talk about the UEFA Champions League, his name is the first one that comes to mind for goals. He holds the incredible record for the most goals ever scored in the competition. It's a testament to his unbelievable talent and dedication.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo is not just a player; he's a phenomenon. When you talk about t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He didn't just score a few goals; he scored a mountain of them. Every single goal added to his legacy, pushing him further ahead of other football legends. His consistent ability to find the back of the net is what makes him so special. Many call him the greatest Champions League player ever, and for good reason!
@@ -61,6 +65,7 @@ He has played for some of the biggest clubs in Europe, and everywhere he went, g
 ### A Career Forged in UCL Glory
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He has played for some of the biggest clubs in Europe, and everywhere he went, g
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo's journey to becoming the all-time top scorer is a tale of hard work and brilliance. It all started when he was a young, speedy winger. His love for scoring in big games grew stronger with each passing season.

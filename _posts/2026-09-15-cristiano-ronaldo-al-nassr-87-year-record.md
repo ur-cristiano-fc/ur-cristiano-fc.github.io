@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 Can you believe it? Cristiano Ronaldo has done it again, proving why he's one of the greatest players ever to grace the pitch. He just broke an incredible **87-year football record** for **Al-Nassr**, achieving something truly special and historic. This isn't just another goal in his illustrious career; it's a monumental milestone that writes his name even deeper into the rich tapestry of **Al-Nassr history**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Can you believe it? Cristiano Ronaldo has done it again, proving why he's one of
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This amazing **goalscoring achievement** powerfully showcases his constant dedication, his incredible talent, and his unwavering hunger for success on the field. You're truly witnessing **soccer immortality** unfolding before your very eyes, right here in the vibrant and rapidly growing **Saudi Pro League**. Let's dive deep into how he managed this unbelievable feat and what it profoundly means for the club, the league, and the beautiful game itself.
@@ -41,6 +43,7 @@ You've probably heard countless stories about his amazing **Cristiano Ronaldo Al
 ### What Was the Incredible 87-Year Record?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You've probably heard countless stories about his amazing **Cristiano Ronaldo Al
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 For almost a century, an extraordinary **football record** stood untouched, a revered symbol within Al-Nassr's glorious and storied past. This legendary record was specifically for the most goals ever scored by an Al-Nassr player in a single calendar year, encompassing all official competitions. It was a remarkable feat of goal-scoring prowess that was set way back in the distant year of 1937!
@@ -61,6 +65,7 @@ The previous record holder was the incomparable Majed Abdullah, a true icon and 
 But then came the thrilling new era of **Cristiano Ronaldo Al-Nassr goals**, fundamentally changing everything we thought was truly possible in Saudi football. Ronaldo didn't just break the monumental **87-year football record**; he emphatically surpassed it with his relentless scoring prowess, his unmatched consistency, and his unwavering commitment to excellence. His laser-like focus on constantly adding to his already impressive **CR7 stats** is legendary, and this particular **Al-Nassr goal record** is a clear and undeniable testament to that incredible, relentless drive.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ But then came the thrilling new era of **Cristiano Ronaldo Al-Nassr goals**, fun
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You can practically feel the sheer excitement, the immense pride, and the electric buzz radiating around the entire club and its passionate fanbase because of this magnificent accomplishment. It signifies not just a new benchmark for individual excellence, but also an unforgettable chapter in the club's continuing story of success and ambition. This particular **Ronaldo records Saudi** achievement is genuinely in a league of its own, setting a new standard for others to aspire to.

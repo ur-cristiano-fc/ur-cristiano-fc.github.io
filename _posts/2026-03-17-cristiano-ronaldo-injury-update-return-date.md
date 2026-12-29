@@ -22,6 +22,7 @@ When's CR7 back? That's the big question every football fan is asking right now.
 ## Al-Nassr Confirms Cristiano Ronaldo Injury
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ When's CR7 back? That's the big question every football fan is asking right now.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Get ready, fans, because we have some important *cristiano ronaldo injury news* to share. Al-Nassr has given us an *al-nassr injury update* about their main man, Cristiano Ronaldo. This news means he might miss some important games. We'll tell you all about what the club has said.
@@ -42,6 +44,7 @@ Al-Nassr confirmed that Ronaldo is dealing with a muscle problem. This issue has
 ## What Happened to Our CR7?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Al-Nassr confirmed that Ronaldo is dealing with a muscle problem. This issue has
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 So, *is CR7 injured*? Yes, he is. The club announced that the *Portugal superstar* has a muscle issue. This kind of injury needs careful treatment and time to heal properly. You might remember similar news about other players too.
@@ -62,6 +66,7 @@ The specific nature of the *Cristiano Ronaldo injury* means he needs to rest. Ru
 ## Al-Nassr Shares Official Update on Ronaldo's Condition
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ The specific nature of the *Cristiano Ronaldo injury* means he needs to rest. Ru
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Al-Nassr has been open about the *al-nassr injury update*. They shared details through their official channels. This helps fans stay informed about their beloved player. They want you to know exactly what's happening.

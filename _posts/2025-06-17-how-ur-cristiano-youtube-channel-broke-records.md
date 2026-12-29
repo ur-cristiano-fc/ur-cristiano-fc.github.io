@@ -23,6 +23,7 @@ Are you wondering how Cristiano Ronaldo’s "UR" YouTube channel became a global
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Are you wondering how Cristiano Ronaldo’s "UR" YouTube channel became a global
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You’ll also see how Ronaldo’s strategy compares to other top influencers and what makes his content so appealing.
@@ -43,6 +45,7 @@ You’ll also see how Ronaldo’s strategy compares to other top influencers and
 ### Ronaldo’s Move to YouTube
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ You’ll also see how Ronaldo’s strategy compares to other top influencers and
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In August 2024, Cristiano Ronaldo officially launched his YouTube channel, "UR Cristiano." Already one of the world’s most famous athletes, Ronaldo had a massive following on social media, with over 900 million followers across Instagram, Facebook, and X. The anticipation for his YouTube debut was huge, and fans were eager to see a new side of the football superstar.
@@ -63,6 +67,7 @@ In August 2024, Cristiano Ronaldo officially launched his YouTube channel, "UR C
 The channel’s name, "UR," stands for "You Are." Ronaldo chose this name to make you, the fan, feel included in his journey. He wanted to create a space where you are not just a viewer, but a part of his story.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ The channel’s name, "UR," stands for "You Are." Ronaldo chose this name to mak
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Breaking Records: How Fast Did "UR Cristiano" Grow?

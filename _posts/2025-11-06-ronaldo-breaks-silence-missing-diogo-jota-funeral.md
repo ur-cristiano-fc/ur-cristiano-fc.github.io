@@ -22,6 +22,7 @@ Cristiano Ronaldo is no stranger to global attention. As one of the most recogni
 Soon after, Ronaldo addressed the situation directly. His response was personal, emotional, and rooted in deeper realities that many fans may not have fully understood at first. In this article, we break down the full context: the public reaction, the emotional message Ronaldo shared, the private challenges surrounding moments of grief, and the broader significance of the situation.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Soon after, Ronaldo addressed the situation directly. His response was personal,
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Who Was Diogo Jota and Why His Death Hit Portugal So Deeply
@@ -44,6 +46,7 @@ Before discussing Ronaldo’s response, it’s important to understand the emoti
 * For many Portuguese football lovers, Jota represented the future generation of national-team leadership.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ Before discussing Ronaldo’s response, it’s important to understand the emoti
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His passing was sudden and devastating to the football community.
@@ -64,6 +68,7 @@ From street tributes to club statements, from teammate messages to worldwide con
 ## Public Reaction to Ronaldo’s Absence
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -75,6 +80,7 @@ From street tributes to club statements, from teammate messages to worldwide con
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When images and reports surfaced that Ronaldo was not physically present at the funeral, social media quickly reacted. Fans asked questions. Some speculated reasons. Others expressed disappointment.

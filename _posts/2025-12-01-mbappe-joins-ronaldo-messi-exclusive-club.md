@@ -21,6 +21,7 @@ Kylian Mbappe has officially joined the elite goal-scoring club dominated for ye
 With his 60-goal milestone for Real Madrid in 2025, Mbappe becomes one of the very few modern players to match the explosive scoring seasons of football’s two greatest forwards. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ With his 60-goal milestone for Real Madrid in 2025, Mbappe becomes one of the ve
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -41,6 +43,7 @@ With his 60-goal milestone for Real Madrid in 2025, Mbappe becomes one of the ve
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ With his 60-goal milestone for Real Madrid in 2025, Mbappe becomes one of the ve
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 # Introduction  
@@ -65,6 +69,7 @@ The achievement immediately sparked global football conversations. Fans wanted t
 This blog answers all these questions in depth, while providing SEO-rich, easy-to-understand analysis formatted for Google Discover.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -76,6 +81,7 @@ This blog answers all these questions in depth, while providing SEO-rich, easy-t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---

@@ -21,6 +21,7 @@ CR7's Legendary International Farewell
 Imagine a world without your favorite superhero. For many football fans, that’s how it feels right now. We've heard the **Ronaldo retirement news**, and it marks a huge moment in sports history.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine a world without your favorite superhero. For many football fans, that’
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 **Cristiano Ronaldo international retirement** is a topic that has been discussed for a while, but now it seems to be a reality. This decision brings an end to an amazing chapter for the **Portugal national team**. You might be wondering, "Did Cristiano Ronaldo retire from Portugal?" Yes, he has.
@@ -41,6 +43,7 @@ His **international soccer career** has been nothing short of spectacular. For o
 This news closes the book on a chapter filled with incredible goals, passionate celebrations, and unforgettable victories. We will look back at his amazing journey and what it means for football. It's time to celebrate the immense **CR7 international legacy**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This news closes the book on a chapter filled with incredible goals, passionate 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## A Star is Born: Ronaldo's Early Days with the Portugal National Team
@@ -61,6 +65,7 @@ Cristiano Ronaldo first stepped onto the international stage as a young, excitin
 You could tell right away he was special, even then. His speed, skill, and desire to win were clear for everyone to see. He quickly became a key player for his country.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You could tell right away he was special, even then. His speed, skill, and desir
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 People started talking about him as the future of Portuguese football. He scored his first international goal at Euro 2004, a tournament hosted by Portugal. What a way to start your **international soccer career**!

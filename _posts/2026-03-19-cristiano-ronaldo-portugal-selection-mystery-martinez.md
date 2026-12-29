@@ -21,6 +21,7 @@ CR7 selection mystery deepens! You might be wondering, what's happening with Cri
 This exciting story is all about the **Cristiano Ronaldo Portugal selection**. Everyone wants to know if their hero will play for his country again. Let's dive into this football puzzle together.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This exciting story is all about the **Cristiano Ronaldo Portugal selection**. E
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Big Question: Is Cristiano Ronaldo Playing for Portugal?
@@ -41,6 +43,7 @@ You've probably heard of Cristiano Ronaldo, right? He's one of the most famous f
 But now, there's a big question mark over his future with the team. Many fans are wondering, **is Cristiano Ronaldo playing for Portugal** in the upcoming games? This is a hot topic in all the **football news**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ But now, there's a big question mark over his future with the team. Many fans ar
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### What Makes This Selection So Special?
@@ -61,6 +65,7 @@ Think about your favorite sports team. You always want their best player to be o
 His potential inclusion in the **Portugal national team** is always a talking point. It affects how the team plays and how fans feel. This is why the **Cristiano Ronaldo Portugal selection** is so important.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His potential inclusion in the **Portugal national team** is always a talking po
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Who is Roberto Martinez? The New Boss

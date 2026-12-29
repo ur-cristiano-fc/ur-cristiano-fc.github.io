@@ -21,6 +21,7 @@ CR7 leaves Messi miles behind!
 ## CR7's Unrivaled Stat: How Cristiano Ronaldo Outshines Messi
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 leaves Messi miles behind!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The football world often talks about two giants: Cristiano Ronaldo and Lionel Messi. For years, fans have argued about who is the greatest of all time, the true "GOAT debate." Today, we will look at a special Cristiano Ronaldo Messi stat that truly sets CR7 apart. This unrivaled number shows just how amazing Ronaldo’s career has been.
@@ -41,6 +43,7 @@ You are about to discover why Cristiano Ronaldo’s achievements stand out. We w
 ### The Ultimate Goal Scorer: An Unrivaled Milestone
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You are about to discover why Cristiano Ronaldo’s achievements stand out. We w
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When we talk about scoring goals, Cristiano Ronaldo is a true king. He holds a record that no other football player, not even Messi, can match. This specific "Cristiano Ronaldo Messi stat" is about international goals. Ronaldo has scored more goals for his country than anyone else in history.
@@ -61,6 +65,7 @@ This incredible feat truly makes him one of the greatest "football legends." It 
 #### Cristiano Ronaldo's International Goal Record
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This incredible feat truly makes him one of the greatest "football legends." It 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine playing for your country and scoring goal after goal after goal. Cristiano Ronaldo has done just that for Portugal. He has scored over 120 goals in international matches. This makes him the top male international goal scorer ever.

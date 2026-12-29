@@ -21,6 +21,7 @@ Cristiano Ronaldo is one of the most successful football players in the world. M
 His football journey inspires players from all countries, all levels, and all ages.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ His football journey inspires players from all countries, all levels, and all ag
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -45,6 +47,7 @@ We also include answers to common questions such as:
 - What did Ronaldo write in a list of training tips?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -56,6 +59,7 @@ We also include answers to common questions such as:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Along with these, we include semantic keywords like **Top 10 Ronaldo skills**, **Best Ronaldo skills**, **Ronaldo skills short video**, **Ronaldo skills and goals**, **Cristiano Ronaldo age**, **Cristiano Ronaldo Jr**, and workouts such as **Cristiano Ronaldo abs workout** and **Cristiano Ronaldo back workout**.
@@ -65,6 +69,7 @@ This article is written in very simple English so everyone can understand it eas
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -76,6 +81,7 @@ This article is written in very simple English so everyone can understand it eas
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why Do People Search for Football Advice from Cristiano Ronaldo?

@@ -25,6 +25,7 @@ Cristiano Ronaldo is one of the most recognizable athletes on the planet. His li
 - Does Ronaldo still own the same jet, or has he upgraded?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -36,6 +37,7 @@ Cristiano Ronaldo is one of the most recognizable athletes on the planet. His li
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let's discuess these questions in detail and figure out a complete breakdown of the **annual cost of owning and operating a private jet** at Ronaldo’s level.
@@ -47,6 +49,7 @@ Cristiano Ronaldo is widely associated with the **Gulfstream G650** and previous
 The G650 is considered one of the most luxurious and high-performance private jets in the world.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -58,6 +61,7 @@ The G650 is considered one of the most luxurious and high-performance private je
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Basic Specifications of Ronaldo’s Private Jet
@@ -74,6 +78,7 @@ The jet’s long-range capacity allows Ronaldo to travel between Europe, Asia, a
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -85,6 +90,7 @@ The jet’s long-range capacity allows Ronaldo to travel between Europe, Asia, a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why Ronaldo Needs a Private Jet

@@ -21,6 +21,7 @@ CR7's unique legacy revealed!
 Jorge Jesus, a famous football coach, recently shared his thoughts on why Cristiano Ronaldo is truly special. He believes that what Ronaldo has done in football is something no one else has managed. You might wonder what makes Cristiano Ronaldo's unique legacy so different from other great players.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Jorge Jesus, a famous football coach, recently shared his thoughts on why Cristi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### What Makes Cristiano Ronaldo's Unique Legacy So Special?
@@ -41,6 +43,7 @@ Jorge Jesus explained that Cristiano Ronaldo's unique legacy comes from many ama
 #### Jorge Jesus on Cristiano Ronaldo: A Different Kind of Greatness
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Jorge Jesus explained that Cristiano Ronaldo's unique legacy comes from many ama
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Jorge Jesus thinks Cristiano Ronaldo stands apart from other football legends. He sees Ronaldo as someone who constantly pushed boundaries. This consistent effort is a key part of what makes Cristiano Ronaldo's unique legacy so powerful.
@@ -61,6 +65,7 @@ You see, many players are great for a few years. But Ronaldo has been at the top
 ### Why is Cristiano Ronaldo Different? The Coach's Perspective
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You see, many players are great for a few years. But Ronaldo has been at the top
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 So, why is Cristiano Ronaldo different according to Jorge Jesus? He highlights Ronaldo's ability to adapt and dominate in various leagues. Ronaldo didn't just shine in one country; he conquered many. This journey is central to CR7 legacy explained.

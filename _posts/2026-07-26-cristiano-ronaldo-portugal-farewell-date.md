@@ -21,6 +21,7 @@ CR7's last Portugal dance! Get ready for a moment that will echo through footbal
 This event isn't just another game; it's a monumental Cristiano Ronaldo Portugal farewell. Fans around the globe are buzzing with excitement and a touch of sadness. You won't want to miss seeing this football legend retirement from international duty.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This event isn't just another game; it's a monumental Cristiano Ronaldo Portugal
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo's Farewell: A Date for the History Books
@@ -41,6 +43,7 @@ The football world is holding its breath for the official announcement of Cristi
 You might be wondering, `when is cr7's last match for portugal`? While the specific details are eagerly awaited, the anticipation is building. This will be a truly special `Seleção farewell` for `Ronaldo national team date`. Make sure you're ready to mark your calendar!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might be wondering, `when is cr7's last match for portugal`? While the speci
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Unforgettable Ronaldo Legacy
@@ -61,6 +65,7 @@ Cristiano Ronaldo has left an incredible `Ronaldo legacy` with the `Portugal nat
 He has been the heart and soul of Portugal for decades. From his early days to leading them to glory, his impact is immeasurable. This `Cristiano Ronaldo Portugal farewell` is a tribute to all his hard work.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He has been the heart and soul of Portugal for decades. From his early days to l
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Career of Golden Moments

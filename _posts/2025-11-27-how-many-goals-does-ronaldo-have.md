@@ -21,6 +21,7 @@ As of late 2025, **Cristiano Ronaldo has scored approximately 950–955 official
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ As of late 2025, **Cristiano Ronaldo has scored approximately 950–955 official
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Introduction
@@ -41,6 +43,7 @@ Whenever fans ask “**how many goals does Ronaldo have**”, they expect clear,
 We also provide analysis and context — because raw numbers alone don’t always tell the full story.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ We also provide analysis and context — because raw numbers alone don’t alway
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -61,6 +65,7 @@ We also provide analysis and context — because raw numbers alone don’t alway
 ### Official Career Tally
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ We also provide analysis and context — because raw numbers alone don’t alway
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 - Many recent sources report that by mid to late 2025, Cristiano Ronaldo has reached around **950 official career goals** (club + country). 

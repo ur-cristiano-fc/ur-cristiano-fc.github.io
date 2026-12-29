@@ -21,6 +21,7 @@ Have you ever wondered about the incredible goal-scoring journeys of Cristiano R
 Get ready to explore who truly reached these massive **goal milestones** faster. You'll see their impressive numbers and understand what makes them **all-time top scorers**. It’s a true battle of the titans, so let's get started!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Get ready to explore who truly reached these massive **goal milestones** faster.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Unbelievable Journey to Cristiano Ronaldo 900 Goals
@@ -41,6 +43,7 @@ Cristiano Ronaldo has an unmatched drive to score goals. He started his career i
 Reaching **Cristiano Ronaldo 900 goals** is a mind-boggling achievement that shows his incredible consistency and longevity. It's a number that very few players in the history of football have even come close to. His dedication to fitness and excellence has allowed him to maintain a world-class level for over two decades. You can see his passion every time he steps onto the pitch.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Reaching **Cristiano Ronaldo 900 goals** is a mind-boggling achievement that sho
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Ronaldo's Clubs and Goal Milestones
@@ -61,6 +65,7 @@ Let's look at how Ronaldo built up his incredible **CR7 goal count**. He scored 
 At Real Madrid, Ronaldo became a goal-scoring machine, breaking nearly every record imaginable. He consistently scored over 50 goals a season for several years. This period was crucial in his journey towards **Cristiano Ronaldo 900 goals**. Then, at Juventus, he continued his impressive scoring form.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ At Real Madrid, Ronaldo became a goal-scoring machine, breaking nearly every rec
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Now, with Al Nassr in Saudi Arabia, he keeps finding the back of the net. His international goals for Portugal also significantly contribute to his overall **cristiano ronaldo goal record**. Every match he plays seems to add another chapter to his remarkable story.

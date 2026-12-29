@@ -22,6 +22,7 @@ CR7's World Cup Dream Safe! This is the incredible news all football fans have b
 ### The Scare: What Happened to Cristiano Ronaldo?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ CR7's World Cup Dream Safe! This is the incredible news all football fans have b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might have heard some scary whispers about Cristiano Ronaldo injury concerns. There was a moment when everyone held their breath. News broke that the legendary player had sustained a hamstring tendon issue. This kind of news can send shivers down any fan's spine.
@@ -42,6 +44,7 @@ A hamstring tendon connects muscles at the back of your leg to your bones. When 
 ### Relief! CR7 World Cup Status Confirmed Safe!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ A hamstring tendon connects muscles at the back of your leg to your bones. When 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 After careful checks, the amazing news is in. Cristiano Ronaldo injury update confirms it's not a severe tear. This means the CR7 World Cup status is absolutely safe! You can breathe a huge sigh of relief.
@@ -62,6 +66,7 @@ This is fantastic news for Portugal World Cup hopes. Their captain, their leader
 #### What Exactly is a Hamstring Tendon?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ This is fantastic news for Portugal World Cup hopes. Their captain, their leader
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let's quickly explain what a hamstring tendon is, in simple terms. Imagine your leg as a big machine. The hamstring muscles are at the back of your thigh. They help you bend your knee and extend your hip. Tendons are like strong ropes that connect these muscles to your bones.

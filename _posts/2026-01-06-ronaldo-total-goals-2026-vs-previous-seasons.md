@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 **Shocking news:** Many thought Cristiano Ronaldo would slow down years ago. But he keeps defying expectations, scoring goals like he's still a young star. Will the legend still be firing them in during 2026?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 We are going to look closely at his amazing career goals. Then, we will try to guess what his **ronaldo total goals in 2026** might look like. You will discover if he can truly still be at his peak.
@@ -42,6 +44,7 @@ We are going to look closely at his amazing career goals. Then, we will try to g
 Cristiano Ronaldo is one of the greatest footballers ever. He has scored hundreds of goals for many different clubs. He started as a quick winger and became a deadly striker.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Cristiano Ronaldo is one of the greatest footballers ever. He has scored hundred
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His journey began in Portugal, then moved to England, Spain, Italy, and now Saudi Arabia. Every step of the way, he has found the back of the net. It's a truly incredible story of dedication and talent.
@@ -62,6 +66,7 @@ His journey began in Portugal, then moved to England, Spain, Italy, and now Saud
 Ronaldo started at Sporting Lisbon in Portugal. He showed flashes of brilliance even as a teenager. Manchester United quickly spotted his special talent.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Ronaldo started at Sporting Lisbon in Portugal. He showed flashes of brilliance 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 At Manchester United, he became a global superstar. He won his first Champions League and Ballon d'Or award there. His goal tally started to climb higher and higher.

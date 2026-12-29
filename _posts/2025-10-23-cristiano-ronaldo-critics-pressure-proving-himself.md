@@ -23,6 +23,7 @@ Cristiano Ronaldo, one of the most decorated footballers in history, has never s
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo, one of the most decorated footballers in history, has never s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article explores what Ronaldo has said about dealing with critics, maintaining motivation under pressure, and continuously proving himself across different leagues and stages of his career. We dive deep into his mindset, quotes, and career moments that define his attitude toward success and adversity.
@@ -43,6 +45,7 @@ This article explores what Ronaldo has said about dealing with critics, maintain
 ## Introduction: The World’s Most Scrutinized Athlete
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ This article explores what Ronaldo has said about dealing with critics, maintain
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Few athletes in history have faced the level of global attention that Cristiano Ronaldo endures. From the early days at Sporting Lisbon to global stardom at Manchester United, Real Madrid, Juventus, and now in Saudi Arabia, Ronaldo’s every move has been analyzed, praised, and criticized. For many, he’s more than just a footballer—he’s a symbol of ambition, discipline, and relentless self-belief. Yet, with that fame comes pressure and an army of critics waiting for every misstep.
@@ -63,6 +67,7 @@ Cristiano has often spoken about how he handles this—turning pressure into mot
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Cristiano has often spoken about how he handles this—turning pressure into mot
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Weight of Expectations: How Cristiano Handles Pressure

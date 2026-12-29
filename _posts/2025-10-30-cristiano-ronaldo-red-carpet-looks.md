@@ -23,6 +23,7 @@ Cristiano Ronaldo is not only a football legend but also a global fashion icon. 
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo is not only a football legend but also a global fashion icon. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article explores Cristiano Ronaldo’s best red carpet outfits, the stories behind his wardrobe choices, and how his fashion evolution mirrors his journey from a rising football star to an international icon.
@@ -43,6 +45,7 @@ This article explores Cristiano Ronaldo’s best red carpet outfits, the stories
 ## Introduction: The Stylish Side of Cristiano Ronaldo
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ This article explores Cristiano Ronaldo’s best red carpet outfits, the stories
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When people think of Cristiano Ronaldo, football brilliance comes to mind — record-breaking goals, breathtaking skills, and unmatched dedication. But off the field, Ronaldo has built another legacy — that of a fashion powerhouse. His style is polished, fearless, and refined, reflecting his success and charisma. The red carpet is where this side of Ronaldo truly shines.
@@ -63,6 +67,7 @@ In this article, we’ll explore Cristiano Ronaldo’s best red carpet looks, di
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ In this article, we’ll explore Cristiano Ronaldo’s best red carpet looks, di
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Evolution of Cristiano Ronaldo’s Red Carpet Style

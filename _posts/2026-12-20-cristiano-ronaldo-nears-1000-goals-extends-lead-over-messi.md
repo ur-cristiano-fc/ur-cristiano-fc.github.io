@@ -21,6 +21,7 @@ Only nine goals to history! You are watching one of the greatest stories in socc
 Cristiano Ronaldo is getting closer and closer to a magic number. That number is one thousand. You might wonder how close he really is right now. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Cristiano Ronaldo is getting closer and closer to a magic number. That number is
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let us dive into the amazing journey of this superstar. You will see how he keeps breaking records every single week.
@@ -41,6 +43,7 @@ Let us dive into the amazing journey of this superstar. You will see how he keep
 You are probably asking yourself, how many goals does ronaldo have right now? The clock is ticking down very fast. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You are probably asking yourself, how many goals does ronaldo have right now? Th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He is sitting on a huge pile of scores for club and country. You can check the current live tracker online at [ESPN FC](https://www.espn.com) for up-to-the-minute match stats. 
@@ -61,6 +65,7 @@ Every time he steps on the pitch, he tries to reach the ronaldo 1000 goal milest
 ### Breaking Down the Numbers
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Every time he steps on the pitch, he tries to reach the ronaldo 1000 goal milest
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You need to know where all these balls in the net come from. He has scored for big clubs in England, Spain, Italy, and Saudi Arabia. 

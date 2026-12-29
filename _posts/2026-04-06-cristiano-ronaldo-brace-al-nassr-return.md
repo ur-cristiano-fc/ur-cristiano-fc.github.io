@@ -21,6 +21,7 @@ CR7 is back with a brace! The football world buzzed with excitement as the legen
 His much-anticipated return saw him net two amazing goals, proving he hasn't lost his touch. This **superstar return** was exactly what fans and his team, Al-Nassr, needed. Let's dive into the details of this incredible **CR7 performance**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ His much-anticipated return saw him net two amazing goals, proving he hasn't los
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## CR7's Majestic Return to the Field
@@ -41,6 +43,7 @@ After a brief time away, everyone was wondering about the **Ronaldo injury updat
 **Cristiano Ronaldo comeback** was truly a sight to behold, shaking off any doubts. He stepped onto the field with his usual confidence, ready to make an impact. The atmosphere was electric, brimming with anticipation for his performance.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ After a brief time away, everyone was wondering about the **Ronaldo injury updat
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You could feel the energy from the crowd as he prepared to play. The stadium roared, welcoming back their hero. It was clear that this was more than just a game; it was a celebration of a legend's return.
@@ -61,6 +65,7 @@ You could feel the energy from the crowd as he prepared to play. The stadium roa
 It didn't take long for **Cristiano Ronaldo scores brace** to become a reality. The first goal arrived with all the hallmarks of a classic CR7 finish. It was a moment of pure brilliance that left everyone in awe.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ It didn't take long for **Cristiano Ronaldo scores brace** to become a reality. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You watched as the ball found its way to him in a dangerous position. With a quick touch and an even quicker shot, he slammed it into the net. The goalkeeper had no chance, showcasing Ronaldo's sharp instinct.

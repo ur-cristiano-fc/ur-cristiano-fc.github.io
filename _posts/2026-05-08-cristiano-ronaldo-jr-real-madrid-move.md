@@ -21,6 +21,7 @@ specialfeature: "Jersey, Shorts"
 Legend's son, Real Madrid next? Everyone is talking about Cristiano Ronaldo Jr. and his amazing football skills. You might be wondering, "how good is Cristiano Ronaldo Jr.?" This young player is making big waves, just like his famous dad.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Legend's son, Real Madrid next? Everyone is talking about Cristiano Ronaldo Jr. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 There are many exciting rumors flying around, especially about **Cristiano Ronaldo Jr. Real Madrid** connection. People are eager to see if he will follow in his father's footsteps at the famous club. Let's dive into the world of this young **CR7 son** and see what makes him a potential **football prodigy**.
@@ -41,6 +43,7 @@ There are many exciting rumors flying around, especially about **Cristiano Ronal
 Cristiano Ronaldo Jr., often called Cris Jr. or Cristi, is the eldest son of football superstar Cristiano Ronaldo. He was born in June 2010, which means he is still quite young. Being the son of one of the greatest players ever gives him a very unique position in youth football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo Jr., often called Cris Jr. or Cristi, is the eldest son of foo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He carries a **legendary legacy** on his shoulders every time he steps onto the pitch. Many wonder if he has inherited his father's incredible talent and drive. His journey in **youth football** is closely watched by fans all over the world.
@@ -61,6 +65,7 @@ He carries a **legendary legacy** on his shoulders every time he steps onto the 
 Cris Jr. has been around football fields his whole life. He often joined his dad for training sessions and even after-match celebrations. This early exposure to the professional football world certainly shaped his love for the game.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cris Jr. has been around football fields his whole life. He often joined his dad
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You could say he practically grew up with a football at his feet. This constant connection to the sport is a big part of his development. It's clear that football runs deep in the Ronaldo family.

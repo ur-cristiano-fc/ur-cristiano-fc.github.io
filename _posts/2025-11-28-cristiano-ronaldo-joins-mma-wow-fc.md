@@ -21,6 +21,7 @@ Cristiano Ronaldo has joined the Spanish MMA promotion WOW FC as a shareholder a
 Meanwhile, the legendary footballer’s career goal tally — combining club and country — stands at approximately **950–960 goals** (as of late 2025), underscoring his unmatched legacy on the pitch while branching out into combat-sports business.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Meanwhile, the legendary footballer’s career goal tally — combining club and
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -41,6 +43,7 @@ Meanwhile, the legendary footballer’s career goal tally — combining club and
 On 27 November 2025, Cristiano Ronaldo shocked the sports world — not by a goal or a transfer, but by announcing a new venture: joining WOW FC, a mixed-martial-arts (MMA) promotion owned by Ilia Topuria. For millions of fans searching “cristiano ronaldo mma”, “cristiano ronaldo mma fight”, or “cristiano ronaldo full details”, this story answered all questions: yes, Ronaldo is entering MMA — but as an investor, not a fighter. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ On 27 November 2025, Cristiano Ronaldo shocked the sports world — not by a goa
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 At the same time, many readers wonder — with a career full of goals and accolades — **how many goals does Ronaldo have** now, and whether a shift to MMA marks the end of his football legacy. This article covers both angles comprehensively.
@@ -61,6 +65,7 @@ At the same time, many readers wonder — with a career full of goals and accola
 # Ronaldo and MMA: What the WOW FC Deal Means
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ At the same time, many readers wonder — with a career full of goals and accola
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## 🥋 What is WOW FC and What Ronaldo’s Role Is

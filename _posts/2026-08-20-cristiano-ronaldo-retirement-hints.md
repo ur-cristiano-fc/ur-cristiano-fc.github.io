@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Is CR7's last dance? The football world is buzzing with whispers and wonder. Recent comments from the legendary **Cristiano Ronaldo** have sparked a massive discussion. Everyone is asking: could this truly be the final chapter of his incredible journey?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Is CR7's last dance? The football world is buzzing with whispers and wonder. Rec
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might be wondering what exactly he said to get everyone talking about **Cristiano Ronaldo retirement**. We’re going to dive deep into what’s happening. We will explore his amazing career and what his future might hold.
@@ -41,6 +43,7 @@ You might be wondering what exactly he said to get everyone talking about **Cris
 Recently, a specific interview got everyone's attention. In a chat with Vogue Arabia, **Ronaldo** spoke about his future. He mentioned that he might not have many years left playing football. This immediately made fans and experts discuss **Ronaldo Vogue interview** details.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Recently, a specific interview got everyone's attention. In a chat with Vogue Ar
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He talked about enjoying every moment of his career right now. He also hinted at a time when he would step away from the pitch. These were not direct words saying "I am retiring," but they were enough to get people thinking. This is why the question, "is ronaldo retiring?" has become so popular.
@@ -61,6 +65,7 @@ Many interpreted his words as a subtle nod to his **retirement plans**. It sugge
 ### A Look Back at an Unforgettable Football Career
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Many interpreted his words as a subtle nod to his **retirement plans**. It sugge
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 To understand the weight of **Cristiano Ronaldo retirement** talk, we need to remember his journey. His **football career** has been nothing short of spectacular. He started as a young talent in Portugal and grew into a global icon.

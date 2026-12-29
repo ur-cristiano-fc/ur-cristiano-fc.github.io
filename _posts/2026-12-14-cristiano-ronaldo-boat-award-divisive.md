@@ -27,6 +27,7 @@ categories: [sports, football]
 ## Why Everyone Is Talking About CR7 Right Now
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -38,6 +39,7 @@ categories: [sports, football]
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Have you heard the big news about your favorite football star? **Cristiano Ronaldo B.O.A.T award** wins are taking over the internet and making everyone talk. If you follow **Cristiano Ronaldo news**, you know he loves breaking records and winning shiny trophies. But this new honor is different from anything he has ever won before. 
@@ -47,6 +49,7 @@ You might be wondering why people on your social media feeds are arguing so much
 ## What Is The B.O.A.T Award Anyway?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -58,6 +61,7 @@ You might be wondering why people on your social media feeds are arguing so much
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You are probably asking yourself, **what is the boat award**? No, it has nothing to do with sailing on the ocean or riding in a water vehicle! The letters B.O.A.T stand for the "Best Of All Time." 
@@ -67,6 +71,7 @@ This special trophy was given to the Portuguese legend by a very famous magazine
 ## The Big Reveal By Sports Illustrated
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -78,6 +83,7 @@ This special trophy was given to the Portuguese legend by a very famous magazine
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When the announcement dropped, the **Sports Illustrated Ronaldo** feature shocked the entire sports community. The magazine wanted to celebrate his incredible journey in soccer. They looked at all his goals, trophies, and broken records. 

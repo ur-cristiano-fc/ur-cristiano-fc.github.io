@@ -24,6 +24,7 @@ Cristiano Ronaldo is more than just a football legend. With a career that spans 
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -35,6 +36,7 @@ Cristiano Ronaldo is more than just a football legend. With a career that spans 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This blog breaks down every angle of how **Cristiano Ronaldo** leveraged his career, image, and entrepreneurial spirit to build an international brand empire.
@@ -44,6 +46,7 @@ This blog breaks down every angle of how **Cristiano Ronaldo** leveraged his car
 ## Football as the Launchpad
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ This blog breaks down every angle of how **Cristiano Ronaldo** leveraged his car
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo's success began with football, but it was never going to end there.
@@ -68,6 +72,7 @@ Ronaldo's success began with football, but it was never going to end there.
 - His performance and discipline contributed to his **reliable and aspirational image**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -79,6 +84,7 @@ Ronaldo's success began with football, but it was never going to end there.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---

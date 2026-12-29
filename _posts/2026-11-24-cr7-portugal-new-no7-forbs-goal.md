@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 ### New No. 7 Forbs Shines Brightly
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Best Selling"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Have you heard the exciting news from the world of **international football**? A new star is lighting up the pitch for the **Portugal national team**, taking on a jersey with immense history. This exciting new **young talent**, Forbs, recently scored a goal that everyone is calling "special." It’s a moment that makes you think about the future of Portuguese football.
@@ -41,6 +43,7 @@ You might be wondering about the famous **No 7 shirt** and the giant footsteps l
 ### The Weight of the Legendary No. 7 Shirt
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might be wondering about the famous **No 7 shirt** and the giant footsteps l
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine wearing a jersey that once belonged to a superhero. For the **Portugal national team**, the **No 7 shirt** is exactly like that. It was worn for many, many years by **Cristiano Ronaldo Portugal**, a player who changed **international football** forever. His **football legacy** is truly astonishing.
@@ -61,6 +65,7 @@ Every time you see that number on a Portuguese player, you remember all the goal
 You can learn more about the history of legendary numbers in football by visiting a site like [The Football History Museum](https://www.fifa.com/museum). It reminds us that some numbers carry more than just digits; they carry dreams. Forbs now has the huge task of honoring this tradition.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You can learn more about the history of legendary numbers in football by visitin
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Cristiano Ronaldo Portugal Legacy: A Mountain of Achievements

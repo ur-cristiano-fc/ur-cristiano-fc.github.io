@@ -23,6 +23,7 @@ Cristiano Ronaldo is not only a football legend but also a global social media p
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo is not only a football legend but also a global social media p
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article provides a comprehensive, data-driven analysis of how much Cristiano Ronaldo really earns from Instagram compared to football, breaking down the numbers, the sources, and the impact of his dual income streams.
@@ -43,6 +45,7 @@ This article provides a comprehensive, data-driven analysis of how much Cristian
 ## Cristiano Ronaldo: The World’s Highest-Paid Athlete
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ This article provides a comprehensive, data-driven analysis of how much Cristian
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The 2025 Forbes List
@@ -63,6 +67,7 @@ According to Forbes, Cristiano Ronaldo is the highest-paid athlete in the world 
 ### Breaking Down the $275 Million
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ According to Forbes, Cristiano Ronaldo is the highest-paid athlete in the world 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo’s $275 million annual earnings are split between his on-field salary (football) and off-field income, which includes endorsements, sponsorships, and—most notably—Instagram.

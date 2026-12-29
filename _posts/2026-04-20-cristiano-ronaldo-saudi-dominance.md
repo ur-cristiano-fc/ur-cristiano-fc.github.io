@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Ronaldo eclipses Messi in Saudi, and it's a topic everyone is talking about! When Cristiano Ronaldo joined Al-Nassr in Saudi Arabia, the football world stopped and took notice. His arrival instantly shifted the spotlight, creating a new era of "Cristiano Ronaldo Saudi dominance." You might be wondering just how big of an impact one player can make, and the answer is truly massive.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo eclipses Messi in Saudi, and it's a topic everyone is talking about! Whe
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This move wasn't just about football; it was a global phenomenon. It set a new benchmark for players moving outside traditional European leagues. Get ready to explore how CR7 has transformed the Saudi Pro League and even influenced conversations around other football legends.
@@ -41,6 +43,7 @@ This move wasn't just about football; it was a global phenomenon. It set a new b
 Imagine one of the greatest football players of all time choosing to play in your local league. That's exactly what happened in Saudi Arabia when Cristiano Ronaldo signed with Al-Nassr. It sent shockwaves across the globe, putting the "Saudi Pro League" on every sports news channel. You could feel the excitement building up, knowing something special was about to begin.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine one of the greatest football players of all time choosing to play in you
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His transfer was a huge statement, showing the world that Saudi football was serious about growing. Many people, including you, probably started paying attention to games they never would have watched before. This was the moment "CR7 Saudi impact" truly began, and it changed everything.
@@ -61,6 +65,7 @@ His transfer was a huge statement, showing the world that Saudi football was ser
 Cristiano Ronaldo didn't just bring his famous name; he brought his incredible talent for scoring goals. From the moment he stepped onto the pitch, he started doing what he does best: finding the back of the net. His "Cristiano Ronaldo Saudi stats" are truly impressive, proving his enduring quality. You can see how he continues to defy age, performing at the highest level.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo didn't just bring his famous name; he brought his incredible t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He quickly became the top scorer, bagging numerous "Al-Nassr goals" that thrilled fans. These goals weren't just ordinary; many were crucial, turning games around for his team. This consistent performance cemented his "Cristiano Ronaldo Saudi dominance" on the field.

@@ -23,6 +23,7 @@ Cristiano Ronaldo is one of the greatest footballers in history, and even in 202
 Many search for answers to the simple question: *what team does Cristiano Ronaldo play for in 2025?* 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Many search for answers to the simple question: *what team does Cristiano Ronald
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In this article, we provide the latest updates on Ronaldo’s club career, his international commitments, his lifestyle in Saudi Arabia, and what the future might hold for the legendary Portuguese star.  
@@ -43,6 +45,7 @@ In this article, we provide the latest updates on Ronaldo’s club career, his i
 # Cristiano Ronaldo in 2025: What Team Does He Play For Now?  
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ In this article, we provide the latest updates on Ronaldo’s club career, his i
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo’s career has spanned over two decades, with record-breaking achievements across Sporting Lisbon, Manchester United, Real Madrid, Juventus, and the Portugal national team. As of **2025**, Cristiano Ronaldo plays for **Al Nassr FC**, a professional football club in the **Saudi Pro League**.  
@@ -63,6 +67,7 @@ His move to Saudi Arabia in late 2022 marked a new chapter in his career, and si
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ His move to Saudi Arabia in late 2022 marked a new chapter in his career, and si
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 

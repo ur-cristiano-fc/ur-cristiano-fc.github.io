@@ -21,6 +21,7 @@ CR7's World Cup 2026 journey! Can you believe it? The legend, Cristiano Ronaldo,
 His journey starts with a surprising opponent unveiled, the vibrant Congo DR football team. This match marks a crucial moment, setting the tone for what could be Ronaldo's final grand dance. Let's dive into what makes this potential encounter so exciting for fans everywhere.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ His journey starts with a surprising opponent unveiled, the vibrant Congo DR foo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo's Unstoppable Quest for World Cup 2026 Glory
@@ -41,6 +43,7 @@ Imagine a world where one of football's greatest ever players continues to defy 
 For many, witnessing CR7 World Cup action again is a dream come true, a chance to see history unfold. His dedication to fitness and peak performance remains unmatched, inspiring millions worldwide. The prospect of him leading the Portugal national team one last time is truly captivating.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ For many, witnessing CR7 World Cup action again is a dream come true, a chance t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Phenomenon of CR7: Age is Just a Number
@@ -61,6 +65,7 @@ Cristiano Ronaldo has consistently shattered perceptions of what's possible for 
 His continued presence on the field showcases an extraordinary longevity in a demanding sport. This dedication fuels the belief that Cristiano Ronaldo World Cup 2026 is not just a fantasy, but a real possibility. He strives to extend his incredible legacy with every game he plays.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His continued presence on the field showcases an extraordinary longevity in a de
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Portugal's Dreams and Ronaldo's Leadership

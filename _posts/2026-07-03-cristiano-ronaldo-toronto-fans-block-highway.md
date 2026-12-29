@@ -21,6 +21,7 @@ specialfeature: "Crew Neck Jersey"
 Toronto goes wild for CR7! Imagine the excitement when one of the world's most famous athletes, Cristiano Ronaldo, comes to your city. That's exactly what happened in Toronto, and it led to an unforgettable moment for thousands of dedicated fans. You won't believe how much chaos and joy his visit caused.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Toronto goes wild for CR7! Imagine the excitement when one of the world's most f
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Unbelievable Moment: Highway Blocked for CR7
@@ -41,6 +43,7 @@ Picture this: the Portugal team bus is making its way through Toronto, and sudde
 Thousands of soccer fans flooded the streets and even blocked a major highway. They wanted to see CR7, even for a second, and their passion was simply unstoppable. This incredible event showed just how much Cristiano Ronaldo Toronto fans adore their idol.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Thousands of soccer fans flooded the streets and even blocked a major highway. T
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The scenes were wild, with people cheering, waving flags, and trying to get closer to the Portugal team bus. This was more than just a regular traffic jam; it was a pure fan frenzy. It highlighted the immense pull of one of soccer's greatest stars.
@@ -61,6 +65,7 @@ The scenes were wild, with people cheering, waving flags, and trying to get clos
 You might be wondering why Cristiano Ronaldo and his World Cup team were in Toronto. The Portugal national team was in town, likely for a friendly match or a training camp. This happens sometimes when big international teams prepare for major tournaments or play exhibition games.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You might be wondering why Cristiano Ronaldo and his World Cup team were in Toro
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It was a rare chance for Ronaldo Canada fans to see their beloved Portugal World Cup team up close. Many soccer fans had waited years for such an opportunity. The visit created an electrifying atmosphere across the city, especially among the Portuguese community.

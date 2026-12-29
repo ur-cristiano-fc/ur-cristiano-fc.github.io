@@ -21,6 +21,7 @@ CR7 wants Felix to stay! Imagine one of the greatest football players ever, Cris
 ### The Power of Cristiano Ronaldo's Voice
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 wants Felix to stay! Imagine one of the greatest football players ever, Cris
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You know Cristiano Ronaldo, right? He's a legend, famous for his incredible goals and unmatched dedication. When he joined Al Nassr, it sent shockwaves across the globe, bringing huge attention to the Saudi Pro League. His presence alone has transformed Al Nassr, making them a household name far beyond Saudi Arabia.
@@ -41,6 +43,7 @@ Now, Cristiano Ronaldo's influence extends beyond just scoring goals on the pitc
 ### Who is Joao Felix? A Closer Look at the Young Talent
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Now, Cristiano Ronaldo's influence extends beyond just scoring goals on the pitc
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let's talk about Joao Felix for a moment. He's a brilliant young attacking player from Portugal, just like Cristiano Ronaldo. Felix is known for his silky skills, clever passes, and ability to score spectacular goals. He has played for big clubs like Atlético Madrid and Chelsea, showing flashes of immense talent.
@@ -61,6 +65,7 @@ However, he hasn't always found a permanent home where he could consistently shi
 ### Why Cristiano Ronaldo Wants Joao Felix at Al Nassr
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ However, he hasn't always found a permanent home where he could consistently shi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might wonder why Cristiano Ronaldo is so keen on Joao Felix staying. It's not just about having another good player; it's about building a winning team. Ronaldo understands what it takes to win major trophies, and he sees that potential in Felix. He knows that strong partnerships on the field are vital for success.

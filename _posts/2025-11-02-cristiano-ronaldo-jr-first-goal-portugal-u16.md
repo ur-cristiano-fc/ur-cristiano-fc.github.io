@@ -23,6 +23,7 @@ At just **15 years old**, **Cristiano Ronaldo Jr** has scored his **first-ever g
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ At just **15 years old**, **Cristiano Ronaldo Jr** has scored his **first-ever g
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In this article, we’ll explore Cristiano Jr’s early football journey, his development under his father’s guidance, and what this achievement means for Portugal’s future in international football.
@@ -44,6 +46,7 @@ In this article, we’ll explore Cristiano Jr’s early football journey, his de
 Few names in the football world carry the same weight as **Cristiano Ronaldo**. For over two decades, he has dominated global football with his skill, dedication, and relentless drive. But in 2025, another Ronaldo is beginning to make headlines — **Cristiano Ronaldo Jr**, affectionately known as **Cristianinho**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ Few names in the football world carry the same weight as **Cristiano Ronaldo**. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 On a crisp autumn afternoon, the footballing world witnessed history as **Cristiano Ronaldo Jr scored his first international goal** for **Portugal’s U-16 team**, at just **15 years old**. The goal wasn’t just a score on the board — it was a statement. The Ronaldo legacy is alive and thriving.
@@ -65,6 +69,7 @@ On a crisp autumn afternoon, the footballing world witnessed history as **Cristi
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -76,6 +81,7 @@ On a crisp autumn afternoon, the footballing world witnessed history as **Cristi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## **Who Is Cristiano Ronaldo Jr?**

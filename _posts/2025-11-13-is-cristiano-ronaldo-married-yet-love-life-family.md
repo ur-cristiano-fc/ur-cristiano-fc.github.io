@@ -23,6 +23,7 @@ This in-depth feature explores Ronaldo’s love life, family, and whether marria
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ This in-depth feature explores Ronaldo’s love life, family, and whether marria
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Is Cristiano Ronaldo Married in 2025?
@@ -45,6 +47,7 @@ As of **2025**, **Cristiano Ronaldo is not officially married**. He is in a long
 Cristiano Ronaldo and Georgina Rodríguez have been together since **2016**, after meeting at a Gucci store in Madrid. Their relationship quickly evolved from private dates to a high-profile romance that’s been followed by millions of fans across the world.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -56,6 +59,7 @@ Cristiano Ronaldo and Georgina Rodríguez have been together since **2016**, aft
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Quick Facts:
@@ -71,6 +75,7 @@ Cristiano Ronaldo and Georgina Rodríguez have been together since **2016**, aft
 No, **Cristiano Ronaldo has never been married before Georgina Rodríguez**. Although he’s had past relationships, none led to marriage.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -82,6 +87,7 @@ No, **Cristiano Ronaldo has never been married before Georgina Rodríguez**. Alt
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Cristiano Ronaldo’s Known Past Relationships:

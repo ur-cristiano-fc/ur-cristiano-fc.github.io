@@ -21,6 +21,7 @@ The legendary debate of **Messi vs Ronaldo** has entered a new chapter: who will
 <div data-tf-live="01KAXH1R7ZH36DBFYX8TDFTD5D"></div><script src="//embed.typeform.com/next/embed.js"></script>
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ The legendary debate of **Messi vs Ronaldo** has entered a new chapter: who will
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This detailed guide explores:
@@ -46,6 +48,7 @@ This detailed guide explores:
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -57,6 +60,7 @@ This detailed guide explores:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Featured Snippet: Who Will Reach 1400 Goals First?
@@ -66,6 +70,7 @@ This detailed guide explores:
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -77,6 +82,7 @@ This detailed guide explores:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Comparison Table: Messi vs Ronaldo Total Goals and Assists

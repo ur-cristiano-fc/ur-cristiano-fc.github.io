@@ -23,6 +23,7 @@ Cristiano Ronaldo is not just a football legend but also a global style icon. Fr
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo is not just a football legend but also a global style icon. Fr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In this blog, we take a detailed look at the **evolution of Cristiano Ronaldo’s hairstyles** over the years, exploring how each haircut reflected his personality, confidence, and ever-growing global appeal.  
@@ -43,6 +45,7 @@ In this blog, we take a detailed look at the **evolution of Cristiano Ronaldo’
 ## Introduction  
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ In this blog, we take a detailed look at the **evolution of Cristiano Ronaldo’
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is widely regarded as one of the greatest footballers of all time. However, beyond his exceptional skills on the pitch, Ronaldo has made headlines with his style, especially his hairstyles. Each phase of his career has been marked not just by trophies and achievements but also by hair transformations that millions of fans have tried to copy.  
@@ -63,6 +67,7 @@ The keyword “**cristiano ronaldo**” isn’t just associated with football bu
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ The keyword “**cristiano ronaldo**” isn’t just associated with football bu
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Early Career at Sporting Lisbon (2002–2003)  

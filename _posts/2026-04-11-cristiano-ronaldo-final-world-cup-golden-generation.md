@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 CR7's World Cup Final Dance is here, and you can feel the excitement. This is likely the last time we'll see Cristiano Ronaldo at a FIFA World Cup. For many, this isn't just a tournament; it's a historic moment for one of football's greatest. Get ready to witness a legend’s final quest for the ultimate prize.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's World Cup Final Dance is here, and you can feel the excitement. This is li
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This event marks the probable end of an incredible era for the Portugal national team. It's truly a "football golden generation" making its last major push. You're about to dive into what makes this World Cup so special for CR7 and his squad. We'll explore his journey, the team's strengths, and the massive World Cup legacy at stake.
@@ -41,6 +43,7 @@ This event marks the probable end of an incredible era for the Portugal national
 Cristiano Ronaldo's World Cup adventure began many years ago, filled with thrilling moments. He has graced the biggest stage multiple times, always striving for victory. Each Cristiano Ronaldo World Cup appearance added another chapter to his incredible story. You've seen him score spectacular goals and lead his nation with passion.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo's World Cup adventure began many years ago, filled with thrill
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His very first World Cup was in 2006, as a young, exciting talent. He quickly showed the world his incredible skills and determination. Then came 2010, 2014, and 2018, each bringing new challenges and memorable performances. You can revisit his journey and all his amazing goals throughout these tournaments on the [official FIFA website](https://www.fifa.com/tournaments/mens/worldcup/history).
@@ -61,6 +65,7 @@ In 2018, he even scored a fantastic hat-trick against Spain in a thrilling match
 ### CR7's World Cup Goal-Scoring Record
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ In 2018, he even scored a fantastic hat-trick against Spain in a thrilling match
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo has scored many goals in the World Cup, cementing his place in history. Each goal is a testament to his incredible skill and goal-scoring instinct. He is always looking to add to his tally, chasing new records. You can see how he stacks up against other legends.

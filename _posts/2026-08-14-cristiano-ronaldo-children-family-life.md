@@ -21,6 +21,7 @@ Meet CR7's Amazing Kids!
 Do you know Cristiano Ronaldo, the famous football superstar? He's known for scoring amazing goals and winning many awards. But there's another super important part of his life: his wonderful family. You might be surprised to learn just how many kids does ronaldo have.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Do you know Cristiano Ronaldo, the famous football superstar? He's known for sco
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is not just a football legend; he's also a proud dad to five incredible children. His **Ronaldo family life** is full of love, laughter, and a lot of energy. Let's take a fun journey to meet all of **Cristiano Ronaldo's children** and learn about their special lives. You will get to know each one of them!
@@ -41,6 +43,7 @@ Cristiano Ronaldo is not just a football legend; he's also a proud dad to five i
 Cristiano Ronaldo is a very busy man, always training or playing big games. Yet, he always makes time for his kids. His **football star family** is often seen together, enjoying special moments. They share so much love and support for each other.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo is a very busy man, always training or playing big games. Yet,
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The journey of **Cristiano Ronaldo's children** began many years ago. Each child has brought so much joy into his life. From the oldest to the youngest, every member makes the **Ronaldo family** complete. Let's start with the big brother of the group.
@@ -61,6 +65,7 @@ The journey of **Cristiano Ronaldo's children** began many years ago. Each child
 Have you heard of **Cristiano Jr.**? He is **Cristiano Ronaldo's son** and the oldest of the bunch. Born in June 2010, he made his dad a father for the very first time. You can often see him cheering for his dad from the stands.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Have you heard of **Cristiano Jr.**? He is **Cristiano Ronaldo's son** and the o
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Jr. is now a teenager, and he loves football just like his dad. He plays for youth teams and shows a lot of talent. Many people think he will follow in his father's footsteps one day. It's exciting to watch him grow!

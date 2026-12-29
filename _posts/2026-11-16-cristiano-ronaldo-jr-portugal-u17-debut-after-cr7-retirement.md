@@ -21,6 +21,7 @@ Ronaldo Jr. rises! Portugal U17. A very special day just happened in the world o
 This is huge news for football fans everywhere. It marks the start of a brand new chapter for a young player with an incredible name to live up to. You must be wondering what this means for the *future football star*. Let's dive into this amazing story!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This is huge news for football fans everywhere. It marks the start of a brand ne
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## A New Era Begins: Cristiano Ronaldo Jr. Makes Portugal U17 Debut!
@@ -41,6 +43,7 @@ The whispers and hopes of many football fans turned into reality this week. **Cr
 It showed everyone that the path he's been on, training hard and playing well, is really paying off. You can imagine how proud his famous father must be, seeing *CR7's son* reach this important milestone. This is a very special moment for his family and for Portuguese football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It showed everyone that the path he's been on, training hard and playing well, i
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Big Moment: Cristiano Ronaldo Jr. Debuts for Portugal U17
@@ -61,6 +65,7 @@ The actual game where Cristiano Ronaldo Jr. made his *Ronaldo Jr. debut* was a m
 Think about the pressure that comes with having such a famous last name. Yet, he's showing that he's ready to handle it, one step at a time. This *Cristiano Ronaldo Jr debut* is a strong signal that he's serious about his football career. It’s also an important moment for the *Portugal youth national team* program.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Think about the pressure that comes with having such a famous last name. Yet, he
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He has been working incredibly hard in youth academies, first at Juventus and now at Al-Nassr, just like his dad. These experiences have shaped him, and now he's getting to represent his country. It's truly inspiring to see a young player dedicated to his craft, aiming for the top.

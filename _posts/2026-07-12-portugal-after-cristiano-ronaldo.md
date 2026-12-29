@@ -21,6 +21,7 @@ This blog will explore how Portugal is getting ready for the **post-Ronaldo era*
 ## The Giant Shadow: Understanding the Ronaldo Legacy
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This blog will explore how Portugal is getting ready for the **post-Ronaldo era*
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is more than just a name in football; he is a legend. He brought unmatched skill, countless goals, and a winning spirit to the **Portugal national team**. His presence alone often gave Portugal an edge in many games.
@@ -41,6 +43,7 @@ You might remember the excitement every time he touched the ball. He was a symbo
 ### What Cristiano Ronaldo Did for Portugal
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might remember the excitement every time he touched the ball. He was a symbo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo led Portugal to its first major trophy, the UEFA European Championship in 2016. This was a moment that etched his name into history forever. He also helped the team win the UEFA Nations League in 2019, showing their continued strength. You can learn more about these historic wins on the [Official UEFA Website](https://www.uefa.com).
@@ -61,6 +65,7 @@ These victories were huge for the country and for **European football**. They pr
 His constant drive to be the best inspired many young players across Portugal. This created a new generation eager to follow in his footsteps. The **Ronaldo legacy** is not just about the trophies; it is about the belief he instilled.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His constant drive to be the best inspired many young players across Portugal. T
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### More Than Goals: His Leadership and Presence

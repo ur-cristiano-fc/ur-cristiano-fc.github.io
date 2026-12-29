@@ -21,6 +21,7 @@ CR7's Road to Glory Begins!
 Get ready, football fans! A new and exciting journey is about to kick off for one of the greatest players ever, Cristiano Ronaldo. You're about to dive deep into the thrilling world of World Cup qualifiers with Portugal. This time, their quest for glory leads them through a challenging path in Group K.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Get ready, football fans! A new and exciting journey is about to kick off for on
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The stakes are incredibly high, as every match brings Portugal closer or further from the next big global tournament. Will Cristiano Ronaldo and his Portugal national team shine brightly? You’re here to find out all about the Cristiano Ronaldo World Cup group and what lies ahead. It’s a crucial period for the team and their iconic captain.
@@ -41,6 +43,7 @@ The stakes are incredibly high, as every match brings Portugal closer or further
 You might be wondering, "What exactly is the Cristiano Ronaldo World Cup group all about?" Well, it's the specific set of teams Portugal must play against to earn a spot in the upcoming FIFA World Cup. This qualification process is tough, and only the best teams make it through. For Cristiano Ronaldo, this is another chance to lead his country to football's biggest stage.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might be wondering, "What exactly is the Cristiano Ronaldo World Cup group a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Each match in the World Cup qualifiers is like a final, with points deciding who gets to go to the main tournament. Portugal, a powerhouse in European football, has been placed into Group K. This group presents a unique set of challenges and opponents for them to overcome on their path to qualification.
@@ -61,6 +65,7 @@ You can imagine the excitement and pressure surrounding every game, especially w
 ### Understanding the Group K Draw
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You can imagine the excitement and pressure surrounding every game, especially w
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The Group K draw is always a moment of great anticipation for football fans and teams alike. It’s like picking names out of a hat, but with lots of rules to make sure things are fair. Portugal, known for its strong Portugal national team, was certainly a top seed. This means they were expected to be one of the strongest teams in their group.

@@ -22,6 +22,7 @@ specialfeature: "Best Selling"
 Mbappe, Ronaldo, Real Madrid elite! The world of football is buzzing with excitement. Kylian Mbappe has officially joined Real Madrid, a move that places him directly into the pantheon of `football legends` and `European elite` players. You are about to witness history in the making.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Mbappe, Ronaldo, Real Madrid elite! The world of football is buzzing with excite
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This incredible transfer sees Mbappe, a phenomenal talent, step onto the hallowed grounds of the `Bernabeu`. He is now part of the most successful club in `Champions League record` history. This move brings a fresh dynamic to the `Ronaldo Mbappe Champions League` narrative.
@@ -42,6 +44,7 @@ This incredible transfer sees Mbappe, a phenomenal talent, step onto the hallowe
 The anticipation for Kylian Mbappe's arrival at `Real Madrid` has been building for years. Finally, the superstar forward has donned the famous white jersey. This moment marks a significant chapter in `Real Madrid goalscorers history`.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ The anticipation for Kylian Mbappe's arrival at `Real Madrid` has been building 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You can feel the electricity in the air around the `Bernabeu`. Fans are already dreaming of the `Mbappe goals` that will light up the stadium. Everyone is eager to see him write his own `Champions League record` with the club.
@@ -62,6 +66,7 @@ His decision to `join Real Madrid elite` means he's now walking in the footsteps
 ### Walking in Giants' Footsteps: CR7's Unmatched Champions League Record
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ His decision to `join Real Madrid elite` means he's now walking in the footsteps
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When you think of `Real Madrid` and the `Champions League`, one name immediately comes to mind: Cristiano Ronaldo. `CR7 records` are simply astonishing, especially in Europe's premier club competition. He set an incredibly high bar for all who followed.

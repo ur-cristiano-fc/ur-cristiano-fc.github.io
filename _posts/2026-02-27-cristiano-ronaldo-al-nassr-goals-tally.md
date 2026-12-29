@@ -22,6 +22,7 @@ CR7's Al Nassr goal explosion! Get ready to dive deep into the incredible journe
 <h2>The Epic Arrival: Ronaldo Joins Al Nassr</h2>
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ CR7's Al Nassr goal explosion! Get ready to dive deep into the incredible journe
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine the whole world watching when Cristiano Ronaldo, famously known as CR7, made his big move to Al Nassr. It happened in January 2023, and it was a huge moment for football fans everywhere. Suddenly, the eyes of the globe turned to the Saudi Pro League, eager to see what this superstar would do next. You might remember the buzz and excitement that filled the air.
@@ -42,6 +44,7 @@ His arrival wasn't just about playing football; it was about bringing a new leve
 <h3>First Steps on Saudi Soil: Early Games and Impact</h3>
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ His arrival wasn't just about playing football; it was about bringing a new leve
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When CR7 first stepped onto the field for Al Nassr, you could feel the excitement. His first few games were a mix of getting used to a new team and showing flashes of his incredible talent. Even though it took a moment to settle in, you could tell he was ready to make a big difference. He quickly started to influence the **Al Nassr scoring** with his powerful shots and clever passes.
@@ -62,6 +66,7 @@ His presence alone changed how the team played and how opponents viewed them. Th
 <h2>Unpacking Every Goal: A Season-by-Season Adventure</h2>
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ His presence alone changed how the team played and how opponents viewed them. Th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Now, let's get to the most exciting part: the goals! Cristiano Ronaldo has scored so many fantastic goals for Al Nassr, each one a testament to his skill and dedication. We're going to break down his incredible **Cristiano Ronaldo Al Nassr goals** season by season, looking at how he scores and what those goals mean. You’ll be amazed at his consistent brilliance.

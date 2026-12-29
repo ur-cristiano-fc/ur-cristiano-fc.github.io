@@ -21,6 +21,7 @@ Harry Kane joins CR7 elite! Imagine scoring so many goals in Europe's biggest cl
 You're about to discover what makes this achievement so special and why `Cristiano Ronaldo Champions League goals` are the benchmark for excellence. We'll explore Kane's journey, the incredible records, and the magic of the Champions League. Get ready to dive into the world of `UCL all-time scorers`!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You're about to discover what makes this achievement so special and why `Cristia
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Exclusive Goal Club: What Does It Mean?
@@ -41,6 +43,7 @@ Reaching certain `goalscoring milestones` in the Champions League is a huge deal
 Harry Kane recently hit a fantastic number of goals, putting him in a special category. This isn't an easy club to join, and it takes years of dedication and incredible skill. These players are the true `football legends` of our time, leaving their mark on `Champions League records`.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Harry Kane recently hit a fantastic number of goals, putting him in a special ca
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why Are These Goals So Important?
@@ -61,6 +65,7 @@ Every goal in the Champions League feels more important, doesn't it? These goals
 For players, these goals become part of their legacy and define their careers. For fans, they create unforgettable moments and memories that last a lifetime. You remember those incredible finishes and dramatic winners.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ For players, these goals become part of their legacy and define their careers. F
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo: The King of UCL Goals

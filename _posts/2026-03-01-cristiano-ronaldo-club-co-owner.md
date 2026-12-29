@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 CR7: From Scorer to Owner! Get ready for some super exciting CR7 news. Our football hero, Cristiano Ronaldo, known for his amazing goals, is taking on a brand-new adventure. He is now venturing into sports ownership, becoming a **Cristiano Ronaldo club owner**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ CR7: From Scorer to Owner! Get ready for some super exciting CR7 news. Our footb
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This is a huge step in his incredible journey, far beyond just playing on the field. You might be wondering, which club does Ronaldo own? He is becoming a co-owner of a growing team called **Phoenix United FC**.
@@ -42,6 +44,7 @@ This move shows us a new side of the legend, focusing on **CR7 business ventures
 ### The Big Announcement: CR7's New Venture
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ This move shows us a new side of the legend, focusing on **CR7 business ventures
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine your favorite player not just playing for a team but also helping to run it. That's exactly what **CR7 new club owner** Cristiano Ronaldo is doing. He has recently announced his co-ownership stake in **Phoenix United FC**, a promising club.
@@ -62,6 +66,7 @@ This means he's investing his money, his ideas, and his famous winning spirit in
 This **Cristiano Ronaldo club ownership** is a big deal for the club and for football fans everywhere. It shows his passion for the sport goes beyond just playing. He's diving deep into **football investment**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ This **Cristiano Ronaldo club ownership** is a big deal for the club and for foo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### H3: Understanding Co-Ownership for a 10-Year-Old

@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 Welcome, football fans! Get ready to dive into the amazing world of goals. We are talking about none other than the legendary CR7. He has truly become CR7's Al Nassr Goal Machine since joining the team.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Welcome, football fans! Get ready to dive into the amazing world of goals. We ar
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This superstar has been lighting up the Saudi Pro League. His arrival brought a new level of excitement to Saudi Arabian football. Everyone wanted to see how many Cristiano Ronaldo Al Nassr goals he would score.
@@ -41,6 +43,7 @@ You might be wondering, "How many goals Ronaldo Al Nassr has truly delivered?" W
 Al Nassr is lucky to have such a powerful striker. He quickly became the Al Nassr leading scorer, making a huge impact. Let's explore his journey and the incredible number of Cristiano Ronaldo Al Nassr goals he's racked up.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Al Nassr is lucky to have such a powerful striker. He quickly became the Al Nass
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -61,6 +65,7 @@ Al Nassr is lucky to have such a powerful striker. He quickly became the Al Nass
 Imagine a football legend coming to a new league. That's exactly what happened when Cristiano Ronaldo joined Al Nassr. It was a huge moment for football worldwide and for Saudi Arabia. You could feel the excitement everywhere.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Imagine a football legend coming to a new league. That's exactly what happened w
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His move in late 2022 marked a new chapter in his incredible football journey. Fans couldn't wait to see the famous number 7 play. Everyone was asking, "Will he still score a lot of goals?"

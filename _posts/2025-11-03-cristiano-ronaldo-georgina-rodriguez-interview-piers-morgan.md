@@ -22,6 +22,7 @@ Cristiano Ronaldo’s heartfelt interview with Piers Morgan offered rare insight
 This article explores every facet of that emotional conversation—from how Ronaldo described Georgina’s strength to how tragedy reshaped their bond.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This article explores every facet of that emotional conversation—from how Rona
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -42,6 +44,7 @@ This article explores every facet of that emotional conversation—from how Rona
 When Cristiano Ronaldo sat down with Piers Morgan, fans expected fireworks about football controversies and club politics. What they didn’t anticipate was a raw, emotional dive into his personal life—his relationship with Georgina Rodríguez, the pain of losing a child, and the lessons learned through love and tragedy. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ When Cristiano Ronaldo sat down with Piers Morgan, fans expected fireworks about
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 <iframe width="100%" height="350" src="https://www.youtube.com/embed/3xxW-tUQdGI" title="We Did It Again..." frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -62,6 +66,7 @@ The conversation revealed a man far removed from the headlines of fame, showing 
 ### Cristiano Ronaldo and Georgina Rodríguez: A Modern Love Story
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ The conversation revealed a man far removed from the headlines of fame, showing 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo met Georgina Rodríguez in 2016 at a Gucci store in Madrid, where she worked as a sales assistant. Their connection was instant. Despite the pressures of fame and the global spotlight, Ronaldo found something grounding in Georgina—a sense of calm and normalcy.

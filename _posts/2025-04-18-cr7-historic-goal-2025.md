@@ -24,6 +24,7 @@ On a balmy April evening in 2025, the football world collectively held its breat
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -35,6 +36,7 @@ On a balmy April evening in 2025, the football world collectively held its breat
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Then, it happened.
@@ -44,6 +46,7 @@ With a glint in his eyes and that unmistakable stride, CR7 fired a curling shot 
 ## The Goal Heard Around the World
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ With a glint in his eyes and that unmistakable stride, CR7 fired a curling shot 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo's goal wasn’t just another point on the board—it was the goal that shattered the all-time international scoring record. With that strike, CR7 reached his **900th career goal**, a feat no one in modern football had ever achieved.
@@ -64,6 +68,7 @@ But how did we get here?
 To understand the significance of this moment, we have to rewind the tape and follow Cristiano’s incredible journey.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -75,6 +80,7 @@ To understand the significance of this moment, we have to rewind the tape and fo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---

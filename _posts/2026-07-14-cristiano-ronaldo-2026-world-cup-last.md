@@ -21,6 +21,7 @@ specialfeature: "Polyurethane"
 Get ready, football fans! A huge announcement has shaken the world of soccer, and it's all about our hero, Cristiano Ronaldo. He has officially said that the **Cristiano Ronaldo 2026 World Cup** will be his very last time playing in the biggest football party on Earth. Can you believe it? This means we get one more incredible chance to watch the GOAT perform on the global stage for the Portugal national team.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Get ready, football fans! A huge announcement has shaken the world of soccer, an
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This news is super exciting and also a little bit sad because it marks the countdown to his career farewell. For many, this will be the ultimate **CR7 World Cup** experience. Let's dive into what this means for him, for Portugal, and for all of us who love international football.
@@ -41,6 +43,7 @@ This news is super exciting and also a little bit sad because it marks the count
 Imagine hearing the news straight from the football legend himself! Cristiano Ronaldo, often called CR7, has told us that the 2026 FIFA tournament will be his final bow. This makes the **Cristiano Ronaldo 2026 World Cup** an event we simply cannot miss. It's truly a once-in-a-lifetime moment to witness his last dance.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine hearing the news straight from the football legend himself! Cristiano Ro
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might be wondering, "Is this really happening?" Yes, it is! This confirmation means every game he plays will be even more special. It's the beginning of the end for his incredible journey with the Portugal national team in World Cups.
@@ -61,6 +65,7 @@ You might be wondering, "Is this really happening?" Yes, it is! This confirmatio
 For many years, Cristiano Ronaldo has been a shining star, scoring amazing goals and winning so many trophies. His presence in international football has inspired millions around the world. The **Cristiano Ronaldo 2026 World Cup** represents the closing chapter of his unbelievable story on this grand stage.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ For many years, Cristiano Ronaldo has been a shining star, scoring amazing goals
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It's not just another FIFA tournament; it's a chance to see a true football legend give his absolute all. Every dribble, every pass, every shot will be full of meaning. You'll be part of history as he tries to achieve one last dream with the Portugal national team.

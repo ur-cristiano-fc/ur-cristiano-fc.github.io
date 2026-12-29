@@ -22,6 +22,7 @@ specialfeature: "Best Selling"
 Trezeguet backs CR7! What exciting **football news** it is to hear legendary players supporting each other. Imagine a famous chef saying your favorite player will cook up more victories. That's exactly what's happening in the world of football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Trezeguet backs CR7! What exciting **football news** it is to hear legendary pla
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 David Trezeguet, a true star from the past, believes **Cristiano Ronaldo** still has what it takes. He thinks Ronaldo will keep adding to his already huge collection of **Cristiano Ronaldo trophies**. You might wonder why this matters, but when one legend speaks, everyone listens.
@@ -42,6 +44,7 @@ David Trezeguet, a true star from the past, believes **Cristiano Ronaldo** still
 You might not know **David Trezeguet** as well as Cristiano Ronaldo. But let me tell you, he was an amazing striker, scoring goals for fun. He won big **football trophies** during his time, including the World Cup with France.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ You might not know **David Trezeguet** as well as Cristiano Ronaldo. But let me 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Trezeguet played for famous clubs like Juventus and Monaco. He knew how to find the back of the net and win important games. His own **player achievements** make his words about Ronaldo very powerful.
@@ -62,6 +66,7 @@ He understands what it takes to be at the top level for a long time. So, when **
 #### Trezeguet's Stellar Career Highlights
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ He understands what it takes to be at the top level for a long time. So, when **
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 To understand why Trezeguet's opinion counts, let's look at some of his incredible wins. He wasn't just any player; he was a champion. You can see he knows what winning feels like.

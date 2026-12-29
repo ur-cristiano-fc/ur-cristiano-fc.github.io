@@ -23,6 +23,7 @@ Pestana CR7 Lisboa is more than just a hotel—it’s a destination for football
 This detailed guide explores why this hotel stands out for **CR7** fans and international visitors, covering room types, amenities, dining options, fitness facilities, location benefits, and how it provides a one-of-a-kind experience inspired by Cristiano Ronaldo himself.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ This detailed guide explores why this hotel stands out for **CR7** fans and inte
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -43,6 +45,7 @@ This detailed guide explores why this hotel stands out for **CR7** fans and inte
 Cristiano Ronaldo is a global football icon whose influence extends beyond the pitch. Through his **CR7 brand**, he has entered fashion, fitness, and hospitality. Pestana CR7 Lisboa is a testament to his vision, blending luxurious accommodations with sporty elegance and lifestyle features. Fans of **CR7** and regular travelers alike can experience the charisma of Ronaldo’s brand while enjoying the heart of Lisbon.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ Cristiano Ronaldo is a global football icon whose influence extends beyond the p
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -63,6 +67,7 @@ This article answers the question: why is Pestana CR7 Lisboa considered the ulti
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ This article answers the question: why is Pestana CR7 Lisboa considered the ulti
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Concept Behind Pestana CR7 Lisboa

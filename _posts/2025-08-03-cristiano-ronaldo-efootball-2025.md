@@ -22,6 +22,7 @@ Cristiano Ronaldo is not just a global football icon but also a fan favorite in 
 In Konami’s **eFootball** (formerly known as Pro Evolution Soccer), Ronaldo remains one of the most picked players due to his elite skillset, powerful shooting, and overall presence on the pitch. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ In Konami’s **eFootball** (formerly known as Pro Evolution Soccer), Ronaldo re
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In this blog, we take a deep dive into **Cristiano Ronaldo in eFootball**, examining his in-game **skills**, **stats**, and **gameplay performance**.
@@ -42,6 +44,7 @@ In this blog, we take a deep dive into **Cristiano Ronaldo in eFootball**, exami
 Gamers looking for a high-performing forward in eFootball naturally gravitate towards Cristiano Ronaldo. Whether you're playing Dream Team mode, Career Mode, or local multiplayer, Ronaldo’s presence guarantees performance. Here's why:
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Gamers looking for a high-performing forward in eFootball naturally gravitate to
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 * **High shooting accuracy and power**
@@ -65,6 +69,7 @@ Gamers looking for a high-performing forward in eFootball naturally gravitate to
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -76,6 +81,7 @@ Gamers looking for a high-performing forward in eFootball naturally gravitate to
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 

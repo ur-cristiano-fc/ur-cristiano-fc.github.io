@@ -22,6 +22,7 @@ specialfeature: "Best Selling"
 Will CR7 stay longer? This is the big question every football fan is asking today. You must be wondering if your favorite player will keep playing in Saudi Arabia for a few more years. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Will CR7 stay longer? This is the big question every football fan is asking toda
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The latest news shows that a brand new **Cristiano Ronaldo contract** could keep him on the pitch until 2027. Let us dive deep into what this means for you and the world of football.
@@ -42,6 +44,7 @@ The latest news shows that a brand new **Cristiano Ronaldo contract** could keep
 You probably heard many stories about when Ronaldo will stop playing football. Some people thought he would retire soon or go to a different team. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ You probably heard many stories about when Ronaldo will stop playing football. S
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 However, the **CR7 Al-Nassr future** looks very bright and full of goals. The club bosses want him to stay and help grow the sport in the country.
@@ -62,6 +66,7 @@ However, the **CR7 Al-Nassr future** looks very bright and full of goals. The cl
 According to recent reports from [ESPN](https://www.espn.com), the team leaders are very happy with his performance. They want to make sure he does not leave anytime soon. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ According to recent reports from [ESPN](https://www.espn.com), the team leaders 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This update gives you a clear picture of how much the club values his leadership. You can expect many more amazing free kicks and celebrations on your screen.

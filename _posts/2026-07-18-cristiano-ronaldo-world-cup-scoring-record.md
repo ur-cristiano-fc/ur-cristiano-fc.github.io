@@ -21,6 +21,7 @@ CR7 makes World Cup history! You are about to discover an incredible feat in the
 This truly amazing milestone forever etches his name deeper into the pages of football history. It's a "Cristiano Ronaldo World Cup record" that showcases his unbelievable talent and staying power. You'll understand why this makes him a true "Ronaldo history maker" in soccer.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This truly amazing milestone forever etches his name deeper into the pages of fo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Unprecedented Feat: Six World Cups, Six Goals
@@ -41,6 +43,7 @@ Imagine playing football at the very top level for over two decades. Now imagine
 It’s a "legendary achievement" that speaks volumes about his dedication and skill. You might wonder how one person can maintain such a high level for so long. This makes him a unique "soccer icon" who keeps breaking boundaries.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It’s a "legendary achievement" that speaks volumes about his dedication and sk
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This extraordinary "CR7 record" is a testament to his incredible longevity and consistent performance. No other player, past or present, has managed to find the net in so many different World Cups. This makes it a monumental moment in "football history" that you simply cannot ignore.
@@ -61,6 +65,7 @@ This extraordinary "CR7 record" is a testament to his incredible longevity and c
 Cristiano Ronaldo's journey through the World Cups is a story of evolution and sustained excellence. From a young winger to a seasoned goal-scorer, he has adapted his game to remain at the pinnacle. You'll see how his "Portugal World Cup" contributions have shaped his legacy. Each goal marks a significant chapter in his illustrious career.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo's journey through the World Cups is a story of evolution and s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Germany 2006: The Beginning of a Legend

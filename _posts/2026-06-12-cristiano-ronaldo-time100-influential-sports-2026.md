@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Imagine being so good and so inspiring that people all over the world look up to you. That's exactly what's happening with Cristiano Ronaldo, one of the biggest names in sports! He's going to be celebrated as TIME100's Most Influential in Sports for 2026, a truly amazing honor. This recognition highlights his incredible impact, not just on the football field, but everywhere.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine being so good and so inspiring that people all over the world look up to
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This special award, the Cristiano Ronaldo TIME100 2026 honor, means he's seen as a leader who changes things. It's a big deal because TIME Magazine picks people who shape the world. You might wonder what makes him so influential, and we're going to explore just that.
@@ -41,6 +43,7 @@ This special award, the Cristiano Ronaldo TIME100 2026 honor, means he's seen as
 Being influential means you have the power to change how people think or act. Cristiano Ronaldo has this power because millions watch him play and follow his life. His actions on and off the field have a huge global athlete impact. He inspires young players and fans around the globe.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Being influential means you have the power to change how people think or act. Cr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When we talk about Cristiano Ronaldo TIME100, we're talking about someone whose influence is recognized by a very famous magazine. It's like being chosen as one of the most important people on Earth. This sports legend honor is a testament to his unique position.
@@ -61,6 +65,7 @@ When we talk about Cristiano Ronaldo TIME100, we're talking about someone whose 
 Cristiano Ronaldo isn't just a great football player; he's a global phenomenon. His skills, dedication, and winning mindset have made him a role model for many. The Cristiano Ronaldo influence extends far beyond scoring goals. You can see his impact in how young athletes train and how brands connect with fans.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo isn't just a great football player; he's a global phenomenon. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He has shown incredible dedication throughout his long career, setting new standards for what athletes can achieve. This constant pursuit of excellence is a key part of his CR7 legacy. It makes him one of the CR7 influential people who truly stand out.

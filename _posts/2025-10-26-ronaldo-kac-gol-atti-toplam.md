@@ -22,6 +22,7 @@ Cristiano Ronaldo, modern futbolun en büyük golcülerinden biri olarak anılı
 Ayrıca, onun oyun tarzı, rekorları, ve futbol tarihine geçen golleri hakkında detaylı bilgiler bulacaksınız.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Ayrıca, onun oyun tarzı, rekorları, ve futbol tarihine geçen golleri hakkın
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -42,6 +44,7 @@ Ayrıca, onun oyun tarzı, rekorları, ve futbol tarihine geçen golleri hakkın
 ## Cristiano Ronaldo’nun Gol Kariyerine Genel Bakış
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Ayrıca, onun oyun tarzı, rekorları, ve futbol tarihine geçen golleri hakkın
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo dos Santos Aveiro, futbol dünyasında yalnızca yeteneğiyle değil, aynı zamanda inanılmaz gol istatistikleriyle de öne çıkıyor. Kariyerine genç yaşta başlayan Ronaldo, profesyonel futbola adım attığı günden bu yana sayısız gol attı. 2025 itibarıyla **Cristiano Ronaldo’nun toplam gol sayısı 880’in üzerindedir**.
@@ -62,6 +66,7 @@ Bu sayıya kulüp maçları, milli takım karşılaşmaları ve özel turnuvalar
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Bu sayıya kulüp maçları, milli takım karşılaşmaları ve özel turnuvalar
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Ronaldo’nun Kulüp Kariyeri Boyunca Attığı Goller

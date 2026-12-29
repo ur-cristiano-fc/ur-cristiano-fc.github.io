@@ -21,6 +21,7 @@ CR7 1000 goals chase! Imagine a number so big, so incredible, that only a few pe
 His latest goals have really fueled the excitement around the idea of Cristiano Ronaldo 1000 goals. Every time he finds the back of the net, he gets a little bit closer to this legendary figure. It's like watching a real-life superhero trying to achieve something no one thought possible. Let's dive into the amazing world of CR7's goal-scoring quest and see just how far he has come.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ His latest goals have really fueled the excitement around the idea of Cristiano 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Where Does Cristiano Ronaldo Stand Right Now?
@@ -41,6 +43,7 @@ Cristiano Ronaldo is not just any footballer; he is a true goal-scoring phenomen
 To truly understand the scale of the Cristiano Ronaldo 1000 goals challenge, we need to look at his current cristiano ronaldo goal count. As of his last amazing performance, he stands among the very top *all-time top scorer* in football history. This means he has scored more goals than almost anyone else who has ever played the beautiful game. Each goal brings him closer to that magical 1,000 mark.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ To truly understand the scale of the Cristiano Ronaldo 1000 goals challenge, we 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Current Cristiano Ronaldo Goal Count
@@ -61,6 +65,7 @@ You might be asking, "What is Cristiano Ronaldo's exact goal count right now?" W
 This impressive number places him firmly as one of the greatest *goal scoring legends* of all time. It's a testament to his incredible consistency and his ability to score in almost every game he plays. Imagine scoring that many goals; it takes a special kind of player to do that. This constant scoring makes the *race to 1000 goals* even more exciting to follow.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This impressive number places him firmly as one of the greatest *goal scoring le
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Is Cristiano Ronaldo 1000 Goals a Realistic Dream?

@@ -21,6 +21,7 @@ Do you love fast cars and amazing supercars? Have you ever wondered what kind of
 **h2. Unveiling Cristiano Ronaldo's Dream Car Collection**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Do you love fast cars and amazing supercars? Have you ever wondered what kind of
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo, often called CR7, is famous for his incredible football skills. He is also known for his amazing taste in luxury vehicles. His garage is filled with Ronaldo supercars that most people can only dream about. You are about to see what makes his collection so special.
@@ -41,6 +43,7 @@ This collection truly shows his success and passion. Each car tells a story of s
 **h3. Why CR7's Garage is a Wonderland of Wheels**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This collection truly shows his success and passion. Each car tells a story of s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 CR7 has a deep love for cars that goes way back. He enjoys the speed, the design, and the power these machines offer. It is more than just owning expensive cars; it is about collecting masterpieces. You can feel his excitement just by looking at his choices.
@@ -61,6 +65,7 @@ His cars are not just transportation; they are statements. They show his persona
 **h4. The Star of the Show: Bugatti Chiron Ronaldo**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His cars are not just transportation; they are statements. They show his persona
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let's start with one of the most famous cars in his collection: the Bugatti Chiron Ronaldo. This car is an absolute marvel of engineering. It costs millions of dollars and goes incredibly fast. You might have seen pictures of him with it.

@@ -21,6 +21,7 @@ Cristiano Ronaldo is known not only for his football skills but also for one of 
 This complete guide explains how you can **train like Cristiano Ronaldo at home**, step by step. You will learn about his workout philosophy, [daily routine](/cristiano-ronaldo-daily-routine/), muscle training, famous calves workouts, body measurements, and how to adapt everything for beginners and intermediate fitness levels.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This complete guide explains how you can **train like Cristiano Ronaldo at home*
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -41,6 +43,7 @@ This complete guide explains how you can **train like Cristiano Ronaldo at home*
 **To train like Cristiano Ronaldo at home, focus on full-body workouts, bodyweight strength exercises, explosive movements, core training, and disciplined recovery. Ronaldo follows a structured routine that combines strength, cardio, flexibility, and consistency rather than heavy gym equipment.**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This complete guide explains how you can **train like Cristiano Ronaldo at home*
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -61,6 +65,7 @@ This complete guide explains how you can **train like Cristiano Ronaldo at home*
 Before copying his training style, it helps to understand his physical profile.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Before copying his training style, it helps to understand his physical profile.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Ronaldo Height and Physique

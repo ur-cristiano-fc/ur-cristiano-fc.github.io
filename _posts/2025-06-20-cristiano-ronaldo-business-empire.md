@@ -23,6 +23,7 @@ Are you curious about how Cristiano Ronaldo became more than a football legend? 
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Are you curious about how Cristiano Ronaldo became more than a football legend? 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You will learn about his investments, endorsements, and the secrets behind his success. By the end, you will understand why Cristiano Ronaldo is not just a sports icon, but also a global business powerhouse.
@@ -43,6 +45,7 @@ You will learn about his investments, endorsements, and the secrets behind his s
 ## Cristiano Ronaldo: From Football Star to Business Mogul
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ You will learn about his investments, endorsements, and the secrets behind his s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Early Years and Football Success
@@ -63,6 +67,7 @@ Cristiano Ronaldo started as a talented football player in Portugal. He played f
 ### Using Football as a Launchpad
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Cristiano Ronaldo started as a talented football player in Portugal. He played f
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo’s success on the field helped him build a personal brand known for hard work, discipline, and style. This image made him attractive to sponsors and investors around the world.

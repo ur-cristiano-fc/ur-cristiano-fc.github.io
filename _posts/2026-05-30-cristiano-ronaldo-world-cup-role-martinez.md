@@ -21,6 +21,7 @@ Ronaldo's World Cup Role?
 ## CR7 Steps Up Again: Will Ronaldo Lead Portugal at the World Cup?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo's World Cup Role?
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Hey there, football fans! You might be wondering about one of the biggest stars in the game, Cristiano Ronaldo. Everyone is talking about whether he will lead Portugal at the next big World Cup tournament. It’s a super exciting question that has many people chatting and guessing about his role.
@@ -41,6 +43,7 @@ Cristiano Ronaldo has been a hero for the Portugal national team for a very long
 This article will explore everything about Cristiano Ronaldo World Cup dreams and his journey. We'll look at his recent playing form, what the new manager thinks, and what it all means for the Portugal squad World Cup hopes. Get ready to dive into the world of one of football's greatest players!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This article will explore everything about Cristiano Ronaldo World Cup dreams an
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Legacy of Cristiano Ronaldo at the World Cup
@@ -61,6 +65,7 @@ Cristiano Ronaldo has played in many World Cups, making him a true legend. He fi
 He has scored many goals and created countless chances for his teammates. You can always count on him to try his very best, no matter what. His passion for the Portugal national team is clear for everyone to see, which is why he's so loved.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He has scored many goals and created countless chances for his teammates. You ca
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Look Back: Ronaldo's Impact on Portugal

@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 The world watched as one of football's biggest legends, Cristiano Ronaldo, embarked on a new adventure. His move to Saudi Arabia and Al Nassr sent shockwaves across the globe. You might have been wondering how this journey would turn out.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ The world watched as one of football's biggest legends, Cristiano Ronaldo, embar
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This is the story of Cristiano Ronaldo's Saudi title, a journey filled with incredible goals, passionate fans, and unexpected emotions. It's a tale of triumph, whispers of conspiracy, and a look at what comes next for CR7. Get ready to dive into the heart of Saudi football and understand the immense impact of Ronaldo's presence.
@@ -41,6 +43,7 @@ This is the story of Cristiano Ronaldo's Saudi title, a journey filled with incr
 Imagine a superstar, famous all over the world, deciding to play in a new country. That's exactly what Cristiano Ronaldo did when he joined Al Nassr. It was a massive moment for Saudi football, making headlines everywhere. People were excited to see if he could bring his magic to the Saudi Pro League.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine a superstar, famous all over the world, deciding to play in a new countr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When he arrived, expectations for the Al Nassr title were sky-high. Fans believed that with Ronaldo, anything was possible. They dreamed of winning the SPL championship for the first time in many years. This signing instantly put Saudi Arabia on the global football map.
@@ -61,6 +65,7 @@ When he arrived, expectations for the Al Nassr title were sky-high. Fans believe
 The journey to the Cristiano Ronaldo Saudi title was not always easy. Al Nassr faced tough opponents and had to fight hard in every match. There were moments of brilliant victories and also challenging defeats, testing the team's spirit. You could feel the pressure building with each game.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The journey to the Cristiano Ronaldo Saudi title was not always easy. Al Nassr f
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo, as always, was at the heart of the action. He scored many fantastic goals, showing everyone his incredible skill. His leadership on the field was clear, pushing his teammates to do their best. Every kick and every pass added to the drama of the season.

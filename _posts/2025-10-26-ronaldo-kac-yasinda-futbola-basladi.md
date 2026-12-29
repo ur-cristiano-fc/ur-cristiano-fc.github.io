@@ -22,6 +22,7 @@ Cristiano Ronaldo, dünyanın en tanınmış futbolcularından biri olarak tarih
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Cristiano Ronaldo, dünyanın en tanınmış futbolcularından biri olarak tarih
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo’nun spora başlama yaşı, azmi, karşılaştığı zorluklar ve nasıl dünyanın zirvesine ulaştığı adım adım anlatılıyor.
@@ -42,6 +44,7 @@ Ronaldo’nun spora başlama yaşı, azmi, karşılaştığı zorluklar ve nası
 ## Cristiano Ronaldo’nun Futbol Tutkusunun Başlangıcı
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Ronaldo’nun spora başlama yaşı, azmi, karşılaştığı zorluklar ve nası
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo dos Santos Aveiro, 5 Şubat 1985 tarihinde Portekiz’in Madeira adasında dünyaya geldi. Küçük bir balıkçı kasabası olan Funchal’da büyüyen Ronaldo’nun futbol sevgisi, neredeyse yürümeyi öğrendiği yıllarda başladı. Henüz **7 yaşındayken** mahalle takımı *Andorinha*’da futbol oynamaya başladı. Bu yaş, onun profesyonel kariyerinin ilk kıvılcımıydı.
@@ -62,6 +66,7 @@ Babası José Dinis Aveiro, Andorinha’da malzeme sorumlusu olarak çalışıyo
 ## Ronaldo’nun Çocukluk Dönemi ve İlk Antrenmanları
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Babası José Dinis Aveiro, Andorinha’da malzeme sorumlusu olarak çalışıyo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo, Andorinha’daki performansıyla kısa sürede dikkat çekti. O dönemde antrenörleri onun doğal bir yeteneğe sahip olduğunu fark etti. Sadece top sürme becerisiyle değil, hırsı ve çalışma disipliniyle de yaşıtlarından ayrılıyordu. Küçük yaşına rağmen, *profesyonel bir futbolcu gibi* çalışıyordu.

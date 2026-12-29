@@ -21,6 +21,7 @@ specialfeature: "Jersey, Shorts"
 Ronaldo Jr. to Real Madrid! Imagine the thrill of seeing a legend's son follow in his famous footsteps. The world of football is buzzing with exciting news about Cristiano Ronaldo Jr., the talented son of the legendary CR7. He might soon be joining the prestigious Real Madrid academy, a place many dreams are made. This possible move has everyone talking about Cristiano Ronaldo Jr Real Madrid.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo Jr. to Real Madrid! Imagine the thrill of seeing a legend's son follow i
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This is a really big deal for everyone who loves football. You might wonder why this news is so special. It's because his dad, Cristiano Ronaldo, is one of the greatest players ever to wear the Real Madrid jersey. Now, Cristiano Ronaldo Jr. could be learning his skills at the very same club.
@@ -41,6 +43,7 @@ This is a really big deal for everyone who loves football. You might wonder why 
 Cristiano Ronaldo, often called CR7, left an incredible mark on Real Madrid. He scored so many goals and won so many trophies for the club. His time at the Santiago Bernabéu is part of the CR7 legacy that will never be forgotten. Now, his son, Cristiano Ronaldo Jr., is showing signs of inheriting some of that amazing talent.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo, often called CR7, left an incredible mark on Real Madrid. He 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It's a big journey for any young player, especially for Ronaldo's son. There's a lot of expectation that comes with such a famous last name. However, Cristiano Jr. has always shown great passion for the game, much like his father. You can tell he loves football when you see him play.
@@ -61,6 +65,7 @@ It's a big journey for any young player, especially for Ronaldo's son. There's a
 The Real Madrid academy is known all over the world. It’s a special place where young boys and girls learn to become amazing footballers. Many call it "La Fábrica," which means "The Factory" in Spanish, because it produces so many top players. This academy is where dreams come true for many junior footballer hopefuls.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The Real Madrid academy is known all over the world. It’s a special place wher
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine going to school and training every day at the same place where football legends learned their craft. That's what the Real Madrid academy offers. It’s not just about playing games; it’s about learning everything you need to know about becoming a professional. This includes how to be a team player and how to handle pressure, which is so important for youth football.

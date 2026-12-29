@@ -21,6 +21,7 @@ The world of football has seen many amazing players, but none have captured hear
 It's a story of two incredible athletes constantly challenging each other. We're going to explore how their intense competition turned into the **greatest football rivalry** ever. You'll see how it helped them achieve greatness. We will also dive into the question: **did messi ronaldo rivalry drive them** to be the best versions of themselves?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ It's a story of two incredible athletes constantly challenging each other. We're
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Start of an Epic Sporting Rivalry
@@ -41,6 +43,7 @@ Imagine two superheroes living in the same city, constantly trying to outdo each
 It wasn't just about two players; it was about two giant clubs, Real Madrid and Barcelona, fighting for supremacy. This setup created the perfect stage for the most thrilling **sporting rivalry** in history. Fans around the world eagerly awaited every "El Clásico" match, knowing they'd witness something special. This intense environment only added fuel to their competitive fire.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It wasn't just about two players; it was about two giant clubs, Real Madrid and 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Two Football Legends Emerge
@@ -61,6 +65,7 @@ Both players were already shining stars, but their time in Spain made them **foo
 Their contrasting styles made their battles even more exciting to watch. One player's success would instantly put pressure on the other to perform even better. This constant one-upmanship was a treat for football fans everywhere. It solidified their status as the **greatest players** of their generation, and perhaps of all time.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Their contrasting styles made their battles even more exciting to watch. One pla
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Ronaldo vs Messi Comparison: A Tale of Two Geniuses

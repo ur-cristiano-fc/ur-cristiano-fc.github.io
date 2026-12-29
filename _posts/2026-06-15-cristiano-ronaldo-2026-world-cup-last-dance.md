@@ -21,6 +21,7 @@ specialfeature: "Polyurethane"
 CR7's Last World Cup Dance? That is the big question many football fans are asking right now. Imagine seeing Cristiano Ronaldo play in the 2026 World Cup, perhaps for the very last time. This would be a truly amazing moment for one of the greatest `football legends` ever. Could this be the incredible farewell tour we all dream about?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's Last World Cup Dance? That is the big question many football fans are aski
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article will explore whether `Cristiano Ronaldo 2026 World Cup` is a real possibility. We will look at his age, his amazing fitness, and what it could mean for the `Portugal national team`. Get ready to dive into the future of a living legend. You might just be surprised by what we find out about his `CR7 international future`.
@@ -41,6 +43,7 @@ This article will explore whether `Cristiano Ronaldo 2026 World Cup` is a real p
 Cristiano Ronaldo is more than just a football player; he is a global icon. His `CR7 career` has been filled with incredible goals, amazing victories, and countless records. From his early days at Sporting Lisbon to his time at Manchester United, Real Madrid, Juventus, and now Al Nassr, he has always been at the top. You surely remember many of his fantastic moments.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo is more than just a football player; he is a global icon. His 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He has won league titles, cups, and the Champions League multiple times. He also led the `Portugal national team` to glory, winning the Euros in 2016 and the Nations League in 2019. His `soccer legacy` is already etched deeply into the history books. He truly is one of the most celebrated `football legends` of all time.
@@ -61,6 +65,7 @@ Every time he steps onto the pitch, you know something special could happen. His
 ### The Age Factor: Can Ronaldo Defy Time for 2026?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Every time he steps onto the pitch, you know something special could happen. His
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo will be 41 years old when the 2026 World Cup kicks off. This is quite an old age for a professional footballer, especially one playing at the very highest level. Most players would have already considered `Cristiano Ronaldo retirement` from international duties by then. However, Cristiano is not most players.

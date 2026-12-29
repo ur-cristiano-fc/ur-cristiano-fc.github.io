@@ -22,6 +22,7 @@ Ronaldo 2026’da hangi takımda oynuyor? Bu soru, futbol dünyasının en büy�
 ## Ronaldo 2026'da Al Nassr'da mı Oynuyor? Detaylı Bir Bakış
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Ronaldo 2026’da hangi takımda oynuyor? Bu soru, futbol dünyasının en büy�
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Futbol dünyasının ikonik ismi Cristiano Ronaldo'nun 2026'daki kariyer yolculuğu birçok kişiyi heyecanlandırıyor. Şu anki bilgilere göre, Portekizli süperstarın 2026 yılında da Al Nassr forması giymeye devam etmesi bekleniyor. Kendisi, bu takımla uzun süreli bir sözleşme imzalamıştı.
@@ -42,6 +44,7 @@ Bu durum, "ronaldo hangi takımda 2026’te oynuyor" sorusunun en güçlü cevab
 ### Mevcut Durum ve Sözleşme Bilgileri
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Bu durum, "ronaldo hangi takımda 2026’te oynuyor" sorusunun en güçlü cevab
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo, Ocak 2023'te Suudi Arabistan'ın Al Nassr takımına katıldı. Bu transfer, tüm dünyada büyük yankı uyandırmıştı. Kulüple 2025 yılına kadar geçerli bir sözleşme imzaladığı biliniyor.
@@ -62,6 +66,7 @@ Ancak, futbol kariyerindeki uzun ömürlülüğü ve fiziksel kondisyonu göz ö
 ### 2026 Senaryosu: Neden Al Nassr?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Ancak, futbol kariyerindeki uzun ömürlülüğü ve fiziksel kondisyonu göz ö
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo'nun 2026'da Al Nassr'da kalmasının birkaç önemli nedeni bulunuyor. Öncelikle, Suudi Arabistan Ligi'nin son yıllardaki büyük yatırımları ve gelişimi dikkat çekicidir. Ronaldo, bu büyümenin en önemli yüzlerinden biri olmuştur.

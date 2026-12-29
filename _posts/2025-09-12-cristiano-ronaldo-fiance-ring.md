@@ -22,6 +22,7 @@ Cristiano Ronaldo, one of the most iconic footballers in the world, is admired n
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Cristiano Ronaldo, one of the most iconic footballers in the world, is admired n
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Introduction: Why Cristiano Ronaldo’s Fiancé Ring Fascinates Fans  
@@ -42,6 +44,7 @@ When Cristiano Ronaldo proposed to Georgina Rodríguez, the world’s attention 
 For fans and jewelry enthusiasts, the ring represents more than just an accessory—it reflects Ronaldo’s passion for **luxury, exclusivity, and deep emotional symbolism**. In this blog, we’ll take a detailed look at the ring’s design, price, meaning, and why it continues to be a hot topic in 2025.  
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ For fans and jewelry enthusiasts, the ring represents more than just an accessor
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -63,6 +67,7 @@ For fans and jewelry enthusiasts, the ring represents more than just an accessor
 ## The Proposal Story: Cristiano Ronaldo and Georgina Rodríguez  
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ For fans and jewelry enthusiasts, the ring represents more than just an accessor
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo and Georgina Rodríguez first met in 2016, and their relationship quickly blossomed. Over the years, the couple built a strong family together, raising children while supporting each other through Ronaldo’s footballing journey.  

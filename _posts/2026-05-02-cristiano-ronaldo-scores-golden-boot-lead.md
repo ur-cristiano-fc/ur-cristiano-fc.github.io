@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 It’s happening again, football fans! Cristiano Ronaldo, also known as CR7, has just scored another fantastic goal for Al Nassr. This exciting `Cristiano Ronaldo Al Nassr goal` is shaking up the `Golden Boot race Saudi` even more. You won't believe how close the `Cristiano Ronaldo Golden Boot` challenge is getting!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ It’s happening again, football fans! Cristiano Ronaldo, also known as CR7, has
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This is truly a thrilling time for `football news` in the `Saudi Pro League`. Every match feels like a big event, especially when CR7 is on the field. You can feel the excitement building with every kick, wondering if he will add another goal to his impressive `CR7 stats`.
@@ -41,6 +43,7 @@ This is truly a thrilling time for `football news` in the `Saudi Pro League`. Ev
 Al Nassr recently played a thrilling match, and guess what? They secured another `Al Nassr win`! This victory was super important for the team's standing in the `Saudi Pro League`. It shows how hard everyone on the team is working together.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Al Nassr recently played a thrilling match, and guess what? They secured another
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The `Al Nassr match results` were a fantastic outcome for the team and their fans. You could feel the joy and relief when the final whistle blew. This win truly highlights the strong `CR7 performance` and the team's growing power.
@@ -61,6 +65,7 @@ The `Al Nassr match results` were a fantastic outcome for the team and their fan
 The game started with both teams playing very carefully. You could see players trying to find openings and create chances. It was a tight battle in the midfield for a long time.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The game started with both teams playing very carefully. You could see players t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Suddenly, Al Nassr found their rhythm and started pushing forward. The energy from the crowd was amazing, cheering every time Al Nassr had the ball. You could tell something exciting was about to happen for sure.

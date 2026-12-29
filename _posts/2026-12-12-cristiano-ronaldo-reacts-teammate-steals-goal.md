@@ -21,6 +21,7 @@ He stole his 989th goal! Can you imagine how angry you would be if someone took 
 ## What Happened During the Al Nassr Match?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ He stole his 989th goal! Can you imagine how angry you would be if someone took 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You probably know that every football fan is watching the **Cristiano Ronaldo 989th goal** race very closely right now. During a recent **Al Nassr match**, the star striker thought he had scored another easy goal for his team. You could see the smile on his face start to grow as the ball flew toward the open net. 
@@ -41,6 +43,7 @@ Suddenly, his own teammate rushed in and tapped the ball right before it crossed
 ## The Viral Ronaldo Reaction Teammate Goal Moment
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Suddenly, his own teammate rushed in and tapped the ball right before it crossed
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You are likely wondering how the famous number 7 reacted to having his milestone delayed. Instead of getting super mad and yelling, his **Ronaldo reaction teammate goal** moment was actually quite funny. You could see him put his hands on his hips and share a quick laugh about the crazy play. 
@@ -61,6 +65,7 @@ This funny bit of **Cristiano Ronaldo news** quickly spread all over the interne
 ## Current Stats for the CR7 Goal Tally
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This funny bit of **Cristiano Ronaldo news** quickly spread all over the interne
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 | Milestone Type | Current Status | Notes |

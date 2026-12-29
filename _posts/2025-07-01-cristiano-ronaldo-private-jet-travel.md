@@ -23,6 +23,7 @@ Cristiano Ronaldo is not just one of the greatest footballers of all time—he i
 This article explores how Cristiano Ronaldo travels the world, focusing on his private jet lifestyle, including the model of his aircraft, 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ This article explores how Cristiano Ronaldo travels the world, focusing on his p
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 interior design, flight routes, and how his travel preferences reflect his disciplined, high-performance lifestyle. 
@@ -43,6 +45,7 @@ interior design, flight routes, and how his travel preferences reflect his disci
 Whether you're a fan of Ronaldo, a luxury travel enthusiast, or curious about celebrity aviation, this deep dive reveals all you need to know.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ Whether you're a fan of Ronaldo, a luxury travel enthusiast, or curious about ce
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Introduction: The Jet-Setting Legend
@@ -63,6 +67,7 @@ Cristiano Ronaldo is more than a football superstar—he’s a brand. His travel
 ## Cristiano Ronaldo's Private Jet: Gulfstream G200
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Cristiano Ronaldo is more than a football superstar—he’s a brand. His travel
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Overview of the Aircraft

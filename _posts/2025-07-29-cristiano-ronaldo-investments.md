@@ -23,6 +23,7 @@ Cristiano Ronaldo isn't just a football icon—he’s also a sharp and strategic
 From hotels and gyms to fashion and tech startups, Ronaldo’s post-football financial playbook is as powerful as his right foot. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ From hotels and gyms to fashion and tech startups, Ronaldo’s post-football fin
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Whether you’re a fan, an aspiring entrepreneur, or someone curious about celebrity investments, this deep dive into "cristiano ronaldo investments" will answer your search intent.
@@ -43,6 +45,7 @@ Whether you’re a fan, an aspiring entrepreneur, or someone curious about celeb
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ Whether you’re a fan, an aspiring entrepreneur, or someone curious about celeb
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -64,6 +68,7 @@ Cristiano Ronaldo has transcended sports to become a global brand. While his on-
 One of Ronaldo’s most well-known ventures is his partnership with the Pestana Hotel Group. The **Pestana CR7** chain includes luxury lifestyle hotels in:
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -75,6 +80,7 @@ One of Ronaldo’s most well-known ventures is his partnership with the Pestana 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 * Lisbon

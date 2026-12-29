@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 CR7: 15 goals from history! Imagine the roar of the crowd, the excitement pulsing through the stadium as a true legend once again leaves his mark on the beautiful game. You just witnessed another incredible Cristiano Ronaldo hat-trick, a performance that brought him even closer to an astonishing career milestone. This latest display of skill and determination puts him squarely on the path to football immortality, nearing an incredible 1,000 career goals!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7: 15 goals from history! Imagine the roar of the crowd, the excitement pulsin
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just any game; it's a chapter in a living legend's story, a story you are reading right now. Every time he steps onto the pitch, history watches, ready to be rewritten by the incredible CR7 goals. Get ready to explore the journey of a legendary striker, chasing a record that few have ever even dreamed of.
@@ -41,6 +43,7 @@ This isn't just any game; it's a chapter in a living legend's story, a story you
 What an evening it was! The recent Cristiano Ronaldo hat-trick against Al Shabab was nothing short of spectacular, showcasing the timeless brilliance of the man himself. You saw him score with a powerful header, a clinical finish inside the box, and a stunning long-range strike, completing a perfect hat-trick. This performance reminded everyone why he is regarded as one of the best hat-trick scorer in football history.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ What an evening it was! The recent Cristiano Ronaldo hat-trick against Al Shabab
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This incredible feat added three more CR7 goals to his already towering tally, propelling him closer to that magical number. It wasn't just about the goals, though; it was about the passion, the precision, and the sheer will to win that he always brings. You could feel the energy from the stands, celebrating every touch and every goal from the legendary striker.
@@ -61,6 +65,7 @@ His goals came in the Roshn Saudi League, a competition where he continues to do
 ### Journey to 1,000: How Many Goals Does Ronaldo Have?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His goals came in the Roshn Saudi League, a competition where he continues to do
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 After that phenomenal Cristiano Ronaldo hat-trick, the big question on everyone's mind is: how many goals does Ronaldo have? You'll be amazed to learn that this recent three-goal haul has pushed his overall career goals to an astounding 985 goals! That means he now stands just 15 goals away from the unimaginable 1000 goal club.

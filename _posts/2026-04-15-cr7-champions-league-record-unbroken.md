@@ -21,6 +21,7 @@ Ronaldo's UCL record safe! You might have heard the whispers, the talk of a new 
 This means the amazing **CR7 Champions League record** continues to stand tall. It's a testament to his unmatched talent and incredible staying power in the world's biggest club competition. Let's dive into why this record is so special and why it's proving so hard for anyone to break.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This means the amazing **CR7 Champions League record** continues to stand tall. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The King of Europe: CR7's Champions League Reign
@@ -41,6 +43,7 @@ Cristiano Ronaldo is not just a player; he's a phenomenon, especially in the Cha
 His incredible ability to find the net, game after game, season after season, sets him apart. This sustained excellence is the bedrock of the **CR7 Champions League record**, a milestone that truly defines a career. It's not just about scoring many goals, it's about scoring them consistently at the highest level.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ His incredible ability to find the net, game after game, season after season, se
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why CR7 is the UCL All-Time Top Scorer
@@ -61,6 +65,7 @@ Cristiano Ronaldo holds the top spot as the **UCL all-time top scorer**, and it'
 His dedication to fitness and relentless pursuit of excellence allowed him to maintain a peak level for over a decade. This consistency is what truly makes his **Cristiano Ronaldo Champions League goals** tally so astonishing. He kept scoring when others faded, showing incredible longevity and hunger.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His dedication to fitness and relentless pursuit of excellence allowed him to ma
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He started scoring for Manchester United, then truly exploded at Real Madrid, and continued his magic at Juventus. This journey across different top clubs further highlights his adaptability and enduring quality. It’s a record born from years of hard work and an insatiable desire to win.

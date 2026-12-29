@@ -21,6 +21,7 @@ CR7 chases 1000 goals! You're probably here because you're excited about footbal
 This journey also brings up an important question about his decisions with the Portugal national team. Will playing for his country help him reach this astonishing milestone? You're about to find out everything you need to know about Cristiano Ronaldo 1000 goals.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This journey also brings up an important question about his decisions with the P
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Epic Goal Chase: Cristiano Ronaldo 1000 Goals
@@ -41,6 +43,7 @@ Imagine playing football your whole life and scoring almost a thousand goals. Th
 You might be wondering, "how many goals CR7 has scored so far?" His current Cristiano Ronaldo goals total is truly mind-boggling. He has passed many huge career milestones already, showing his incredible talent and long-lasting dedication.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might be wondering, "how many goals CR7 has scored so far?" His current Cris
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### CR7's Current Goal Tally: A Closer Look
@@ -61,6 +65,7 @@ Let's get right to the numbers that get everyone talking. Cristiano Ronaldo has 
 This massive total includes goals from different leagues, cups, and international competitions. Each goal adds to his growing legacy and brings him closer to that magical 1000-goal mark. You are watching a truly historic career unfold before your eyes.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This massive total includes goals from different leagues, cups, and internationa
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Road So Far: Ronaldo Career Goals by Club

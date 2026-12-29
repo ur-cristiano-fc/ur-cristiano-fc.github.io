@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 960 goals and counting! What an incredible number, right? Cristiano Ronaldo, the famous football star, just hit this amazing milestone with his latest goal for Al Nassr. You saw him score in their big win, making *Cristiano Ronaldo 960 goals* a new topic everyone is talking about. This makes him truly one of the *greatest goalscorers* the world has ever seen.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Dimmable Lamp"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You must be wondering how many more he can get! This special moment adds another shining star to his incredible collection of *Ronaldo records*. Everyone who loves football is celebrating this huge *career milestone* with him. It's a joy to watch such a *football legend* keep making history.
@@ -41,6 +43,7 @@ You must be wondering how many more he can get! This special moment adds another
 The recent match saw Al Nassr playing incredibly well, and guess who scored a crucial goal? Yes, it was Cristiano Ronaldo! His *cristiano ronaldo goal today* helped his team secure an important victory. The *Al Nassr score* showed their dominance on the field.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The recent match saw Al Nassr playing incredibly well, and guess who scored a cr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You cheered for sure when he found the back of the net. This goal wasn't just any goal; it was the one that pushed his total to an astonishing 960. It showed everyone that even at this stage of his career, he is still a powerful force.
@@ -61,6 +65,7 @@ His teammates and fans celebrated wildly after the ball hit the net. It was a mo
 ### A Look Back at CR7's Amazing Journey
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His teammates and fans celebrated wildly after the ball hit the net. It was a mo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 How does someone score 960 goals? It's a journey filled with hard work, talent, and amazing dedication. *CR7 goals* have been lighting up stadiums for over two decades now. You have probably seen many of them!

@@ -23,6 +23,7 @@ Cristiano Ronaldo is one of the greatest footballers of all time, and fans often
 Cristiano Ronaldo started playing football at **age 7**, when he joined the local club **CF Andorinha** in Madeira. His father worked at the club as a kit man, and this early exposure to football helped shape Ronaldo’s interest, discipline, and commitment to the sport.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo started playing football at **age 7**, when he joined the loca
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -43,6 +45,7 @@ Cristiano Ronaldo started playing football at **age 7**, when he joined the loca
 Cristiano Ronaldo did not become a global superstar overnight. His football journey began early, driven by childhood curiosity, family influence, and natural talent. This article explores **What Age Did Ronaldo Start Playing**, the challenges he faced, and how his early training built the foundation for his unmatched success.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ Cristiano Ronaldo did not become a global superstar overnight. His football jour
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -70,6 +74,7 @@ Cristiano Ronaldo did not become a global superstar overnight. His football jour
 | **Mindset**              | Extreme discipline and determination                   | Structured growth but varied discipline levels |
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -81,6 +86,7 @@ Cristiano Ronaldo did not become a global superstar overnight. His football jour
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---

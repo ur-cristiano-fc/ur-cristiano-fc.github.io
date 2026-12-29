@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 Do you ever wonder how Cristiano Ronaldo keeps playing at his very best, even as he gets older? He's still super fast, incredibly strong, and rarely gets hurt. It's truly amazing to watch him zoom around the field, scoring incredible goals!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Do you ever wonder how Cristiano Ronaldo keeps playing at his very best, even as
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many people think it's all about his muscles and shooting power. But there's a big secret behind his amazing health and long career: **cristiano ronaldo flexibility training**. This special kind of training helps him move his body like a superhero. It lets him stretch further, move quicker, and most importantly, stay safe from nasty injuries.
@@ -42,6 +44,7 @@ Imagine being able to twist and turn without fear, just like CR7. You can jump h
 ### The Big Secret: Why Flexibility Keeps CR7 Playing Longer
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Imagine being able to twist and turn without fear, just like CR7. You can jump h
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo doesn't just train hard; he trains smart. His body is his most important tool, and he takes care of it like a treasure. Flexibility is a huge part of this care. It helps his muscles work smoothly.
@@ -62,6 +66,7 @@ Think of your body like a car. If the parts are stiff and rusty, the car won't r
 This special kind of training helps in many ways. It makes your muscles longer and more elastic. This means they can stretch further without snapping or getting pulled.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ This special kind of training helps in many ways. It makes your muscles longer a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### Preventing Muscle Strains: Your Shield Against Injury

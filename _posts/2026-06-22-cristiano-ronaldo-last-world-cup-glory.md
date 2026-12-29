@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 CR7's World Cup Last Dance is here, and the excitement is absolutely huge! We are talking about the incredible **Cristiano Ronaldo World Cup** journey, perhaps for the very last time. You are about to witness history, as one of the greatest **football legend** players ever takes to the field. He wants to lead the **Portugal national team** to the ultimate prize.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's World Cup Last Dance is here, and the excitement is absolutely huge! We ar
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This might be **Ronaldo last World Cup**, making every single moment precious. For years, fans have dreamed of seeing him lift that golden trophy. Can he achieve this incredible goal with **Cristiano Ronaldo Portugal World Cup** campaign?
@@ -41,6 +43,7 @@ This might be **Ronaldo last World Cup**, making every single moment precious. F
 Imagine being one of the best players in the world, breaking almost every record. You have won so many trophies with your club teams, it's hard to count them all. But there's one special trophy that has always been just out of reach for this **football legend**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine being one of the best players in the world, breaking almost every record
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 That trophy is the FIFA World Cup. It's the biggest prize in football, and it’s the one thing missing from his amazing collection. This is why the **Cristiano Ronaldo World Cup** adventure is so important.
@@ -61,6 +65,7 @@ He has already achieved so much, becoming the **national team captain** for year
 ### Ronaldo's Unforgettable World Cup Journey So Far
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He has already achieved so much, becoming the **national team captain** for year
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo has played in many World Cups before. Each time, he gave his absolute best for the **Portugal national team**. You might remember some amazing goals and thrilling matches.

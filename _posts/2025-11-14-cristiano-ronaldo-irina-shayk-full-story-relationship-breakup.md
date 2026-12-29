@@ -22,6 +22,7 @@ The relationship between **Cristiano Ronaldo** and **Irina Shayk** remains one o
 This detailed feature explains their full story — how they met, their life together, why they ultimately separated, and what happened afterward.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This detailed feature explains their full story — how they met, their life tog
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -43,6 +45,7 @@ Cristiano Ronaldo and Irina Shayk reportedly broke up in **January 2015** due to
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ Cristiano Ronaldo and Irina Shayk reportedly broke up in **January 2015** due to
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo and Irina Shayk: The Love Story That Shocked the World
@@ -63,6 +67,7 @@ When Cristiano Ronaldo and Irina Shayk began dating in **2010**, they instantly 
 This in-depth narrative tells the entire story from the beginning to the end of their five-year relationship.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ This in-depth narrative tells the entire story from the beginning to the end of 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---

@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 CR7's controversial goal explained! You've probably heard about Cristiano Ronaldo, one of the greatest football players ever. He scores a lot of goals, and he's chasing a super rare record: 1,000 career goals. But sometimes, his goals cause a big stir, leading to many discussions about *Cristiano Ronaldo controversial goals*.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's controversial goal explained! You've probably heard about Cristiano Ronald
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 These moments spark a huge *goal scoring debate* among fans and experts alike. Let's dive into some of these hotly debated goals and see how they impact his incredible journey toward the *1000th goal record*. You might be surprised at how much difference one single goal can make in football history.
@@ -41,6 +43,7 @@ These moments spark a huge *goal scoring debate* among fans and experts alike. L
 Imagine playing football your whole life and scoring nearly a thousand times! That's what Cristiano Ronaldo is trying to do, chasing *Cristiano Ronaldo 1000 goals*. It's an amazing challenge that very few players in history have ever even dreamed of. This incredible pursuit keeps everyone on the edge of their seats, watching every match he plays.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine playing football your whole life and scoring nearly a thousand times! Th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Every goal counts, and every single one adds to his impressive total of *career goals*. This makes the chase for *most goals in football history* even more exciting and sometimes, a little bit complicated. You see, when someone is trying to achieve something so big, every detail gets looked at very closely.
@@ -61,6 +65,7 @@ Every goal counts, and every single one adds to his impressive total of *career 
 Sometimes, a goal isn't as simple as the ball hitting the back of the net. A *football controversy* happens when people can't agree if a goal should have counted. Maybe the ball went out of bounds first, or a player was offside, or someone else touched the ball. These tiny moments can lead to huge arguments.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Sometimes, a goal isn't as simple as the ball hitting the back of the net. A *fo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 These *controversial football goals* can change games and even affect big records, like Ronaldo's quest for 1,000 goals. It's not always about cheating; sometimes it's just very, very close calls that are hard for referees to see. So, when we talk about *Cristiano Ronaldo controversial goals*, we're looking at these tricky moments.

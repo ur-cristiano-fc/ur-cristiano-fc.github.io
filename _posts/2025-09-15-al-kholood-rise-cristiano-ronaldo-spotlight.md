@@ -22,6 +22,7 @@ Saudi Arabian football has been undergoing a significant transformation over the
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Saudi Arabian football has been undergoing a significant transformation over the
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article traces Al-Kholood’s history, its promotion journey, and why Ronaldo’s mentions continue to keep the club in the global spotlight. We address the search intent of fans who want to know more about SPL newcomers, their backstory, and the impact of superstar recognition.
@@ -42,6 +44,7 @@ This article traces Al-Kholood’s history, its promotion journey, and why Ronal
 Al-Kholood Football Club originates from a small town in Saudi Arabia, where it was founded with limited resources and a passion for football. Initially competing in lower-division leagues, the club built its reputation through grassroots development and a dedicated fan base.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Al-Kholood Football Club originates from a small town in Saudi Arabia, where it 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Key Milestones in Al-Kholood’s History:
@@ -64,6 +68,7 @@ Al-Kholood Football Club originates from a small town in Saudi Arabia, where it 
 This foundation created a resilient identity that would support the club’s climb to the Saudi Pro League.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -75,6 +80,7 @@ This foundation created a resilient identity that would support the club’s cli
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Promotion to the Saudi Pro League: A New Era

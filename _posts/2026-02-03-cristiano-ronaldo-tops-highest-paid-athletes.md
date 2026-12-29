@@ -22,6 +22,7 @@ King Cristiano's $260M Year! Can you believe it? **Cristiano Ronaldo highest pai
 This huge amount of money includes his amazing **cristiano ronaldo salary** from playing football. It also comes from all the big brands who want him to show off their products. Let's dive into the fascinating world of **ronaldo earnings** and see why he's at the top.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This huge amount of money includes his amazing **cristiano ronaldo salary** from
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Golden Deal: Al Nassr Salary and Football Wealth
@@ -42,6 +44,7 @@ Cristiano Ronaldo made a very big move in his career. He joined a football club 
 The money he earns from Al Nassr is truly massive. Many experts say it's one of the biggest contracts ever in sports history. This huge deal immediately put him at the very top of the **richest athletes** list. You can see how one big decision can change a player's entire financial standing.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ The money he earns from Al Nassr is truly massive. Many experts say it's one of 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### How Al Nassr Boosted His Earnings
@@ -62,6 +66,7 @@ When Cristiano Ronaldo signed with Al Nassr, it wasn't just about football. It w
 Imagine getting paid so much just to play the sport you love! This move made headlines all over the world. It showed everyone just how much money is flowing in **football wealth** these days, especially for top players. His decision to move really cemented his place as the world's highest earner.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Imagine getting paid so much just to play the sport you love! This move made hea
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 *   **Club:** Al Nassr (Saudi Arabia)

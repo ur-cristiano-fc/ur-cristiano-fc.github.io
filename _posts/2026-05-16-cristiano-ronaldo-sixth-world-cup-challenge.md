@@ -21,6 +21,7 @@ You know Cristiano Ronaldo, right? He is a super famous football player, a real 
 Cristiano Ronaldo's Historic 6th World Cup: Proving He Still Thrives
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Cristiano Ronaldo's Historic 6th World Cup: Proving He Still Thrives
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## A Football Legend's Unprecedented Journey
@@ -41,6 +43,7 @@ It’s truly incredible to think about Cristiano Ronaldo playing in his sixth Wo
 This historic sixth appearance would not just be about showing up; it would be about delivering an outstanding Cristiano Ronaldo World Cup performance. You would see him on the pitch, leading his team, Portugal, with the same fire and passion he's always had. This is what truly cements his Ronaldo legacy as one of the greatest ever.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This historic sixth appearance would not just be about showing up; it would be a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Road to a Sixth World Cup: Portugal's Squad Selection
@@ -61,6 +65,7 @@ Getting into the Portugal World Cup squad for a sixth time is no easy feat. It t
 The coach and team management would have carefully watched his CR7 Saudi impact, seeing how well he performed for Al Nassr. His ability to score goals and influence games even in a different league shows his unwavering commitment to football. This continued excellent play would be key to his selection for the highly anticipated tournament.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The coach and team management would have carefully watched his CR7 Saudi impact,
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### CR7's Preparation and Unwavering Spirit

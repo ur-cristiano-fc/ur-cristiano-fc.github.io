@@ -21,6 +21,7 @@ CR7's international future? That's the question on everyone's mind! For years, C
 Will he continue leading the **national team**, or is it time for him to say goodbye to his incredible **international career**? This blog will explore all the possibilities for **CR7 future**, looking back at his amazing journey and forward to what might come next. We will talk about his time as **Portugal captain** and the impact of his last big tournament, the **Cristiano Ronaldo World Cup** in Qatar.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Will he continue leading the **national team**, or is it time for him to say goo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo's Last World Cup Journey: Qatar 2022
@@ -41,6 +43,7 @@ The 2022 FIFA World Cup in Qatar was a truly special event for many reasons. For
 ### The Road to Qatar
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The 2022 FIFA World Cup in Qatar was a truly special event for many reasons. For
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Getting to the World Cup is never easy, even for a strong team like Portugal. They had to battle through a tough qualification process. Cristiano Ronaldo played a key role in ensuring their spot, showing his unwavering commitment.
@@ -61,6 +65,7 @@ Portugal secured their place through a tense playoff stage. Ronaldo's experience
 ### Group Stage Performance
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Portugal secured their place through a tense playoff stage. Ronaldo's experience
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Portugal was placed in a challenging group alongside Ghana, Uruguay, and South Korea. They started their tournament strong, eager to make a statement. Ronaldo, as expected, was a central figure in their attack.

@@ -21,6 +21,7 @@ You might be asking, "what did Ronaldo do?" Well, instead of his usual leap and 
 ### What is the New Celebration? The Al Nassr Goal Movement
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You might be asking, "what did Ronaldo do?" Well, instead of his usual leap and 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When Cristiano Ronaldo scores for Al Nassr, he usually lights up the pitch. Lately, after an Al Nassr goal celebration Ronaldo has been doing a different type of move. You've probably seen a CR7 celebration video of it popping up online. Instead of the big jump and loud "Siuuu" that fans everywhere love, he sometimes stands firm.
@@ -41,6 +43,7 @@ He closes his eyes, clasps his hands in front of him, and looks like he's medita
 It first grabbed attention after an important Al Nassr goal. People immediately noticed the change and started sharing the CR7 celebration video. This new style is far more calm and less about showing off.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It first grabbed attention after an important Al Nassr goal. People immediately 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Iconic or Just Different? The Rise of a Viral Celebration
@@ -61,6 +65,7 @@ Many Ronaldo fans are already calling this new gesture iconic. They see it as a 
 They believe it shows a different side of the GOAT debate, proving he's not just about power but also focus. This viral celebration is quickly spreading across social media. People are imitating it and creating their own CR7 celebration video tributes.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ They believe it shows a different side of the GOAT debate, proving he's not just
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The simplicity of the move makes it easy to copy. This helps it become a memorable part of football news and culture. It’s a quiet power, rather than an explosive one, and many find that cool.

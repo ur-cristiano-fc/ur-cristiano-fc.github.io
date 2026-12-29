@@ -21,6 +21,7 @@ SPL Final Showdown Looms!
 You're about to dive into one of the biggest football matches in Saudi Arabia. Get ready for an epic encounter between two giants: Cristiano Ronaldo's Al Nassr and their fierce rivals, Al Hilal. This isn't just any game; it's a true football showdown.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You're about to dive into one of the biggest football matches in Saudi Arabia. G
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This match has all the ingredients of an SPL Final, even if it's a crucial league fixture or a major cup final. The excitement is building, and fans everywhere are eager to see who will triumph. You won't want to miss a single moment of this Riyadh derby.
@@ -41,6 +43,7 @@ This match has all the ingredients of an SPL Final, even if it's a crucial leagu
 Imagine the roar of the crowd, the flashing lights, and the tension in the air. That's what you can expect when Al Hilal vs Al Nassr takes center stage. This match is more than just a game; it's a battle for bragging rights and a significant step towards glory.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine the roar of the crowd, the flashing lights, and the tension in the air. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Everyone is talking about Cristiano Ronaldo Al Nassr and his quest for more trophies. He brings his superstar power to every game, making it an unmissable spectacle. You'll see incredible skill and passionate play from both sides.
@@ -61,6 +65,7 @@ Everyone is talking about Cristiano Ronaldo Al Nassr and his quest for more trop
 This particular game holds immense importance for several reasons. It could very well decide the fate of a trophy or significantly impact the Saudi Pro League standings. Every point, every goal, and every save will count.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This particular game holds immense importance for several reasons. It could very
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The intense SPL rivalry between these two clubs makes every encounter a special event. You can feel the history and pride bubbling over whenever they meet. Both teams will be fighting with all their might to secure a victory.

@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 A truly special moment has arrived in the world of football. The incredible **Cristiano Ronaldo last World Cup** appearance has been confirmed. Get ready for **CR7's World Cup farewell**, as one of the greatest players ever steps onto the biggest stage one final time. You are about to witness the end of an era.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ A truly special moment has arrived in the world of football. The incredible **Cr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This news has spread like wildfire across all **football news** outlets. It means we will see Cristiano Ronaldo grace the World Cup pitch for the very last time. His journey with the **Portugal national team** has been nothing short of amazing.
@@ -41,6 +43,7 @@ This news has spread like wildfire across all **football news** outlets. It mean
 The legendary player himself has made it clear. He announced that the upcoming tournament would be his **final World Cup** appearance. This statement marks a significant moment for fans everywhere. It confirms the **Cristiano Ronaldo World Cup retirement** from this specific competition.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The legendary player himself has made it clear. He announced that the upcoming t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might be wondering **when was Ronaldo's last World Cup** confirmed exactly. It was in a recent interview, where he spoke about his future plans. He expressed his commitment to giving his all for Portugal in this tournament.
@@ -61,6 +65,7 @@ This declaration has certainly sent waves of emotion through the football commun
 ### A Journey Through Time: CR7 World Cup History
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This declaration has certainly sent waves of emotion through the football commun
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let's take a trip down memory lane and explore the amazing **CR7 World Cup history**. Cristiano Ronaldo has played in many World Cups before. Each one tells a part of his incredible **Ronaldo career**.

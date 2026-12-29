@@ -22,6 +22,7 @@ The debate between **Cristiano Ronaldo** and **Lionel Messi** has dominated foot
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ The debate between **Cristiano Ronaldo** and **Lionel Messi** has dominated foot
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Legacy of a Global Rivalry
@@ -42,6 +44,7 @@ When you think of modern football greatness, two names immediately come to mind 
 Ronaldo’s disciplined lifestyle, charisma, and relentless marketing strategy contrast beautifully with Messi’s natural genius, humility, and emotional appeal. This dynamic has created two of the most powerful fanbases in sports history.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Ronaldo’s disciplined lifestyle, charisma, and relentless marketing strategy c
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -62,6 +66,7 @@ Ronaldo’s disciplined lifestyle, charisma, and relentless marketing strategy c
 In today’s digital-first era, a footballer’s global influence can be measured through their **social media presence**. Here’s a comprehensive look at their reach across major platforms as of 2025.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ In today’s digital-first era, a footballer’s global influence can be measure
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 | **Platform** | **Cristiano Ronaldo Followers (2025)** | **Lionel Messi Followers (2025)** | **Cristiano Ronaldo Profile Link**                              | **Lionel Messi Profile Link**                                 |

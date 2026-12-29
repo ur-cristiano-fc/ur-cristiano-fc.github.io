@@ -21,6 +21,7 @@ specialfeature: "Wall Decoration"
 Do you remember that amazing feeling when your favorite football player steps onto the field? For many, that player is none other than Cristiano Ronaldo, often called CR7. His journey through the World Cup has been a thrilling ride for fans all over the globe. Now, you can dive deep into his most recent and very special World Cup adventure with the "Cristiano Ronaldo Last Dance" stories on DAZN.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Do you remember that amazing feeling when your favorite football player steps on
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just about goals and wins; it's about the heart, the passion, and the incredible spirit of a true football legend. You'll get to see the moments that shaped his final World Cup appearance in a way you've never imagined. Get ready to explore the CR7 World Cup journey like never before. It's a tale of a football legend, a dedicated player, and a father.
@@ -41,6 +43,7 @@ This isn't just about goals and wins; it's about the heart, the passion, and the
 Cristiano Ronaldo is a name known by almost everyone who loves football, from kids to grown-ups. He started playing football a long time ago, and he quickly became one of the best players ever. His journey is full of amazing goals, incredible victories, and moments that made everyone cheer. He has always shown immense dedication to the game.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo is a name known by almost everyone who loves football, from ki
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He has played for some of the biggest clubs in the world and won almost every trophy you can imagine. These Ronaldo career highlights show just how special he is. His speed, his powerful shots, and his famous celebrations have become legendary in the football world. You can easily see why he is considered by many to be the greatest of all time.
@@ -61,6 +65,7 @@ He has played for some of the biggest clubs in the world and won almost every tr
 When Cristiano Ronaldo puts on the jersey for the Portugal national team, it's a huge moment. He's not just a player; he's the captain, the leader, and a symbol of hope for his country. He has played for Portugal in many big tournaments, including multiple World Cups. Each time, he carries the dreams of millions of Portuguese fans on his shoulders.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ When Cristiano Ronaldo puts on the jersey for the Portugal national team, it's a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His journey with the Portugal national team is a big part of his overall World Cup legacy. He has scored more international goals than any other male player in history, which is an absolutely incredible achievement. These moments show his unmatched commitment and love for his homeland. He consistently strives for excellence.

@@ -21,6 +21,7 @@ Cristiano Ronaldo's 1000 goal quest! You might be wondering, can a footballer re
 Join us as we explore what it would mean for `cristiano ronaldo 1000 goals` to become a reality. We will dive into his amazing `Ronaldo career stats` and discuss the path ahead for the man known globally as CR7. It's a quest for immortality, where every single `CR7 goal` brings him closer to an unprecedented `football record`.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Join us as we explore what it would mean for `cristiano ronaldo 1000 goals` to b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Understanding the Immortality Quest: What 1000 Goals Means
@@ -41,6 +43,7 @@ Imagine scoring a goal almost every game for many years. That's what it takes to
 Reaching `cristiano ronaldo 1000 goals` would give him a special `CR1000 status` that no other player might ever achieve. It means he would not just be considered great, but truly beyond compare. This journey is about pushing the limits of what's possible in sports.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Reaching `cristiano ronaldo 1000 goals` would give him a special `CR1000 status`
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why 1000 Goals is Such a Big Deal
@@ -61,6 +65,7 @@ Scoring 1000 goals is like climbing the highest mountain in the world, but in fo
 This `football record` would show that Ronaldo's commitment to excellence is unmatched. It would inspire countless young players around the globe. It would truly solidify his `legendary status` as the greatest goalscorer ever.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This `football record` would show that Ronaldo's commitment to excellence is unm
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Ronaldo's Goal-Scoring Journey: A Look Back at CR7's Incredible Career

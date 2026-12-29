@@ -22,6 +22,7 @@ CR7's historic double incoming!
 You know Cristiano Ronaldo, right? He's one of the greatest football players ever, a real "soccer legend." Imagine him coming to a new team, Al-Nassr in Saudi Arabia. Everyone was super excited, hoping for lots of "Cristiano Ronaldo Al-Nassr trophies."
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ You know Cristiano Ronaldo, right? He's one of the greatest football players eve
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When he first joined, things were a bit tough, and the team was "trophyless" for a while. But guess what? Now, Al-Nassr is chasing something incredible. They are on the verge of a potential "Al-Nassr historic double"! This means winning two big trophies in one season, which would be amazing.
@@ -42,6 +44,7 @@ When he first joined, things were a bit tough, and the team was "trophyless" for
 Can you believe it? Cristiano Ronaldo, the famous "CR7," came to play for Al-Nassr. His arrival made headlines all over the world. People everywhere started talking about the "Saudi Pro League." It was a massive moment for football in the Middle East.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Can you believe it? Cristiano Ronaldo, the famous "CR7," came to play for Al-Nas
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Suddenly, everyone wanted to watch Al-Nassr play. You could feel the excitement building up, knowing a "soccer legend" was on the field. This was more than just a transfer; it was a global event. The focus on "Cristiano Ronaldo Al-Nassr trophies" began immediately.
@@ -62,6 +66,7 @@ Suddenly, everyone wanted to watch Al-Nassr play. You could feel the excitement 
 Cristiano Ronaldo had played for big clubs like Real Madrid and Manchester United. He won so many "Al-Nassr trophies" with them, including the Champions League. Coming to Al-Nassr was a fresh start for him. He wanted to bring his winning mentality to a new league.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Cristiano Ronaldo had played for big clubs like Real Madrid and Manchester Unite
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He joined Al-Nassr with big dreams and an even bigger reputation. His mission was clear: to help the team achieve greatness. You could see his determination right from the start of his "trophy pursuit" in Saudi Arabia.

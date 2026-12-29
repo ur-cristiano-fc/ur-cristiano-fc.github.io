@@ -22,6 +22,7 @@ Ronaldo’nun 2026’te Kaç Golü Var? Maç Maç Güncellenen Gol Sayacı
 Şimdiden herkesin aklında tek bir soru var: Acaba efsane futbolcu Cristiano Ronaldo, 2026 yılında kaç gol atacak? Bu soru, tüm futbolseverlerin heyecanla beklediği büyük bir merak konusu. Biz de bu yazıda, `ronaldo’nun 2026’te kaç golü var` sorusuna bir ön hazırlık yapacak, gelecekteki gollerini nasıl takip edeceğimizi konuşacağız.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Ronaldo’nun 2026’te Kaç Golü Var? Maç Maç Güncellenen Gol Sayacı
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo, futbol dünyasının en büyük yıldızlarından biri olmaya devam ediyor. Onun kariyeri boyunca kırdığı rekorlar ve attığı inanılmaz goller hepimizi büyüledi. Bu yüzden, 2026 yılında da ondan yeni başarılar beklememiz çok doğal bir durum. Onun futbol aşkı ve hırsı asla bitmiyor gibi görünüyor.
@@ -42,6 +44,7 @@ Cristiano Ronaldo, futbol dünyasının en büyük yıldızlarından biri olmaya
 ### Ronaldo'nun 2026 Yılındaki Muhtemel Rolü ve Performansı
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Cristiano Ronaldo, futbol dünyasının en büyük yıldızlarından biri olmaya
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo, yaşına rağmen inanılmaz bir fiziksel form ve motivasyon sergiliyor. Bu durum, onun 2026 yılında da aktif futbol hayatına devam edebileceğine dair güçlü işaretler veriyor. Genç futbolculara taş çıkartan performansıyla adından sıkça söz ettiriyor. Onun sahadaki varlığı bile takımı için büyük bir güç kaynağı oluyor.
@@ -62,6 +66,7 @@ Cristiano Ronaldo, yaşına rağmen inanılmaz bir fiziksel form ve motivasyon s
 Futbol kariyerinde sayısız başarıya imza atan Ronaldo, her zaman en iyisi olmak için çalıştı. Bu hırsı, 2026 yılında da gol yollarında etkili olmasını sağlayabilir. Unutmayın, o sadece bir golcü değil, aynı zamanda bir lider ve bir ilham kaynağıdır. Onun performansı, takımının genel başarısını da doğrudan etkileyecektir.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Futbol kariyerinde sayısız başarıya imza atan Ronaldo, her zaman en iyisi ol
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Maç Maç Güncellenen Gol Sayacı Nasıl Çalışacak?

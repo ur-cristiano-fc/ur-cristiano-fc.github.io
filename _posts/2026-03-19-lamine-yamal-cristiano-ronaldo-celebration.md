@@ -21,6 +21,7 @@ Lamine Yamal Channels Cristiano Ronaldo's Iconic Celebration!
 Have you ever seen a moment on the football pitch that just gives you goosebumps? Imagine a young star, fresh out of the academy, scoring a big goal. Then, in a moment of pure joy, he pays tribute to his hero. That's exactly what happened with Lamine Yamal's CR7 celebration tribute!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Have you ever seen a moment on the football pitch that just gives you goosebumps
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It was a sight that thrilled fans around the world. You watched as the incredibly talented Lamine Yamal made a bold statement. He wasn't just celebrating a goal; he was channeling the spirit of a legend.
@@ -41,6 +43,7 @@ It was a sight that thrilled fans around the world. You watched as the incredibl
 The stadium erupted as Lamine Yamal found the back of the net. It was a crucial `Lamine Yamal goal`, a moment of brilliance that showed his incredible skill. Everyone was on their feet, cheering for the young sensation.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The stadium erupted as Lamine Yamal found the back of the net. It was a crucial 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 But what came next sent shivers down the spine of every football fan. You could see the excitement building in his eyes. He turned, leaped into the air, and landed with a powerful stance.
@@ -61,6 +65,7 @@ With arms outstretched and a loud, confident shout, he performed the `Cristiano 
 ### The Power of the `Siuuu`
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ With arms outstretched and a loud, confident shout, he performed the `Cristiano 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This wasn't just any celebration; it was the famous `Siuuu`. You know the one, right? It's the ultimate signature of Cristiano Ronaldo. Yamal's rendition was spot-on, full of energy and respect.

@@ -22,6 +22,7 @@ CR7 Jr. makes history!
 <h2>CR7's Son Cristiano Jr. Sets Record: Already Outshining His Dad?</h2>
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ CR7 Jr. makes history!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Have you ever wondered what it's like to have a superstar dad? For Cristiano Jr., son of the legendary CR7, life is certainly extraordinary. He is already making big waves in *youth football*, and people are starting to notice his amazing skills. This young *football prodigy* is setting new records, making everyone ask if he could one day be even better than his famous father.
@@ -42,6 +44,7 @@ This article dives into the incredible *Cristiano Jr youth milestone* that has e
 <h3>The Record-Breaking Feat: A New Cristiano Jr Record</h3>
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ This article dives into the incredible *Cristiano Jr youth milestone* that has e
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Young *Cristiano Jr* recently achieved something truly remarkable, a *Cristiano Jr record* that has taken the *Al Nassr academy* by storm. He scored an incredible number of goals in a single season for his *Al Nassr youth team*. This amazing feat highlights his natural talent and hard work on the pitch.
@@ -62,6 +66,7 @@ Imagine scoring so many goals that it becomes a new benchmark for other young pl
 <h4>Unpacking the Ronaldo Son Record</h4>
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Imagine scoring so many goals that it becomes a new benchmark for other young pl
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This particular *Ronaldo son record* is more than just a number; it speaks volumes about his potential. It means he has surpassed previous goal-scoring feats within the *Al Nassr academy* for his age group. This kind of achievement at such a young age is rare and exciting for *soccer youth*.

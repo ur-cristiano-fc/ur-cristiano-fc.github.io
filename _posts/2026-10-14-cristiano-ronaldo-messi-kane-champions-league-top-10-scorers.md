@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Imagine standing next to the two greatest football players of our time. Now, picture yourself scoring goals in the biggest club competition in the world, the UEFA Champions League. That's exactly where Harry Kane finds himself, having just joined the legendary company of Cristiano Ronaldo and Lionel Messi in the Champions League top 10 scorers. It's a truly amazing achievement for any player. You're about to dive into the incredible stories of these `football legends` and understand what makes their `goal scoring records` so special.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine standing next to the two greatest football players of our time. Now, pic
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A New Star Joins the European Elite
@@ -41,6 +43,7 @@ Harry Kane has always been known for his fantastic goal-scoring ability. Recentl
 For a striker, scoring `Champions League goals` is the ultimate test. It means performing against the best teams and players from across Europe. Kane's journey to this exclusive club is a testament to his talent and hard work over the years. You're witnessing history as another name gets etched into the record books.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ For a striker, scoring `Champions League goals` is the ultimate test. It means p
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Harry Kane's Journey to the Top 10
@@ -61,6 +65,7 @@ Harry Kane's path to becoming a `UCL top scorer` has been thrilling to watch. He
 His `Harry Kane CL record` is built on a foundation of clinical finishing and smart movement. Every goal adds to his impressive tally, pushing him higher up the list of `Champions League goals`. It’s not just about scoring, but about scoring when it matters most, in crucial matches.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His `Harry Kane CL record` is built on a foundation of clinical finishing and sm
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Kane’s journey is far from over, and you can expect him to add many more `Champions League goals` to his name. He has shown he belongs among the very best. This milestone is just another chapter in his incredible career story.

@@ -21,6 +21,7 @@ CR7 Makes World Cup History! You just witnessed something truly special in the w
 ## Cristiano Ronaldo Makes World Cup History
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 Makes World Cup History! You just witnessed something truly special in the w
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You heard it right, `Cristiano Ronaldo World Cup history` was made! The stadium roared as Ronaldo achieved a truly `historic achievement`. He showed everyone that he is back and ready to conquer. This moment will be remembered for a very long time.
@@ -41,6 +43,7 @@ He exclaimed "I'm Back!" with so much passion after his incredible performance. 
 ### The Historic Match: Portugal vs. Uzbekistan
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He exclaimed "I'm Back!" with so much passion after his incredible performance. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The match against Uzbekistan was truly unforgettable. You could feel the excitement in the air from the very beginning. Portugal's players were all pumped up and ready to play their best game.
@@ -61,6 +65,7 @@ The `Uzbekistan match` was a showcase of pure skill and teamwork. Portugal displ
 From the first whistle, Portugal looked strong and determined. They kept pushing forward, trying to score goals. Their strategy was clear: attack and win.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ From the first whistle, Portugal looked strong and determined. They kept pushing
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You saw every player giving their absolute best on the field. The energy was contagious, and fans around the world were glued to their screens. It was a beautiful display of `Portugal football` at its finest.

@@ -22,6 +22,7 @@ The thought of `CR7 last World Cup` is both exciting and a little sad for fans. 
 ## The Unstoppable Force: Ronaldo's Enduring Drive
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ The thought of `CR7 last World Cup` is both exciting and a little sad for fans. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is not just a player; he is a force of nature. His dedication to fitness and excellence is legendary, pushing boundaries that many thought impossible for an athlete his age. Even as he approaches his late 30s, his hunger for goals and trophies remains as strong as ever, inspiring millions.
@@ -42,6 +44,7 @@ You might be thinking, "How can someone play at such a high level for so long?" 
 ### Age Is Just a Number: Ronaldo's Current Form
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ You might be thinking, "How can someone play at such a high level for so long?" 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Despite being 39 years old as of 2024, Cristiano Ronaldo continues to perform at a top-tier level. His move to `Al Nassr future` in Saudi Arabia has shown that he still possesses the goal-scoring prowess that made him a global icon. He's been leading the scoring charts, proving that his touch in front of goal is very much alive.
@@ -62,6 +66,7 @@ His international performances for Portugal also speak volumes about his continu
 You see his passion every time he steps onto the field, whether for his club or for Portugal. It's that raw emotion and desire to win that fuels the speculation about his presence in the next World Cup. He simply loves the game and loves to compete at the highest level possible.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ You see his passion every time he steps onto the field, whether for his club or 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Lure of One Last Dance: Why 2026 Matters

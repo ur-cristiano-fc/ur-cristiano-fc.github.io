@@ -24,6 +24,7 @@ The anticipation is electric as Borussia Dortmund prepares to face FC Barcelona 
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -35,6 +36,7 @@ The anticipation is electric as Borussia Dortmund prepares to face FC Barcelona 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In this extensive match preview, we'll cover everything you need to know: team news, player matchups, tactical breakdowns, form analysis, fan expectations, and expert predictions for tonight’s **Dortmund - Barcelona** clash.
@@ -44,6 +46,7 @@ In this extensive match preview, we'll cover everything you need to know: team n
 ## Match Details
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ In this extensive match preview, we'll cover everything you need to know: team n
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 - **Fixture:** Borussia Dortmund vs FC Barcelona  
@@ -69,6 +73,7 @@ In this extensive match preview, we'll cover everything you need to know: team n
 ## Recent Form & Head-to-Head
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -80,6 +85,7 @@ In this extensive match preview, we'll cover everything you need to know: team n
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Borussia Dortmund - Last 5 Matches

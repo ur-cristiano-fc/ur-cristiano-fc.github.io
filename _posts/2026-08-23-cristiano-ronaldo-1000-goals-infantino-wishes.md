@@ -21,6 +21,7 @@ Infantino Backs Cristiano Ronaldo's Epic 1000-Goal Quest!
 CR7 chasing 1000 goals! Imagine reaching a number so big in football, it sounds like something from a video game. That's exactly what legendary striker Cristiano Ronaldo is aiming for. And guess what? The boss of world football, Gianni Infantino, is cheering him on!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 chasing 1000 goals! Imagine reaching a number so big in football, it sounds 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just any goal quest; it's about Cristiano Ronaldo 1000 goals, a truly historic target. FIFA President Gianni Infantino recently shared his excitement about this incredible journey. He believes CR7 can truly achieve this monumental feat.
@@ -41,6 +43,7 @@ This isn't just any goal quest; it's about Cristiano Ronaldo 1000 goals, a truly
 FIFA President Gianni Infantino recently made headlines with his amazing words about Cristiano Ronaldo. He openly expressed his hope and support for Ronaldo's ambitious goal target. Infantino CR7 wishes are very clear: he wants to see the Portuguese superstar reach 1000 career goals.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ FIFA President Gianni Infantino recently made headlines with his amazing words a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Infantino's backing adds a huge layer of importance to this quest. It shows that even the highest authority in football recognizes the incredible talent and dedication of CR7. This kind of praise from the FIFA President truly highlights Cristiano Ronaldo's status as a legendary striker.
@@ -61,6 +65,7 @@ Infantino's backing adds a huge layer of importance to this quest. It shows that
 Cristiano Ronaldo's career goals total is already jaw-dropping, making him one of the greatest to ever play the game. He has scored an unbelievable number of goals for clubs and his country. You have watched him amaze us for years, haven't you?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo's career goals total is already jaw-dropping, making him one o
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 From his early days at Sporting Lisbon to his super successful times at Manchester United, Real Madrid, Juventus, and now Al Nassr, he has always found the back of the net. Each goal contributes to his incredible CR7 goal record. It's truly a sight to behold.

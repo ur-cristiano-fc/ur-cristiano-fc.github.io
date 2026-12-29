@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 CR7: 960 and counting! Can you believe it? The football legend, Cristiano Ronaldo, just did something amazing again. He scored his incredible 960th career goal, helping Al Nassr win their latest match. This superstar keeps breaking "scoring records" and showing everyone why he's a true "soccer icon."
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7: 960 and counting! Can you believe it? The football legend, Cristiano Ronald
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You probably know Cristiano Ronaldo is super good at scoring goals. Well, he just added another fantastic one to his collection, making it his "Cristiano Ronaldo 960th goal." This big moment happened during an exciting "Saudi Pro League" game. It was a goal that helped his team, Al Nassr, secure a really important victory.
@@ -41,6 +43,7 @@ You probably know Cristiano Ronaldo is super good at scoring goals. Well, he jus
 Imagine the crowd cheering super loud as Cristiano Ronaldo gets the ball. He moved so quickly, just like always, and then *bam!* The ball was in the net. That was the amazing "Cristiano Ronaldo 960th goal" that everyone is talking about. It wasn't just any goal; it was a goal that showed his incredible skill and power.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine the crowd cheering super loud as Cristiano Ronaldo gets the ball. He mov
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This special "CR7 Al Nassr goal" helped Al Nassr get another win. You might be wondering about the "Al Nassr score" for this game. It was a great result for them, proving that having a "football legend" like Ronaldo makes a huge difference. Every time he plays, you can feel the excitement in the "Saudi Pro League."
@@ -61,6 +65,7 @@ This special "CR7 Al Nassr goal" helped Al Nassr get another win. You might be w
 Do you know how many "career goals" Cristiano Ronaldo has scored over the years? It's a number that keeps growing, and now it's reached 960! He started playing professionally a long time ago, scoring goals for teams all around the world. Every single one of those "Cristiano Ronaldo career goals" tells a story of hard work and talent.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Do you know how many "career goals" Cristiano Ronaldo has scored over the years?
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 From his early days at Sporting Lisbon to his time at Manchester United, Real Madrid, and Juventus, he's always been a goal-scoring machine. Now, with Al Nassr in the "Saudi Pro League," he continues to add to his amazing tally. You can see why he's considered one of the greatest "soccer icons" ever. His dedication to breaking "scoring records" is simply unmatched.

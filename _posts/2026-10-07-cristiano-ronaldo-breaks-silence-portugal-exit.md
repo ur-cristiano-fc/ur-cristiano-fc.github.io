@@ -21,6 +21,7 @@ specialfeature: "Jersey, Shorts"
 CR7 speaks out! Portugal exit! The football world held its breath, wondering what happened. Now, the superstar himself, Cristiano Ronaldo, has shared his side of the story. You've probably been eager to hear what he had to say.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 speaks out! Portugal exit! The football world held its breath, wondering wha
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This is big **football news** for everyone who loves the sport. The sudden **abrupt departure** from the **Portugal national team**'s **training camp** left many questions. Fans everywhere wanted to know: **why did Ronaldo leave Portugal**?
@@ -41,6 +43,7 @@ This is big **football news** for everyone who loves the sport. The sudden **abr
 When news first broke about Cristiano Ronaldo leaving the **training camp**, it caused a huge stir. Nobody really knew what was going on. It looked like there might be some **Portugal national team drama** brewing.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ When news first broke about Cristiano Ronaldo leaving the **training camp**, it 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 People started guessing all sorts of things. Was **CR7** injured? Was there a problem with the coach or other players? The lack of immediate information made the situation even more mysterious for you and other fans.
@@ -61,6 +65,7 @@ People started guessing all sorts of things. Was **CR7** injured? Was there a pr
 Finally, the moment arrived that everyone was waiting for. Cristiano Ronaldo decided to break his silence. His **Ronaldo statement** came as a relief to many worried supporters. He spoke about his commitment and reasons.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Finally, the moment arrived that everyone was waiting for. Cristiano Ronaldo dec
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You can imagine the excitement when his words started spreading. This was a direct message from **CR7** himself. He wanted to clear the air about his **Cristiano Ronaldo Portugal exit**.

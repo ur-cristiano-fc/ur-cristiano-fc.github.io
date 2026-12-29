@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 CR7's growing influence at Al-Nassr is something everyone is talking about. It's clear that Cristiano Ronaldo is not just a player for the Saudi club. He has become a major force, shaping many important parts of the team. This article will help you understand how much `Cristiano Ronaldo Al-Nassr influence` has grown.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's growing influence at Al-Nassr is something everyone is talking about. It's
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might wonder how one player can have so much power. Well, when that player is Cristiano Ronaldo, things are a little different. His name alone brings a lot of attention and respect to Al-Nassr. Let's explore how his impact goes far beyond just scoring goals.
@@ -41,6 +43,7 @@ You might wonder how one player can have so much power. Well, when that player i
 Do you remember when Cristiano Ronaldo first joined Al-Nassr? It was a massive moment for football around the world. Suddenly, everyone was looking at the `Saudi Pro League`. This move was truly historic.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Do you remember when Cristiano Ronaldo first joined Al-Nassr? It was a massive m
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo didn't just bring his amazing skills on the field. He brought his huge global fame too. This immediately changed how people saw Al-Nassr and the entire league. It was a huge step for Saudi Arabian football.
@@ -61,6 +65,7 @@ His arrival brought new fans and a lot of excitement. People wanted to see the l
 ### More Than Just a Goal Scorer: CR7 Leadership
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His arrival brought new fans and a lot of excitement. People wanted to see the l
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is famous for scoring incredible goals. But at Al-Nassr, you can see he does much more than that. He leads the team in many different ways every single day. This `CR7 leadership` is a big reason for his growing influence.

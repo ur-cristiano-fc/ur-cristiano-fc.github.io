@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Did you hear the big news about **Cristiano Ronaldo Carlos Tevez** friendship? Imagine one of the best players in the world missing an important team match just to say goodbye to a good friend. You might wonder why **cristiano ronaldo al nassr** star player would skip playing for his club team. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Did you hear the big news about **Cristiano Ronaldo Carlos Tevez** friendship? I
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The main reason is that true friendship in football is stronger than any club game. **CR7 Al Nassr match** schedules can be very busy, but family and old friends always come first for him. You are going to read all about this exciting trip and how it made headlines everywhere.
@@ -41,6 +43,7 @@ If you love football, you know that players do not usually leave their teams dur
 ## The Big Request: Leaving Al Nassr Behind
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ If you love football, you know that players do not usually leave their teams dur
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Have you ever wanted to do something nice for your best friend? **Ronaldo request** to his club managers surprised a lot of football fans around the world. He asked his team if he could fly away to attend a very special event for his former teammate.
@@ -61,6 +65,7 @@ In the latest **Al Nassr news**, people talked about how the coach and club owne
 When you look at **cristiano ronaldo argentina** connections, you see they go back many years. These two football legends played together and shared amazing moments on the pitch. You can see how much respect they still have for each other today.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ When you look at **cristiano ronaldo argentina** connections, you see they go ba
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Remembering the Good Old Days at Manchester United

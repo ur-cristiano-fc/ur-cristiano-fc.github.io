@@ -21,6 +21,7 @@ CR7 hits the big screen! Get ready to see your favorite football legend, Cristia
 ## The Pitch for Picture: Cristiano Ronaldo's Epic Acting Debut
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 hits the big screen! Get ready to see your favorite football legend, Cristia
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You've watched him score incredible goals, lead teams to victory, and break countless records. Now, prepare to watch Cristiano Ronaldo take on a challenge that's completely different: acting. The buzz is real, and the excitement for Cristiano Ronaldo's acting debut is truly massive. This isn't just a small cameo; we're talking about a significant step into the world of movies.
@@ -41,6 +43,7 @@ Imagine seeing CR7 Hollywood style, not with a football at his feet, but with a 
 ### From Green Fields to Green Screen: Why Now?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine seeing CR7 Hollywood style, not with a football at his feet, but with a 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many wonder why Cristiano Ronaldo, at the peak of his fame, would choose to enter the demanding world of acting. For years, he's been a performer on the field, captivating millions with his skill and charisma. This natural stage presence might be a perfect fit for the camera.
@@ -61,6 +65,7 @@ He has always been someone who pushes boundaries and seeks new challenges. Stepp
 ## The Mastermind Behind the Camera: Matthew Vaughn's Project
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He has always been someone who pushes boundaries and seeks new challenges. Stepp
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When you hear about a major star making an acting debut, you often wonder who is directing them. For Cristiano Ronaldo's big screen venture, a name that's making waves is Matthew Vaughn. He's a director famous for making super cool, action-packed, and often very stylish movies that you probably love.

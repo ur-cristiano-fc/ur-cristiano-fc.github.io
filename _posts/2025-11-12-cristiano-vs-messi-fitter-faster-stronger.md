@@ -22,6 +22,7 @@ The debate between **Cristiano Ronaldo and Lionel Messi** is one of the most ico
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ The debate between **Cristiano Ronaldo and Lionel Messi** is one of the most ico
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The rivalry of *Cristiano vs Messi* extends far beyond trophies and goals — it’s also about endurance, power, and physical excellence. Cristiano Ronaldo, known for his exceptional athleticism, is often praised as a machine of precision and fitness. Lionel Messi, on the other hand, combines agility, quickness, and technical brilliance that make him unstoppable.
@@ -42,6 +44,7 @@ Fans often search: **“Ronaldo vs Messi who is best?”** — but when it comes
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Fans often search: **“Ronaldo vs Messi who is best?”** — but when it comes
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Fitness Profile: Cristiano Ronaldo
@@ -62,6 +66,7 @@ Cristiano Ronaldo is widely recognized as one of the fittest athletes on the pla
 **Key Fitness Features:**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Cristiano Ronaldo is widely recognized as one of the fittest athletes on the pla
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 * **Body Fat Percentage:** Around 7%

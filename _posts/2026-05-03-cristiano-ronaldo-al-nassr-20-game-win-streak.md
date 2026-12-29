@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 CR7's 20-Game Win Streak! Can you believe it? Cristiano Ronaldo, the football superstar, has been absolutely incredible. He's helping his team, Al Nassr, achieve something truly special. They are on an amazing 20-game **Ronaldo Al Nassr win streak** that has everyone talking.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's 20-Game Win Streak! Can you believe it? Cristiano Ronaldo, the football su
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It’s like magic watching him play, isn't it? Every time he steps onto the field, something exciting happens. This incredible run shows just how much impact one player can have on an entire team. You're about to dive deep into this fantastic journey with Al Nassr.
@@ -41,6 +43,7 @@ It’s like magic watching him play, isn't it? Every time he steps onto the fiel
 Do you remember when Ronaldo first joined Al Nassr FC? It felt like a massive change for Saudi Arabian football. People wondered if he could still perform at his best. But CR7 proved everyone wrong, and then some!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Do you remember when Ronaldo first joined Al Nassr FC? It felt like a massive ch
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His arrival brought a new energy to the club. Suddenly, more eyes were on the team and the entire Saudi Pro League. It was clear from the beginning that things were going to be different.
@@ -61,6 +65,7 @@ His arrival brought a new energy to the club. Suddenly, more eyes were on the te
 The **Ronaldo Al Nassr win streak** didn't just happen overnight. It was built game by game, with hard work and determination. Every player contributed to this incredible run of form.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The **Ronaldo Al Nassr win streak** didn't just happen overnight. It was built g
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine winning game after game after game, without stopping! That's what Al Nassr has been doing. It's a testament to their dedication and the brilliant guidance of their coaches.

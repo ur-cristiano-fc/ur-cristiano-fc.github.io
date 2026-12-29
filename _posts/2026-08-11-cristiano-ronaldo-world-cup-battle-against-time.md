@@ -21,6 +21,7 @@ Cristiano Ronaldo's Last Dance? World Cup Battle Against Time.
 Ronaldo's Final World Cup? It's a question on every football fan's mind as we think about the incredible career of a true football legend. You've watched him score amazing goals and win so many trophies for club and country. Now, we wonder if we've seen his last moments on the biggest international stage.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo's Final World Cup? It's a question on every football fan's mind as we th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article dives deep into Cristiano Ronaldo World Cup legacy, looking at his past performances and what the future might hold. We'll explore his battle against time, his amazing career longevity, and what makes his CR7 legacy so special. Get ready to explore the journey of one of the greatest players ever.
@@ -41,6 +43,7 @@ This article dives deep into Cristiano Ronaldo World Cup legacy, looking at his 
 You might be asking yourself, "Is this truly the end of an era for Cristiano Ronaldo on the World Cup stage?" It's a powerful thought, considering everything he has achieved. The question of his participation in future tournaments hangs in the air, sparking many discussions.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might be asking yourself, "Is this truly the end of an era for Cristiano Ron
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Every football fan around the globe feels this uncertainty. We've become accustomed to seeing him leading the Portugal national team. His presence always adds an extra layer of excitement to any competition.
@@ -61,6 +65,7 @@ Every football fan around the globe feels this uncertainty. We've become accusto
 Thinking about Ronaldo age football really highlights the incredible feats he has achieved. Most players start to slow down in their early thirties, but not him. He has defied expectations for years.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Thinking about Ronaldo age football really highlights the incredible feats he ha
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 At an age when many football legends have retired, Cristiano Ronaldo continued to play at the highest level. This dedication shows his amazing commitment to the sport. It's a testament to his unique training and lifestyle.

@@ -24,6 +24,7 @@ Cristiano Ronaldo follows a structured **diet plan** built around **lean protein
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -35,6 +36,7 @@ Cristiano Ronaldo follows a structured **diet plan** built around **lean protein
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Introduction
@@ -45,6 +47,7 @@ For Ronaldo, food is not simply something to enjoy; it is **fuel**. Every meal i
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -56,6 +59,7 @@ For Ronaldo, food is not simply something to enjoy; it is **fuel**. Every meal i
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Ronaldo’s Diet Philosophy
@@ -75,6 +79,7 @@ His diet contains balanced portions of:
 - Plenty of water to maintain hydration and performance
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -86,6 +91,7 @@ His diet contains balanced portions of:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 <div class="card-affiliate">

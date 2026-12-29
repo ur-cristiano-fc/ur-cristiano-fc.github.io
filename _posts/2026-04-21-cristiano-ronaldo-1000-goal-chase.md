@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 ## CR7 1000 Goal Quest: An Amazing Journey Begins!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Dimmable Lamp"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine hitting a football so hard and so perfectly that it flies right into the net! That's what Cristiano Ronaldo does best. He recently scored his incredible 970th goal, bringing him even closer to a super-duper special number: 1,000 goals in his career. This chase for **Cristiano Ronaldo 1000 goals** is one of the most exciting things happening in football right now!
@@ -41,6 +43,7 @@ It's like he's on a treasure hunt, and the treasure is a thousand goals. Every t
 ### The Magic of Goal Number 970!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It's like he's on a treasure hunt, and the treasure is a thousand goals. Every t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Do you remember that amazing moment when Cristiano Ronaldo scored his 970th goal? It was a fantastic shot, showing everyone why he's one of the best players ever. This goal wasn't just any goal; it was a big step towards reaching a number that very few footballers have ever dreamed of.
@@ -61,6 +65,7 @@ Scoring his 970th goal meant adding another point to his already huge **Cristian
 It happened in a recent match, maybe for his team Al Nassr, and it was a moment of pure excitement. The crowd roared, his teammates celebrated, and you could almost hear the world talking about **Cristiano Ronaldo 1000 goals** again. Every single one of his **Cristiano Ronaldo goals** adds to a legend that will be remembered forever.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ It happened in a recent match, maybe for his team Al Nassr, and it was a moment 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## How Many Goals Has CR7 Scored So Far? A Look at His Amazing Record!

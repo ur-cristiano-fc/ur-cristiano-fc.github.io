@@ -21,6 +21,7 @@ CR7's Last Dance Begins
 ## Cristiano Ronaldo's Last Dance: Soccer Legend Announces Retirement
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's Last Dance Begins
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Get ready to feel a mix of emotions, because a truly unforgettable chapter in soccer is nearing its end. The news is out, and it's something many of us have been dreading. **Cristiano Ronaldo retirement** has been officially announced, marking the beginning of the final act for one of the greatest athletes to ever grace the pitch. You're about to witness history unfold as a **soccer legend career** draws to a close.
@@ -41,6 +43,7 @@ This isn't just any **football retirement news**; it's the departure of a titan.
 ### The Moment We Heard: Ronaldo Retirement News
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This isn't just any **football retirement news**; it's the departure of a titan.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The world of football stood still as the announcement came. Sources close to the player, along with official statements, confirmed the impending **Cristiano Ronaldo retirement**. This news has sent shockwaves, but also a wave of appreciation across the globe. Everyone is now wondering: **is Cristiano Ronaldo retiring** truly happening?
@@ -61,6 +65,7 @@ Indeed, it is. The specific timeline for **when is Ronaldo retiring** points to 
 You might be feeling sad, excited, or maybe even a bit of both. This is an emotional moment for anyone who loves the beautiful game. Let's delve into the journey of this remarkable athlete.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You might be feeling sad, excited, or maybe even a bit of both. This is an emoti
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Look Back at an Unforgettable Soccer Legend Career

@@ -21,6 +21,7 @@ specialfeature: "Wall Decoration"
 Have you ever wondered if your biggest hero would ever notice you? Imagine being a child, going through a really tough time, and having a simple wish. Now, imagine that wish reaching one of the most famous people on Earth. This is a true story about **Cristiano Ronaldo kindness** that will warm your heart.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Have you ever wondered if your biggest hero would ever notice you? Imagine being
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It shows that even global superstars have a deep sense of compassion. CR7, as he's known, is not just a football legend; he’s also a champion of kindness. Get ready to discover **CR7's incredible act of kindness**.
@@ -41,6 +43,7 @@ It shows that even global superstars have a deep sense of compassion. CR7, as he
 Life can sometimes throw very difficult challenges our way. For one young fan in Venezuela, a natural disaster changed everything. An **earthquake survivor Venezuela** found himself in a truly devastating situation. Homes were destroyed and futures felt uncertain.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Life can sometimes throw very difficult challenges our way. For one young fan in
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The boy, like many children around the world, found comfort in football. His hero was, of course, Cristiano Ronaldo. Football can be a powerful source of hope when things are tough.
@@ -61,6 +65,7 @@ He probably never dreamed that his hero would one day touch his life. This is wh
 ### A Simple Wish: The Ronaldo Sticker
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He probably never dreamed that his hero would one day touch his life. This is wh
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Amidst all the chaos and sadness, this young boy had a small, pure wish. He didn't ask for a new house or a lot of money. His biggest desire was for a sticker of his idol, Cristiano Ronaldo. A simple sticker can mean the world to a child, especially when everything else feels lost.

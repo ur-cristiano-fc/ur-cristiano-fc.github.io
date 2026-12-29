@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Imagine a young boy growing up on a small island, dreaming big. That was Cristiano Ronaldo, born in Madeira, Portugal. His early days showed incredible talent and a burning desire to succeed. This was the very start of his amazing **Ronaldo career**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine a young boy growing up on a small island, dreaming big. That was Cristia
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He began his professional journey with Sporting CP, a big club in Portugal. Even as a teenager, you could see he was special on the field. People quickly noticed his speed, his fancy dribbling, and his powerful shots. This early promise set the stage for all his future **CR7 achievements**.
@@ -41,6 +43,7 @@ He began his professional journey with Sporting CP, a big club in Portugal. Even
 In 2003, a famous manager, Sir Alex Ferguson, brought him to Manchester United. This was a huge step for the young player, moving to one of the biggest clubs in the world. He wore the famous number 7 shirt, which later became his iconic 'CR7' nickname. You can learn more about his time there on the [Manchester United official website](https://www.manutd.com/).
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ In 2003, a famous manager, Sir Alex Ferguson, brought him to Manchester United. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 At Manchester United, you saw Cristiano Ronaldo grow from a tricky winger into a complete football player. He won his first FA Cup, then the Premier League title multiple times. His skills became sharper, and his goal-scoring ability started to really stand out. He was truly becoming a **Manchester United legend**.
@@ -61,6 +65,7 @@ One of his biggest early **CR7 achievements** came in 2008 when he helped Manche
 ## Real Madrid: A Goal-Scoring Phenomenon
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ One of his biggest early **CR7 achievements** came in 2008 when he helped Manche
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In 2009, Cristiano Ronaldo made a record-breaking move to Real Madrid in Spain. This was a monumental transfer that shocked the football world. He was now tasked with leading one of the most famous clubs on the planet. You can explore Real Madrid's history on their [official website](https://www.realmadrid.com/).

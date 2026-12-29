@@ -21,6 +21,7 @@ Ronaldo takes B.O.A.T. lead! Can you believe it? The football world is buzzing, 
 For years, the Messi vs Ronaldo GOAT debate has captivated fans, creating one of the most exciting football rivalry stories ever. Now, a fresh look at their incredible careers shows Cristiano Ronaldo B.O.A.T. title status is stronger than ever. Let's dive into why many now believe he is pulling ahead of his eternal rival, Lionel Messi.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ For years, the Messi vs Ronaldo GOAT debate has captivated fans, creating one of
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## What Does the B.O.A.T. Title Actually Mean?
@@ -41,6 +43,7 @@ Have you ever heard someone call a player the "GOAT"? It stands for "Greatest Of
 When we talk about who is the greatest footballer, it’s not just about who scores the most goals. It's about leadership, impact on big games, and shining brightly across different teams and leagues. It truly means being a soccer legend that stands above the rest.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ When we talk about who is the greatest footballer, it’s not just about who sco
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many things factor into this special title, including individual accolades, team trophies, and even how a player inspires others. It's a blend of raw talent, hard work, and pure football magic. This is why the Cristiano Ronaldo B.O.A.T. title discussion is so exciting right now.
@@ -61,6 +65,7 @@ Many things factor into this special title, including individual accolades, team
 Cristiano Ronaldo's journey has been nothing short of spectacular. He began his professional career with Sporting CP, quickly showing glimpses of his incredible talent. Moving to Manchester United, he truly started to become a global superstar.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo's journey has been nothing short of spectacular. He began his 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His time at Real Madrid cemented his place as one of the greatest ever, where he broke countless records. Now, playing in Saudi Arabia, he continues to score goals and prove his enduring class. His continuous impact in different leagues highlights his special Ronaldo B.O.A.T. status.

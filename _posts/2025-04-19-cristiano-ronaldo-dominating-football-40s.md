@@ -23,6 +23,7 @@ In the summer of 1996, a scrawny kid from Madeira named **Cristiano Ronaldo** st
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ In the summer of 1996, a scrawny kid from Madeira named **Cristiano Ronaldo** st
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 “He dominated the environment,” recalled Aurélio Pereira, Sporting’s youth director. “He shouted, gave orders, and all the other kids looked at him as a rare thing.” Fast forward to February 2025, and **Cristiano Ronaldo** celebrated his 40th birthday not as a retired legend but as a still-thriving superstar, banging in goals for Al-Nassr and captaining Portugal. With 923 career goals and counting, he’s chasing the unthinkable: 1,000 goals. 
@@ -43,6 +45,7 @@ How does **Cristiano Ronaldo**, at an age when most players have long hung up th
 ## The Making of a Legend: Ronaldo’s Early Days
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ How does **Cristiano Ronaldo**, at an age when most players have long hung up th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 **Cristiano Ronaldo** wasn’t born with a silver spoon. Growing up in Funchal, Madeira, he shared a cramped home with his parents and three siblings. His father, Dinis, struggled with alcoholism and died when Ronaldo was 20, a loss that shaped his resilience. Football was his escape. At seven, he joined Andorinha, where his father worked, and his talent shone early. By 12, he left home for Sporting CP’s academy, a move that tested his resolve. “I cried every day,” Ronaldo later admitted, recalling the loneliness of leaving his family.
@@ -63,6 +67,7 @@ But **Cristiano Ronaldo** thrived under pressure. At Sporting, coaches noted his
 ## The Evolution: From Flair to Finisher
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ But **Cristiano Ronaldo** thrived under pressure. At Sporting, coaches noted his
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 

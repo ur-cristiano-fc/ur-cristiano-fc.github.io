@@ -21,6 +21,7 @@ CR7's Final Season Looms.
 Cristiano Ronaldo is more than just a footballer; he's a global icon, a legend, and for many, the `greatest of all time`. Every time he steps onto the pitch, you expect magic. But as he gets older, a big question pops up in every fan's mind: `Is Cristiano Ronaldo retiring`?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Cristiano Ronaldo is more than just a footballer; he's a global icon, a legend, 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This question feels heavy, doesn't it? We're all wondering if the upcoming season might be `Cristiano Ronaldo retirement` season, his "last dance" before hanging up his boots. You're not alone in thinking about `when will cristiano ronaldo retire`. Let's explore what the future might hold for the man, the myth, the legend.
@@ -41,6 +43,7 @@ This question feels heavy, doesn't it? We're all wondering if the upcoming seaso
 It's a hot topic among `football legends` discussions. Ronaldo is now in his late 30s, an age where most players have already retired. Yet, he continues to play at a high level. You've probably seen `ronaldo last season news` articles or heard whispers about `CR7 career end`.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It's a hot topic among `football legends` discussions. Ronaldo is now in his lat
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many of us can't imagine football without him. His sheer dedication to the sport is something you rarely see. But even the best have to stop someday, and that day might be closer than we think.
@@ -61,6 +65,7 @@ Many of us can't imagine football without him. His sheer dedication to the sport
 To understand the weight of `Cristiano Ronaldo retirement` talks, you need to remember his amazing journey. His `Ronaldo career` is like a storybook, filled with incredible moments and jaw-dropping `Ronaldo achievements`. You probably have your own favourite memories of him.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ To understand the weight of `Cristiano Ronaldo retirement` talks, you need to re
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Humble Beginnings in Portugal

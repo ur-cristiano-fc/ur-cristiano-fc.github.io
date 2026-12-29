@@ -23,6 +23,7 @@ This article provides an in-depth, updated breakdown of **Cristiano Ronaldo’s 
 Whether you’re a fan tracking milestones or a researcher compiling stats, this guide answers the key question: **How many goals has Cristiano Ronaldo scored so far — and where did they come from?**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Whether you’re a fan tracking milestones or a researcher compiling stats, this
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -43,6 +45,7 @@ Whether you’re a fan tracking milestones or a researcher compiling stats, this
 Tracking Cristiano Ronaldo’s goals is not just about numbers — it’s about measuring a career that has reshaped modern football. Goals tell the story of adaptability, longevity, and sustained excellence across leagues and eras. In 2025 Ronaldo continued to add to his tally, reinforcing his place among the game’s all-time top scorers.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ Tracking Cristiano Ronaldo’s goals is not just about numbers — it’s about 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -63,6 +67,7 @@ Tracking Cristiano Ronaldo’s goals is not just about numbers — it’s about 
 Below is the headline figure that most readers search for when they type the keyword **"cristiano ronaldo total goals":**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Below is the headline figure that most readers search for when they type the key
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 * **Career total (club + country):** *950 goals*.

@@ -21,6 +21,7 @@ You might have heard about Cristiano Ronaldo, one of the best football players e
 Well, guess what? He's done even more than that! Cristiano Ronaldo has been absolutely amazing for Al-Nassr. He's not just scoring goals; he's helping the team achieve incredible things. You are about to discover how Cristiano Ronaldo propelled Al-Nassr to a historic **Cristiano Ronaldo Al-Nassr record**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Well, guess what? He's done even more than that! Cristiano Ronaldo has been abso
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo: Lifting Al-Nassr to New Heights
@@ -41,6 +43,7 @@ When Cristiano Ronaldo joined Al-Nassr, it wasn't just another transfer; it was 
 You could see the difference right away in the team's spirit and performance. The players around him seemed to grow, playing with more confidence and skill. This amazing **Ronaldo impact** started shaping Al-Nassr into a formidable force. Everyone wanted to be better, pushing for new levels of excellence.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You could see the difference right away in the team's spirit and performance. Th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Historic Winning Streak Begins
@@ -61,6 +65,7 @@ Al-Nassr's journey to their historic **Cristiano Ronaldo Al-Nassr record** was b
 You could feel the energy building with each victory. The fans were ecstatic, and the players were hungry for more success. This **Al-Nassr winning run** showed everyone that Al-Nassr was a team to be reckoned with. They were setting a new standard for **league success**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You could feel the energy building with each victory. The fans were ecstatic, an
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### Setting New **Saudi Pro League Records**

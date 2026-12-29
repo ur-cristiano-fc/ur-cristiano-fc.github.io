@@ -21,6 +21,7 @@ Cristiano Ronaldo to Man Utd Again? Red Devils Eye Blockbuster Return!
 ## CR7 back to Old Trafford?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Cristiano Ronaldo to Man Utd Again? Red Devils Eye Blockbuster Return!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine the roar, the electric atmosphere, and the sight of a legendary number 7 gracing the pitch once more. That's the exciting thought currently buzzing around football fans worldwide. Could we truly see **Cristiano Ronaldo Man Utd return** for another sensational spell?
@@ -41,6 +43,7 @@ This isn't just a wild dream; whispers are growing louder, making this the most 
 ## The Whispers Begin: A GiveMeSport Rumour
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This isn't just a wild dream; whispers are growing louder, making this the most 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The latest wave of speculation around the **CR7 transfer saga** has been largely fueled by recent reports. Specifically, a **GiveMeSport rumour** has ignited the football world. You can almost hear the collective gasp of surprise and excitement from supporters.
@@ -61,6 +65,7 @@ This particular report suggested that a truly incredible move could be on the ca
 Such news always gets fans talking about the possibility of another **Old Trafford return**. It's a testament to the enduring appeal of this **football legend**. The idea of him back in red is incredibly powerful.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Such news always gets fans talking about the possibility of another **Old Traffo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why Now? Ronaldo's Future and the Lure of Old Trafford

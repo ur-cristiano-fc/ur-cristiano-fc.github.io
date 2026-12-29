@@ -22,6 +22,7 @@ Catch CR7 in action tonight! Are you ready to see your favorite football star sc
 Get ready for the big **Saudi Super Cup final** happening very soon. This guide will show you how to enjoy every single moment of the **Cristiano Ronaldo Saudi Super Cup** match.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Get ready for the big **Saudi Super Cup final** happening very soon. This guide 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why You Cannot Miss the Big Game
@@ -42,6 +44,7 @@ The excitement is building up for the massive **Al-Nassr vs Al-Ahli** showdown. 
 You will witness history as the legendary striker fights for another huge trophy. Make sure you know how to **watch Cristiano Ronaldo** before the referee blows the opening whistle.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ You will witness history as the legendary striker fights for another huge trophy
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## What is the Saudi Super Cup?
@@ -62,6 +66,7 @@ The Saudi Super Cup is a super fun football tournament in Saudi Arabia. The best
 This year, the stakes are higher than ever before. Your favorite team needs your support from home.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ This year, the stakes are higher than ever before. Your favorite team needs your
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Meet Your Team: Al-Nassr

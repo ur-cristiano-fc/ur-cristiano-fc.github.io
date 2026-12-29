@@ -21,6 +21,7 @@ CR7 is married!
 ## Our King is Married! Cristiano Ronaldo & Georgina Rodríguez Tie the Knot
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 is married!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This is the news you’ve all been waiting for, and it’s finally here! Our favorite `soccer superstar`, Cristiano Ronaldo, has officially tied the knot with his lovely partner, Georgina Rodríguez. Can you believe it? The `Cristiano Ronaldo wedding` is real, and we couldn't be happier for them.
@@ -41,6 +43,7 @@ This special day marks a beautiful new chapter for the happy couple. It's a `cel
 ### The Big Day Has Arrived! Celebrating a Beautiful `Celebrity Marriage`
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This special day marks a beautiful new chapter for the happy couple. It's a `cel
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The air is buzzing with excitement as everyone celebrates this incredible news. Our king, Cristiano Ronaldo, known for his amazing goals, has scored the biggest goal of his life. He has officially said "I do" to `Georgina Rodríguez`. You must be so thrilled to hear this wonderful update.
@@ -61,6 +65,7 @@ This `celebrity marriage` is a heartwarming story that shows love truly wins. It
 ### A Look Back at Their Love Story: How `Cristiano Ronaldo` Met `Georgina Rodríguez`
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This `celebrity marriage` is a heartwarming story that shows love truly wins. It
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Do you remember when Cristiano Ronaldo first met Georgina? Their love story began in a very sweet way, proving that even superheroes find love in everyday places. `Georgina Rodríguez` was working in a Gucci store in Madrid when their paths crossed. It was love at first sight for both of them.

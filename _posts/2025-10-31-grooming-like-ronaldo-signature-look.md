@@ -23,6 +23,7 @@ Cristiano Ronaldo is not only known for his record-breaking goals but also for h
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo is not only known for his record-breaking goals but also for h
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In this article, we break down how you can recreate Cristiano Ronaldo’s signature look — including his grooming habits, haircare routine, skincare secrets, and even the confidence that completes his appearance.
@@ -43,6 +45,7 @@ In this article, we break down how you can recreate Cristiano Ronaldo’s signat
 ## Introduction: Why Cristiano Ronaldo’s Grooming Style Is Iconic
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ In this article, we break down how you can recreate Cristiano Ronaldo’s signat
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When you think of Cristiano Ronaldo, you think of excellence — on and off the pitch. The Portuguese star is more than just a football legend; he’s a global fashion and grooming icon. Whether he’s stepping onto the field or gracing the red carpet, Ronaldo’s polished, camera-ready look never fails to impress. But what exactly goes into achieving his level of style? Let’s dive deep into his grooming secrets and explore how you can replicate his signature look.
@@ -63,6 +67,7 @@ When you think of Cristiano Ronaldo, you think of excellence — on and off the 
 ## The Foundation of Ronaldo’s Look: Fitness and Discipline
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ When you think of Cristiano Ronaldo, you think of excellence — on and off the 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo’s grooming routine starts with his commitment to fitness. His toned physique and glowing skin are the results of strict discipline in training, diet, and recovery.

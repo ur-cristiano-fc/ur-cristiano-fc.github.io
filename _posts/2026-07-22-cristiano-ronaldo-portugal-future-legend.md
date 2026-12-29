@@ -21,6 +21,7 @@ It's a huge question, and one that makes everyone excited. We are looking for th
 ## Portugal's Unforgettable Icon: The Shadow of CR7
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ It's a huge question, and one that makes everyone excited. We are looking for th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is more than just a player; he is a global phenomenon. He has broken records and won so many trophies with the *Portugal national team*. From winning the Euro in 2016 to the Nations League, his impact is unmatched. You can see his passion every time he steps onto the field.
@@ -41,6 +43,7 @@ His incredible journey has inspired millions of kids around the world. Ronaldo h
 Finding a *football successor* for someone so great is a massive challenge. It's not just about scoring goals, but about inspiring a whole nation. No single player can simply replace him entirely. The task is immense, but Portugal always seems to find new stars.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Finding a *football successor* for someone so great is a massive challenge. It's
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Secret Garden of Talent: Portugal's Endless Flow
@@ -61,6 +65,7 @@ Portugal has always been a special place for football. Many incredible players h
 There are fantastic academies and coaches all over Portugal. These places help kids learn to play beautiful football from a very young age. They teach them skills, teamwork, and how to be resilient. This constant flow creates the *Portugal next generation football* we see today.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ There are fantastic academies and coaches all over Portugal. These places help k
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This commitment to developing players is why the *future of Portuguese football* always looks bright. Even after a huge star like Ronaldo, you can feel confident. New players are always ready to step up and make their mark. The conveyor belt of talent never stops running.

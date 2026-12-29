@@ -23,6 +23,7 @@ Cristiano Ronaldo isn't just a football legend — he's also a proud and devoted
 In this heartfelt journey, we explore how Ronaldo balances his iconic career with raising his beautiful children, showering them with love, teaching them life lessons, and creating unforgettable memories. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ In this heartfelt journey, we explore how Ronaldo balances his iconic career wit
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -43,6 +45,7 @@ If you’ve ever searched for *"Ronaldo kids"* or *"Cristiano Ronaldo fatherhood
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ If you’ve ever searched for *"Ronaldo kids"* or *"Cristiano Ronaldo fatherhood
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo’s Journey into Fatherhood
@@ -63,6 +67,7 @@ Cristiano Ronaldo’s life changed forever in 2010 when he became a father for t
 ### Ronaldo’s First Child: Cristiano Ronaldo Jr.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Cristiano Ronaldo’s life changed forever in 2010 when he became a father for t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### Birth and Early Life

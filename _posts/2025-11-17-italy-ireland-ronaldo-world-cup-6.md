@@ -22,6 +22,7 @@ World Cup qualification is heating up once again. Italy risk missing another maj
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ World Cup qualification is heating up once again. Italy risk missing another maj
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why Is Cristiano Ronaldo Set for a Record 6th World Cup?
@@ -42,6 +44,7 @@ Cristiano Ronaldo is expected to reach his **sixth World Cup** because he remain
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Cristiano Ronaldo is expected to reach his **sixth World Cup** because he remain
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Italy in Trouble Again — Why They Are at Risk
@@ -62,6 +66,7 @@ Italy, the four-time World Cup champions, are once again struggling in the quali
 ### Key Reasons for Italy’s Danger
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Italy, the four-time World Cup champions, are once again struggling in the quali
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 * Unstable attacking structure

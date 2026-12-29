@@ -21,6 +21,7 @@ CR7 taking control?
 Big news is buzzing around Saudi Arabia, and it’s all about a name you know well: Cristiano Ronaldo. There are whispers and exciting talks about a "new plan" for the football superstar at Al-Nassr. This isn't just about him scoring goals anymore, which he still does brilliantly.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Big news is buzzing around Saudi Arabia, and it’s all about a name you know we
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many believe his future involves much more than just being a player. You might be wondering, what exactly are these "Cristiano Ronaldo Al-Nassr roles" everyone is talking about? Let's dive into the fascinating possibilities.
@@ -41,6 +43,7 @@ Many believe his future involves much more than just being a player. You might b
 You've probably seen all the "Cristiano Ronaldo Al-Nassr news" flooding your feeds lately. It's clear that his presence has totally changed the game in the Saudi Pro League. Since he arrived, more eyes than ever are watching football in Saudi Arabia.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You've probably seen all the "Cristiano Ronaldo Al-Nassr news" flooding your fee
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 But the latest buzz goes beyond his amazing performances on the field. There’s a strong feeling that the club wants to use his incredible experience and leadership in new ways. This could mean a big "Ronaldo new role" is on the horizon, shaping not just his career but the whole club's future.
@@ -61,6 +65,7 @@ But the latest buzz goes beyond his amazing performances on the field. There’s
 The football world is constantly changing, and clubs are always looking for an edge. For Al-Nassr, having a "football legend" like Ronaldo is a golden opportunity. You can imagine the impact he has on his teammates just by being there.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The football world is constantly changing, and clubs are always looking for an e
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Now, imagine that influence growing even bigger, reaching into how the team is managed and even how the club is run. This is exactly what the exciting rumors suggest. It's a testament to his unique standing in the sport.

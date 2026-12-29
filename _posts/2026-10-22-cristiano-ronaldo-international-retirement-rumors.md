@@ -21,6 +21,7 @@ Is This The End? Cristiano Ronaldo's International Future Uncertain
 Ronaldo's international curtain call? That's the big question on everyone's mind right now. We've seen him score amazing goals and lead his country to glory for so long. But now, whispers are growing louder about `Cristiano Ronaldo international retirement` from the `portugal national team`.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo's international curtain call? That's the big question on everyone's mind
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might be wondering, "Will `Cristiano Ronaldo` retire?" It's a huge topic that many fans are discussing. His amazing `international football career` has been filled with incredible moments, making his future a really big deal. Let's dive into why everyone is talking about this and what it could mean.
@@ -41,6 +43,7 @@ We'll look at all the rumors, the comments, and what might happen next for this 
 ## The Journey So Far: A Look at Ronaldo's Incredible International Career
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ We'll look at all the rumors, the comments, and what might happen next for this 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You know Cristiano Ronaldo as a true football superstar. His `international football career` with the `Portugal national team` has been nothing short of amazing, inspiring millions around the world. He started playing for Portugal when he was just a teenager, and quickly became their brightest star.
@@ -61,6 +65,7 @@ He holds countless records, like being the top male goal scorer in international
 From winning Euro 2016 to the UEFA Nations League, he has led Portugal to their biggest triumphs. These victories weren't just about him; they were about a whole nation celebrating because of his leadership and incredible skills. Every time he stepped onto the pitch for Portugal, you knew something exciting was about to happen.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ From winning Euro 2016 to the UEFA Nations League, he has led Portugal to their 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His passion and dedication to the `Portugal national team` have always been clear for everyone to see. He always plays with his heart on his sleeve, giving everything for his country. It's this dedication that makes the thought of `Cristiano Ronaldo international retirement` so impactful.

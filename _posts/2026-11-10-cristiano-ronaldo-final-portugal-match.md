@@ -21,6 +21,7 @@ A legend's final bow. Imagine watching your favourite superhero, a true titan of
 You've probably cheered for him countless times, seen his amazing goals, and watched him lead his team. Today, we're going to journey back and remember that special, emotional day. It was a day that added another chapter to an incredible **Ronaldo career** and forever etched his name deeper into **Portugal football history**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You've probably cheered for him countless times, seen his amazing goals, and wat
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Anticipation: A Nation Holds Its Breath
@@ -41,6 +43,7 @@ Before the game even began, you could feel something special in the air. Whisper
 Every corner of the world was buzzing, wondering if this legendary player was nearing the end of his amazing journey. The global spotlight was brighter than ever on CR7, sensing that a significant chapter was about to close. His teammates, his coaches, and every single supporter felt the weight and importance of the occasion.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Every corner of the world was buzzing, wondering if this legendary player was ne
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Buzz Around the Stadium
@@ -61,6 +65,7 @@ Imagine the roar of the crowd, hundreds of thousands of people, all wearing red 
 It wasn't just another game; it was a pilgrimage for many. People travelled far and wide, hoping to witness a piece of history firsthand. They wanted to be able to say, "I was there for CR7's final game Portugal." The feeling was electric, filled with both tension and immense love for their hero.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ It wasn't just another game; it was a pilgrimage for many. People travelled far 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Weight of Expectation

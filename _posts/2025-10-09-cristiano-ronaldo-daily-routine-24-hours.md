@@ -23,6 +23,7 @@ Cristiano Ronaldo is not just one of the greatest footballers of all time—he i
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo is not just one of the greatest footballers of all time—he i
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 # 24 Hours with Cristiano Ronaldo: A Complete Breakdown of His Day
@@ -43,6 +45,7 @@ Cristiano Ronaldo is a global football icon whose extraordinary career is built 
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ Cristiano Ronaldo is a global football icon whose extraordinary career is built 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -63,6 +67,7 @@ Cristiano Ronaldo is a global football icon whose extraordinary career is built 
 Cristiano Ronaldo is more than a footballer—he’s a role model for athletes, fitness enthusiasts, and anyone who wants to adopt a healthier lifestyle. By looking closely at his daily schedule, we can understand the habits that fuel his success:
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Cristiano Ronaldo is more than a footballer—he’s a role model for athletes, 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 - **Discipline**: Sticking to strict routines is key.  

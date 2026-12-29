@@ -21,6 +21,7 @@ cristiano-ronaldo-retirement-is-this-his-last-season.md
 Ronaldo: End of an Era?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo: End of an Era?
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo Retirement: Is This His Last Season?
@@ -41,6 +43,7 @@ Everyone who loves football has heard of Cristiano Ronaldo. He is a global super
 This is a big question many fans are asking about Cristiano Ronaldo retirement. Will he hang up his boots, or does he have more magic left on the pitch? Let's explore what the future might hold for CR7.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This is a big question many fans are asking about Cristiano Ronaldo retirement. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Ageless Wonder: Ronaldo's Incredible Journey
@@ -61,6 +65,7 @@ Cristiano Ronaldo's career has been amazing to watch. He started as a young, spe
 Now, he plays for Al Nassr in Saudi Arabia. Even at an age when many players retire, Ronaldo is still scoring goals. His dedication to the sport is simply unmatched.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Now, he plays for Al Nassr in Saudi Arabia. Even at an age when many players ret
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### Early Days and Rise to Stardom

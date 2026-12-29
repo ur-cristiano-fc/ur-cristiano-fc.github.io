@@ -22,6 +22,7 @@ Cristiano Ronaldo and Georgina Rodríguez are global icons known for their lavis
 But are their assets truly as spectacular as they seem? In this detailed article, we'll explore Cristiano Ronaldo's and Georgina’s properties, car collections, and overall luxury lifestyle.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ But are their assets truly as spectacular as they seem? In this detailed article
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -42,6 +44,7 @@ Cristiano Ronaldo, one of the greatest footballers of all time, and his partner 
 With multi-million-dollar real estate, jaw-dropping cars, and an unparalleled global profile, their lifestyle epitomizes luxury and success. This article aims to answer a question many fans ask: Are Cristiano and Georgina's assets truly spectacular?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ With multi-million-dollar real estate, jaw-dropping cars, and an unparalleled gl
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## 1. Cristiano Ronaldo’s Net Worth and Financial Empire
@@ -62,6 +66,7 @@ Cristiano Ronaldo’s net worth is estimated at over \$500 million, thanks to hi
 ## 2. Cristiano Ronaldo’s Luxury Homes
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Cristiano Ronaldo’s net worth is estimated at over \$500 million, thanks to hi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### 2.1. Madrid Mansion

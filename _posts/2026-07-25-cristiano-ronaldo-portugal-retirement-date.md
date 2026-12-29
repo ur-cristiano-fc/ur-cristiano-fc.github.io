@@ -21,6 +21,7 @@ CR7 Portugal farewell date? It's the question on every football fan's mind, a to
 But even the greatest legends face a final chapter in their **international career**. Many wonder about **Cristiano Ronaldo Portugal retirement** and when this monumental moment might occur. Will he grace the big stages for much longer, or is his famous **ronaldo last dance** closer than we think? You're not alone in wanting to know the answer.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ But even the greatest legends face a final chapter in their **international care
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The GOAT's Unforgettable Journey with the Portugal National Team
@@ -41,6 +43,7 @@ Cristiano Ronaldo's story with Portugal began way back in 2003, a fresh-faced te
 You've probably seen him celebrate countless times, his iconic 'Siu' echoing through arenas. He led Portugal to their first major international trophy, winning Euro 2016, a moment etched forever in history. This victory solidified his status as a true legend and a **football GOAT**. He showed everyone what dedication and leadership truly mean.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You've probably seen him celebrate countless times, his iconic 'Siu' echoing thr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He kept pushing boundaries, adding the UEFA Nations League title in 2019 to his impressive collection. Each tournament, each game, has been a testament to his unwavering commitment to his country. For nearly two decades, his presence has been a guarantee for the **Portugal national team**. He has inspired a whole generation of players and fans globally.
@@ -61,6 +65,7 @@ He kept pushing boundaries, adding the UEFA Nations League title in 2019 to his 
 The big question, "when will cristiano ronaldo retire," isn't new; it's followed him for a few years now. At 39, he's playing at an age when most footballers have already hung up their boots. Yet, his incredible fitness and burning desire to win keep him on the pitch. You might wonder how he maintains such high standards.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The big question, "when will cristiano ronaldo retire," isn't new; it's followed
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His dedication to training and his strict diet are legendary, allowing him to defy time in many ways. Every major tournament brings renewed speculation about his future with the **Portugal national team**. The 2022 World Cup, for instance, sparked many discussions about **Cristiano Ronaldo Portugal end**. Many thought it might be his farewell.

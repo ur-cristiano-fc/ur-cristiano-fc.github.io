@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Ronaldo's last dance? This question is on the minds of many football fans around the world. We've all watched Cristiano Ronaldo light up the pitch for years. Now, whispers are growing louder about the possibility of his *Cristiano Ronaldo retirement*.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo's last dance? This question is on the minds of many football fans around
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might be wondering, is Cristiano Ronaldo retiring soon? It's a big question for a player who has given us so many unforgettable moments. Let's dive into the amazing *Cristiano Ronaldo career* and see what hints might be there.
@@ -41,6 +43,7 @@ You might be wondering, is Cristiano Ronaldo retiring soon? It's a big question 
 Imagine a young boy in Portugal, dreaming of playing football. This was Cristiano Ronaldo, who started his journey with a big heart and incredible talent. His early days showed everyone he was special. He learned quickly and worked harder than anyone else.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine a young boy in Portugal, dreaming of playing football. This was Cristian
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This was the start of a truly *legendary career*. He joined Sporting Lisbon, a famous club in Portugal, and soon caught the eye of big teams. It wasn't long before the world noticed his amazing skills.
@@ -61,6 +65,7 @@ This was the start of a truly *legendary career*. He joined Sporting Lisbon, a f
 Cristiano Ronaldo joined Sporting Lisbon's academy when he was just 12 years old. He quickly moved through their youth ranks. His speed and dribbling skills were already very clear.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo joined Sporting Lisbon's academy when he was just 12 years old
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He made his senior debut for Sporting in 2002, at only 17 years old. You could tell he was destined for greatness even then. This period set the stage for his incredible journey.

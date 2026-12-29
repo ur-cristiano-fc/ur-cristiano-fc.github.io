@@ -27,6 +27,7 @@ categories: [sports, football]
 Have you ever wondered what it feels like to be a living legend? Picture seeing a giant monument of yourself built in a city far away from your home. This dream came true for a famous football star recently. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -38,6 +39,7 @@ Have you ever wondered what it feels like to be a living legend? Picture seeing 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Get ready to read the latest **Cristiano Ronaldo news** about a huge celebration in Asia. You will love learning how fans in the East showed their love for their favorite player. Let us dive right into this exciting story together!
@@ -47,6 +49,7 @@ Get ready to read the latest **Cristiano Ronaldo news** about a huge celebration
 You might know that football is played and watched all over the planet. But the love for one specific player in Asia is truly special. Fans in the biggest cities go wild for him every single day. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -58,6 +61,7 @@ You might know that football is played and watched all over the planet. But the 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This massive excitement led to a brand new **Cristiano Ronaldo Shanghai** tribute event. You can imagine how happy the supporters were to see this happen. It is truly a historic moment in **Cristiano Ronaldo news today**.
@@ -67,6 +71,7 @@ This massive excitement led to a brand new **Cristiano Ronaldo Shanghai** tribut
 One of the coolest parts of this celebration is a giant piece of art. We are talking about a massive **Cristiano Ronaldo 23-foot statue** that now stands tall. You would be amazed by how huge and shiny it looks in person. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -78,6 +83,7 @@ One of the coolest parts of this celebration is a giant piece of art. We are tal
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This **Cristiano Ronaldo Shanghai statue** captures his famous goal celebration pose. When you stand next to it, you feel very small indeed. Artists worked for many months to make every single muscle look just right.

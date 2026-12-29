@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 ### CR7's Final World Cup: An Era Ends
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Best Selling"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Get ready, football fans! A massive announcement has just rocked the world of soccer. Our beloved `football icon`, Cristiano Ronaldo, has officially confirmed that the `FIFA World Cup` in Qatar will indeed be his very last. This news means Qatar 2022 will be `Cristiano Ronaldo last World Cup`.
@@ -41,6 +43,7 @@ It's a moment that marks the beginning of the end for a truly `legendary career`
 ### The Road to Qatar 2022 for the Football Icon
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It's a moment that marks the beginning of the end for a truly `legendary career`
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Portugal had to work hard to get to `Qatar 2022`. They faced some tough matches in the qualifiers and playoffs. But with Ronaldo leading the charge, they secured their spot in the biggest football tournament. This `Cristiano Ronaldo World Cup` journey promises to be extraordinary.
@@ -61,6 +65,7 @@ For many, this tournament is about seeing what `CR7 Qatar 2022` can achieve one 
 ### A Look Back at Cristiano Ronaldo's World Cup Journey
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ For many, this tournament is about seeing what `CR7 Qatar 2022` can achieve one 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo has graced the World Cup stage many times before. His first appearance was way back in 2006, when he was a young star. He helped the `Portugal national team` reach the semi-finals, showing everyone his immense talent. This was just the start of his incredible `legendary career`.

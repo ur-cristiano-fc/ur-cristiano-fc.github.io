@@ -21,6 +21,7 @@ Ronaldo Jr.'s Emotional Al-Nassr Future? You might be wondering what's next for 
 ### The Exciting World of Cristiano Ronaldo Jr.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo Jr.'s Emotional Al-Nassr Future? You might be wondering what's next for 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let's talk about Cristiano Ronaldo Jr., often called Cris Jr. or Ronaldo Jr. He is the eldest son of the famous football star, Cristiano Ronaldo. Being the son of a legend comes with a lot of excitement and curiosity from fans worldwide.
@@ -41,6 +43,7 @@ You've probably seen him on social media or heard about his football skills. He'
 Growing up with a father like CR7 means football is always around him. His journey has taken him to several famous youth academies. This early exposure has shaped his passion and talent for the beautiful game.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Growing up with a father like CR7 means football is always around him. His journ
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Cristiano Ronaldo Jr.'s Journey So Far
@@ -61,6 +65,7 @@ Ronaldo Jr. has already played for some big clubs' youth teams. He started learn
 He spent time in the Real Madrid youth setup when his father played there. You can imagine the excitement of playing for such a famous club. He scored many goals and showed great promise during his time there.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He spent time in the Real Madrid youth setup when his father played there. You c
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When Cristiano Ronaldo moved to Juventus, Ronaldo Jr. joined their academy too. He continued to impress everyone with his goal-scoring ability. This experience allowed him to grow even more as a player.

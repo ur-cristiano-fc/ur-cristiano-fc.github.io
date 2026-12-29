@@ -21,6 +21,7 @@ Are you ready to dive into the world of football's most dazzling individual awar
 This isn't just about winning a few awards; it's about a consistent, dominant display of talent over many years. When you look at his incredible journey, it's clear why many crown Cristiano Ronaldo greatest Ballon d'Or winner. Let's explore why CR7 stands out in the history of football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This isn't just about winning a few awards; it's about a consistent, dominant di
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Journey of a Legend: Cristiano Ronaldo's Ballon d'Or Wins
@@ -41,6 +43,7 @@ Imagine being the best in the world, not once, but many times. That's the story 
 ### First Taste of Glory: 2008
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine being the best in the world, not once, but many times. That's the story 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Back in 2008, a young Cristiano Ronaldo, then lighting up the Premier League with Manchester United, won his first Ballon d'Or award. He had an unbelievable season, scoring a massive 42 goals across all competitions. This incredible goal tally helped Manchester United win both the Premier League and the UEFA Champions League.
@@ -61,6 +65,7 @@ You could see even then that a superstar was truly born. This first win was a si
 ### The Real Madrid Era: A Golden Age
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You could see even then that a superstar was truly born. This first win was a si
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 After moving to Real Madrid, Cristiano Ronaldo reached new heights of performance. He transformed into the ultimate scoring machine, leading his team to countless victories. This period saw him solidify his status as a true Real Madrid icon. His name became synonymous with excellence and triumph.

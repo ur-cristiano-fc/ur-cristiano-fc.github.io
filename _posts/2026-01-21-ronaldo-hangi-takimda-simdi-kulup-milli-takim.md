@@ -22,6 +22,7 @@ Hem kulüp hem milli takımdaki maceralarını öğrenmek için doğru yerdesin.
 ## Ronaldo Hangi Takımda Şimdi? Kulüp ve Milli Takım Durumu
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Hem kulüp hem milli takımdaki maceralarını öğrenmek için doğru yerdesin.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Futbol dünyasının en büyük yıldızlarından Cristiano Ronaldo, kariyerinin son dönemlerinde de adından sıkça söz ettiriyor. Belki sen de arkadaşlarınla "ronaldo hangi takımda şimdi" diye konuşuyorsun. O, hem oynadığı kulüp takımıyla hem de ülkesi Portekiz'in milli takımıyla maçlara çıkmaya devam ediyor.
@@ -42,6 +44,7 @@ Peki, `ronaldo şu an kulüp ve milli takım durumu` tam olarak nasıl? Hemen a�
 Onun gollerini izlemeyi, çalımlarına şahit olmayı çok seviyorsundur. Bu yazıda, `ronaldo kulüp takımı şu an` hangi liglerde oynuyor, `ronaldo portekiz’de oynuyor mu` ve `ronaldo milli takım çağrısı` alıyor mu gibi tüm sorularına yanıt bulacaksın. Böylece, bir sonraki futbol sohbetinde tüm bilgilere sahip olacaksın.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Onun gollerini izlemeyi, çalımlarına şahit olmayı çok seviyorsundur. Bu ya
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Kulüp Takımı: Al Nassr Macerası
@@ -62,6 +66,7 @@ Cristiano Ronaldo, futbol dünyasını şaşırtan bir kararla 2023 yılının b
 Peki, Ronaldo neden Al Nassr'ı seçti? Bu transferle hem kulübün hem de Suudi Arabistan futbolunun dünya sahnesindeki bilinirliği arttı. Ronaldo, takıma liderlik yapmak ve onlara şampiyonluklar kazandırmak için geldi.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Peki, Ronaldo neden Al Nassr'ı seçti? Bu transferle hem kulübün hem de Suudi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Al Nassr formasıyla çıktığı maçlarda da kendini göstermeye devam ediyor. Goller atıyor, asistler yapıyor ve takımına kaptanlık ediyor. Onun tecrübesi, Al Nassr'daki diğer oyunculara da ilham veriyor.

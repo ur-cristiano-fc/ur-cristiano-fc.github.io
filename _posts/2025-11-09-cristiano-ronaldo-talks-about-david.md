@@ -22,6 +22,7 @@ Cristiano Ronaldo, one of the most recognized football icons in the world, offer
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Cristiano Ronaldo, one of the most recognized football icons in the world, offer
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Introduction
@@ -42,6 +44,7 @@ Cristiano Ronaldo is known not only for his extraordinary football achievements 
 The discussion reflects more than a casual remark. It highlights Ronaldo’s confidence, his public image, the ongoing legacy conversation between football icons, and how self-perception plays a role in sports culture.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ The discussion reflects more than a casual remark. It highlights Ronaldo’s con
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 <iframe width="100%" height="350" src="https://www.youtube.com/embed/wy04CeNcy44" title="Cristiano Ronaldo x Piers Morgan Part 2 | On Trump, Jota, World Cup &amp; More" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -66,6 +70,7 @@ This in-depth exploration focuses on:
 - The larger conversation about confidence in celebrity culture
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -77,6 +82,7 @@ This in-depth exploration focuses on:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The keyword **Cristiano Ronaldo** is central here because the focus is on understanding him beyond the football field.

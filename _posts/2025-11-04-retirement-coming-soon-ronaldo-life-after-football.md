@@ -22,6 +22,7 @@ In a candid new interview with Piers Morgan, Cristiano Ronaldo finally addressed
 From his mindset about leaving the game to his vision for life beyond the pitch, here’s an in-depth look into Ronaldo’s emotional and professional journey as he prepares for the next chapter.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ From his mindset about leaving the game to his vision for life beyond the pitch,
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -42,6 +44,7 @@ From his mindset about leaving the game to his vision for life beyond the pitch,
 Cristiano Ronaldo has built a career defined by relentless ambition, record-breaking performances, and unmatched professionalism. But even the greatest must one day face the final whistle. In his latest interview with Piers Morgan, Ronaldo admitted, “Retirement is coming soon. I feel it.” For millions of fans worldwide, those words struck deeply. The statement confirmed what many had long speculated — the football world is slowly approaching the end of the Ronaldo era.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Cristiano Ronaldo has built a career defined by relentless ambition, record-brea
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 <iframe width="100%" height="350" src="https://www.youtube.com/embed/H3m1HmfXY3A" title="Everything Revealed - ⁠My Most Personal Interview 1/2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -62,6 +66,7 @@ The five-time Ballon d’Or winner, now in his late 30s, continues to perform at
 His words serve as a reminder that even icons must transition. The question now is: what comes next for Cristiano Ronaldo after football?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ His words serve as a reminder that even icons must transition. The question now 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---

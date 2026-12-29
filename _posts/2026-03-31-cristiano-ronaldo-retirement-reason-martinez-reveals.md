@@ -21,6 +21,7 @@ CR7 retirement reason unveiled! Have you been wondering what’s next for the le
 Let's dive into what Roberto Martínez, the coach of the Portugal national team, has said. He shared some really interesting insights about the CR7 future. This information helps us understand the Cristiano Ronaldo retirement reason a bit better. You’ll be surprised by what he had to say!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Let's dive into what Roberto Martínez, the coach of the Portugal national team,
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Buzz Around CR7's Future
@@ -41,6 +43,7 @@ For a long time, people have been talking about Cristiano Ronaldo's football ret
 It’s natural to wonder about player longevity in sports, especially football. When you see a player in their late thirties still scoring goals, it’s truly amazing. This is why the question of when will cristiano ronaldo retire is always on people's minds. His move to Al Nassr also sparked many discussions.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It’s natural to wonder about player longevity in sports, especially football. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why People Started Talking About Retirement
@@ -61,6 +65,7 @@ Cristiano Ronaldo has been playing professional football for over 20 years. That
 After the last big international tournament, there were more whispers about his potential retirement. His move to a new club in a different league also added to the speculation. Everyone wanted to know what this new chapter meant for his career decision. Many wondered if this was the start of him slowing down.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ After the last big international tournament, there were more whispers about his 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Roberto Martínez Steps In: A New Era for Portugal

@@ -23,6 +23,7 @@ Are you curious about what "UR" means in Cristiano Ronaldo’s YouTube channel? 
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Are you curious about what "UR" means in Cristiano Ronaldo’s YouTube channel? 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 why Ronaldo chose it, and how it makes fans feel closer to the football superstar. You’ll also learn about the channel’s record-breaking success, what kind of content you can expect, and why it’s changing how fans connect with their heroes.
@@ -43,6 +45,7 @@ why Ronaldo chose it, and how it makes fans feel closer to the football supersta
 ### The Meaning Behind "UR"
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ why Ronaldo chose it, and how it makes fans feel closer to the football supersta
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 "UR" in **UR Cristiano** stands for **"You Are"**. Cristiano Ronaldo chose this name to make you, the fan, feel like you are a part of his journey and family. The idea is simple: when you watch his channel, you are not just a viewer—you are Cristiano, sharing in his experiences. In his own words, "UR" is a way to invite people to be on his side and to feel included in his story. The name "UR" is about making everyone feel welcome and important, no matter where you are from.
@@ -65,6 +69,7 @@ why Ronaldo chose it, and how it makes fans feel closer to the football supersta
 - **Perfect Fit for YouTube:** As his partner Georgina Rodriguez explained, "UR" fits perfectly with "YouTube"—You (U), Ronaldo (R).
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -76,6 +81,7 @@ why Ronaldo chose it, and how it makes fans feel closer to the football supersta
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Power of Simple Branding

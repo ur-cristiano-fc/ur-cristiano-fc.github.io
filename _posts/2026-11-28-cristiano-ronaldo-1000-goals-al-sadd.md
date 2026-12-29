@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Get ready, football fans! A truly incredible moment is coming for the greatest goalscorer of all time, Cristiano Ronaldo. The countdown to an unbelievable 1000 career goals has officially begun! Imagine seeing a *football legend* reach such a massive *sporting achievement*.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Get ready, football fans! A truly incredible moment is coming for the greatest g
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might be wondering, "How many goals CR7 has now?" Well, every single goal brings him closer to this magic number. His latest goal, a cool *penalty kick* against Al-Sadd, was another important step on this amazing journey. It's not just a goal; it's a part of history.
@@ -41,6 +43,7 @@ You might be wondering, "How many goals CR7 has now?" Well, every single goal br
 Do you remember watching that game? The tension was high when *Al-Nassr* played against Al-Sadd. Then, the referee blew his whistle, pointing to the penalty spot. You just knew what was going to happen next.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Do you remember watching that game? The tension was high when *Al-Nassr* played 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo stepped up, calm and focused, as he always is. He took a deep breath, looked at the goal, and fired the ball into the net. That *Ronaldo Al-Sadd goal* wasn't just another point for *Al-Nassr* in the *Saudi Pro League*; it was a milestone. It was another beautiful example of his perfect *penalty kick* technique.
@@ -61,6 +65,7 @@ Each goal he scores, especially those vital *penalty kicks*, adds to his incredi
 ### Ronaldo's Unstoppable Journey: Every Club, Every Goal
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Each goal he scores, especially those vital *penalty kicks*, adds to his incredi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You know, Cristiano Ronaldo didn't just wake up one day with hundreds of goals. He worked incredibly hard, playing for some of the biggest clubs in the world. Each club helped him build his incredible *Cristiano Ronaldo total goals*. Let's look back at his amazing journey.

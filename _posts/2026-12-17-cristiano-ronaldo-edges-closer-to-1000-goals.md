@@ -22,6 +22,7 @@ CR7 inches closer to history every time he steps on the pitch. You are watching 
 Can you believe he is almost at the magical number of one thousand? Let us dive into the latest action and see how he got closer to this giant milestone.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Can you believe he is almost at the magical number of one thousand? Let us dive 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Magic Night in the Saudi Pro League
@@ -42,6 +44,7 @@ You love to watch great football, right? Well, the recent Al Nassr match gave us
 Our favorite superstar scored a brilliant brace to help his team win big. Every time you see a **Cristiano Ronaldo double**, you know you are witnessing history.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Our favorite superstar scored a brilliant brace to help his team win big. Every 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### How the Match Unfolded
@@ -62,6 +66,7 @@ The game started with high energy from the very first minute. You could feel tha
 Our hero led the attack with great speed and skill. The defenders tried their best to stop him, but they failed.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Our hero led the attack with great speed and skill. The defenders tried their be
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 - First goal: A powerful shot from inside the box.

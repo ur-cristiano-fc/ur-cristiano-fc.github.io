@@ -21,6 +21,7 @@ CR7 Jr. on the rise! You might have heard about Cristiano Ronaldo, one of the gr
 The buzz is all about **Cristiano Ronaldo Jr Real Madrid** and his potential future with the legendary club. Many wonder if he's truly on a "fast-track" to become the "Next CR7." Let's dive into this amazing story and see what's happening.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ The buzz is all about **Cristiano Ronaldo Jr Real Madrid** and his potential fut
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Legendary Shadow: Building on a Giant's Footsteps
@@ -41,6 +43,7 @@ Cristiano Ronaldo Sr. created an incredible legacy at Real Madrid. He scored so 
 Now, his son, often called CR7 son, is starting his own journey. It's an inspiring tale of a young talent trying to live up to a famous name. This creates a unique pressure and an incredible opportunity for him.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Now, his son, often called CR7 son, is starting his own journey. It's an inspiri
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Cristiano Ronaldo Jr Real Madrid Journey: A Prodigy's Early Days
@@ -61,6 +65,7 @@ Cristiano Ronaldo Jr.'s football story actually began at the **Real Madrid acade
 Even as a very young player, he showed incredible promise. You might be surprised to hear about his early goal-scoring feats. This early experience laid the groundwork for his future **Cristiano Ronaldo Jr Real Madrid progress**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Even as a very young player, he showed incredible promise. You might be surprise
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 During his first stint at the **CR7 son Real Madrid academy**, he played for the Benjamin A team. He scored an astonishing number of goals. Imagine a kid scoring 25 goals in just nine games!

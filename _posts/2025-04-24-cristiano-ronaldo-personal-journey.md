@@ -23,6 +23,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 Cristiano Ronaldo’s story is one of humble beginnings, relentless ambition, and extraordinary success. Born on the small island of Madeira, Ronaldo faced numerous obstacles early in life. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo’s story is one of humble beginnings, relentless ambition, an
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -43,6 +45,7 @@ Yet, through sheer determination and an unwavering belief in himself, he rose to
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ Yet, through sheer determination and an unwavering belief in himself, he rose to
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Early Life in Madeira: The Foundations of a Dream
@@ -63,6 +67,7 @@ Yet, through sheer determination and an unwavering belief in himself, he rose to
 Madeira, an island known for its rugged beauty and isolation, set the stage for Ronaldo’s incredible life story.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Madeira, an island known for its rugged beauty and isolation, set the stage for 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### The Family Background

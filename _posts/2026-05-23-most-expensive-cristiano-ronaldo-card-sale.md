@@ -21,6 +21,7 @@ The Most Expensive Cristiano Ronaldo Card Ever Sold! ($1.35M)
 CR7 card shatters records! You might have heard whispers, but now it's official. A truly special piece of **sports memorabilia** featuring Cristiano Ronaldo has made history. This incredible **rare CR7 card** sold for an astonishing $1.35 million!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 card shatters records! You might have heard whispers, but now it's official.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This makes it the **most expensive Ronaldo card** ever. It's a huge deal in the world of **football collectibles**. This isn't just any card; it's a treasure that broke all previous records.
@@ -41,6 +43,7 @@ This makes it the **most expensive Ronaldo card** ever. It's a huge deal in the 
 You read that right, the price was a staggering $1.35 million. This isn't pocket change; it's a price that could buy several houses! This incredible sum truly shows the immense **CR7 card value** in today's market.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You read that right, the price was a staggering $1.35 million. This isn't pocket
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It's a testament to Cristiano Ronaldo's legend and impact. This single **Panini card** became a symbol of his greatness. Many collectors now dream of owning such a piece of history.
@@ -61,6 +65,7 @@ It's a testament to Cristiano Ronaldo's legend and impact. This single **Panini 
 You're probably wondering what makes a piece of cardboard worth so much money. Well, it wasn't just any Cristiano Ronaldo card. This record-breaking item was a 2003-04 Panini Sports Mega Cracks Cristiano Ronaldo **rookie card**. This particular card is incredibly special to collectors.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You're probably wondering what makes a piece of cardboard worth so much money. W
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It's from the very start of his amazing career. A rookie card marks a player's first appearance on a trading card. This makes it highly sought after by fans and investors alike.

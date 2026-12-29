@@ -21,6 +21,7 @@ specialfeature: "Polyurethane"
 Imagine the roar of the crowd, the bright lights, and the world watching. Get ready, because it looks like **Cristiano Ronaldo 2026 World Cup** is happening! Our football hero, CR7, is set to lead the charge for the **Portugal national team** once more. This isn't just about one player, though; it's about an exciting, evolved squad ready to shine.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine the roar of the crowd, the bright lights, and the world watching. Get re
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This upcoming World Cup will feature a mix of seasoned stars and brilliant new talent. You're going to see some familiar faces alongside electrifying young players. The **Seleção squad** is truly transforming for the big stage.
@@ -41,6 +43,7 @@ This upcoming World Cup will feature a mix of seasoned stars and brilliant new t
 Can you believe it? **CR7 World Cup 2026** is becoming a reality! Cristiano Ronaldo, even after so many years at the top, still has that fire in his belly. He wants to bring glory to his country again.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Can you believe it? **CR7 World Cup 2026** is becoming a reality! Cristiano Rona
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His dedication to the game is simply amazing to watch. He trains hard, plays hard, and inspires everyone around him. You can learn a lot from his never-give-up attitude.
@@ -61,6 +65,7 @@ He's not just a player; he's a legend, a captain, and a mentor. His presence alo
 ### The Evolution of Portugal's National Team
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He's not just a player; he's a legend, a captain, and a mentor. His presence alo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Things have certainly changed for the **Portugal national team** since the last big tournament. After **Qatar 2022 changes**, the team is looking different and refreshed. There's a new energy flowing through the squad.

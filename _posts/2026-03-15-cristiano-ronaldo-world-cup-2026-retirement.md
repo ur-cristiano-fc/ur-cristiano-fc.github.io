@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 CR7's Final World Cup? That's the big question on everyone's mind! You might be wondering if we will see **Ronaldo World Cup 2026 retirement** from the beautiful game. This incredible **football legend** has amazed us for so long.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ CR7's Final World Cup? That's the big question on everyone's mind! You might be 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many fans are asking about **cristiano ronaldo future** plans. Will he play one more World Cup for the **Portugal national team**? Let's explore if the 2026 tournament could truly be his "last dance."
@@ -42,6 +44,7 @@ Many fans are asking about **cristiano ronaldo future** plans. Will he play one 
 Cristiano Ronaldo is more than just a player; he's a global icon. He has broken so many records throughout his amazing **ronaldo international career**. You know him for his powerful shots and incredible goals.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Cristiano Ronaldo is more than just a player; he's a global icon. He has broken 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His journey from a young talent to a **football legend** is truly inspiring. He has played for top clubs like Manchester United, Real Madrid, and Juventus. Now, he plays for **Al-Nassr** in Saudi Arabia.
@@ -62,6 +66,7 @@ Ronaldo has won five Champions League titles, making him one of the most success
 ## World Cup Dreams: A Story of Ambition
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Ronaldo has won five Champions League titles, making him one of the most success
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The FIFA World Cup is the biggest prize in football. It's the one trophy that has eluded Ronaldo in his illustrious **ronaldo international career**. He has played in five World Cups already.

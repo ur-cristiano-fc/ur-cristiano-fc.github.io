@@ -21,6 +21,7 @@ specialfeature: "Bergamot"
 Do you want to smell as confident and legendary as Cristiano Ronaldo? Imagine walking into a room, and everyone instantly knows you mean business. Cristiano Ronaldo, one of the world's most famous athletes, doesn't just score goals; he also creates amazing scents for you.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Do you want to smell as confident and legendary as Cristiano Ronaldo? Imagine wa
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His CR7 fragrance collection lets you experience a bit of his superstar lifestyle every day. These unique perfumes and colognes are made for men who want to feel fresh, powerful, and ready for anything. Get ready to explore the exciting world of Cristiano Ronaldo's CR7 perfume line.
@@ -41,6 +43,7 @@ His CR7 fragrance collection lets you experience a bit of his superstar lifestyl
 Cristiano Ronaldo is known for his hard work, dedication, and amazing style. He wanted to share a piece of his success with you through a special collection. These scents are more than just nice smells; they are bottled confidence.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo is known for his hard work, dedication, and amazing style. He 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Each fragrance in the CR7 fragrance collection tells a story about his journey and passion. When you wear a Cristiano Ronaldo cologne, you're not just wearing a scent. You're embracing a legend's spirit.
@@ -61,6 +65,7 @@ Each fragrance in the CR7 fragrance collection tells a story about his journey a
 The CR7 fragrance collection includes several amazing scents, each designed for a different mood or occasion. From fresh and sporty to warm and mysterious, there's a CR7 perfume for everyone. You can find the perfect match for your own winning personality.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The CR7 fragrance collection includes several amazing scents, each designed for 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let's take a closer look at these fantastic men's fragrance options. Each one is crafted with care to make you feel your best. It's time to discover your new favorite scent.

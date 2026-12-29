@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 ### CR7 Makes World Cup History!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Best Selling"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo has done it again, carving his name even deeper into the books of *football history*. You might be wondering, *did Cristiano Ronaldo score* a truly historic goal? Yes, he absolutely did, achieving an incredible *World Cup milestone* that no other player has ever reached. This amazing feat cements his *Cristiano Ronaldo World Cup record* as truly one-of-a-kind, showcasing his unbelievable talent and dedication.
@@ -41,6 +43,7 @@ Imagine being the first person in the entire world to achieve something so grand
 ### The Unforgettable Moment: Ronaldo's Sixth World Cup Goal
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine being the first person in the entire world to achieve something so grand
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The atmosphere was electric, thick with anticipation, and billions of eyes were glued to screens all around the world. You could feel the collective breath being held as the ball moved gracefully across the pitch, the play building up to that incredible, defining moment. Then, in a flash of pure brilliance and precision, it happened – Cristiano Ronaldo found the back of the net once more. This wasn't just any goal; it was the one that made him the *first player score 6 World Cups*, forever changing the landscape of *football history*.
@@ -61,6 +65,7 @@ This latest strike wasn't just a simple point on the scoreboard; it was a thunde
 ### A Journey Through Time: Ronaldo's Incredible World Cup Story
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This latest strike wasn't just a simple point on the scoreboard; it was a thunde
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo's extraordinary journey to this unprecedented *goalscoring record* began many years ago, filled with hard work, triumphs, and moments of intense pressure. His very first *FIFA World Cup* appearance was way back in 2006, in Germany, where he emerged as a fresh-faced talent, eager and ready to take on the world's best defenders. Even then, you could clearly see the burning hunger in his eyes and the immense promise of a truly legendary career waiting to unfold. He scored his very first World Cup goal against Iran, a calmly taken penalty that eloquently marked the beginning of something truly special and historic.

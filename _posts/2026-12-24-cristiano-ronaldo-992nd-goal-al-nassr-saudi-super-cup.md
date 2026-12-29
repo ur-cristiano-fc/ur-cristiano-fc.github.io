@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 Watch Cristiano Ronaldo make history right before your eyes. You are about to read an amazing story about your favorite football player. The legend just hit a giant milestone in his incredible career. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Watch Cristiano Ronaldo make history right before your eyes. You are about to re
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You love a good success story, and this one is huge. **Cristiano Ronaldo 992nd goal** helped his team win a massive championship. If you follow **football news**, you know this moment is very special. 
@@ -41,6 +43,7 @@ Let us dive deep into how it all happened. You will learn all about the big matc
 ## The Big Match: How Al-Nassr Claimed Glory
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Let us dive deep into how it all happened. You will learn all about the big matc
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You could feel the excitement in the air during the big game. Fans filled the stadium to watch their heroes play. Every single person wanted to see the **Al-Nassr Saudi Super Cup** victory.
@@ -61,6 +65,7 @@ The team played with a lot of energy from the very first whistle. You could tell
 Your screen lit up with joy when the ball finally hit the back of the net. It was a magical moment for everyone cheering for the club. You witnessed pure greatness unfold on the pitch.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Your screen lit up with joy when the ball finally hit the back of the net. It wa
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Breaking Down the Historic Milestone

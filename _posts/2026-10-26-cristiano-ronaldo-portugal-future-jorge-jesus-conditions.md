@@ -21,6 +21,7 @@ specialfeature: "Bergamot"
 CR7's Portugal future twist has everyone talking, from passionate fans to football experts worldwide. Cristiano Ronaldo, a true legend of the game, has always been the heart of the Portugal national team. But now, it seems new rules might apply for his return. You're about to dive deep into what this means for the superstar and for Portugal's ambitions.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's Portugal future twist has everyone talking, from passionate fans to footba
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Jorge Jesus, a well-known national team coach with a reputation for discipline, has reportedly set clear player conditions. These strict rules could reshape the Portugal squad news and how we see Cristiano Ronaldo Portugal future unfold. It’s a fascinating moment for football news and for all who follow the beautiful game.
@@ -41,6 +43,7 @@ Jorge Jesus, a well-known national team coach with a reputation for discipline, 
 Cristiano Ronaldo has been the face of the Portugal national team for a very long time. You know him for his amazing goals, his incredible dedication, and his unmatched will to win every game. He has led Portugal to glorious victories, including winning the UEFA European Championship in 2016. These moments are etched in history.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo has been the face of the Portugal national team for a very lon
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His presence in the squad has always been a given, almost like a natural part of the team's identity. But as time goes on, things in football always change, and new decisions have to be made. This is exactly what's happening now with his role.
@@ -61,6 +65,7 @@ His presence in the squad has always been a given, almost like a natural part of
 Well, football teams are always evolving, and coaches often bring fresh ideas. A new coach might want to build a team around different strategies or introduce new ways of playing. This is where Jorge Jesus comes into the picture with his unique approach. You might be wondering why such a big star like Ronaldo would face new conditions.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Well, football teams are always evolving, and coaches often bring fresh ideas. A
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It’s about balancing individual brilliance with the overall team strategy and ensuring everyone meets the same high standards. The goal is always to make the Portugal national team as strong as possible, ready for any challenge. This often means difficult decisions must be made by the national team coach.

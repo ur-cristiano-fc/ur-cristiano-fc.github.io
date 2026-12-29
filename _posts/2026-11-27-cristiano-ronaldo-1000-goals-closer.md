@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 **Ronaldo 1000 Goal Quest!**
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Best Selling"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine scoring a goal almost every time you play football. Now, imagine doing that so many times that you get close to 1000 goals in your entire career! That's exactly what **Cristiano Ronaldo** is doing right now. He is one of the greatest **football legends** in the world, and he's super close to reaching a number that very few players have ever even dreamed of.
@@ -41,6 +43,7 @@ You might be wondering, "How many goals does this amazing player, Cristiano Rona
 ### The Amazing Journey to a Thousand Goals
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might be wondering, "How many goals does this amazing player, Cristiano Rona
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Getting to nearly 1000 goals is like climbing the highest mountain in football. It shows how much hard work, talent, and passion Cristiano Ronaldo has put into the game. He started playing professionally many years ago, and he just keeps scoring! Every time he steps onto the field, whether it's for his club or his country, he tries his best to find the back of the net.
@@ -61,6 +65,7 @@ You've probably heard about his famous time playing for big teams like Real Madr
 Let's take a closer look at his incredible scoring record. This will help us understand just how many goals he has scored in different places. It's truly a fantastic collection of goals that shows his consistent brilliance over many years.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Let's take a closer look at his incredible scoring record. This will help us und
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### Ronaldo's Goal Tracker: Where the Goals Came From

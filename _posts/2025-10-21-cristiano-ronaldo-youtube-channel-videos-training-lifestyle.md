@@ -23,6 +23,7 @@ Cristiano Ronaldo’s official YouTube channel is more than a collection of vide
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo’s official YouTube channel is more than a collection of vide
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article offers a deep dive into his video content, categories, and fan engagement strategy — revealing how the football icon uses YouTube to connect with millions around the world.
@@ -43,6 +45,7 @@ This article offers a deep dive into his video content, categories, and fan enga
 ## The Global Fascination with “Cristiano Ronaldo YouTube”
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ This article offers a deep dive into his video content, categories, and fan enga
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo’s digital influence extends far beyond football fields and brand endorsements. The phrase “Cristiano Ronaldo YouTube” has become a global search trend as fans look for direct insights into his life and career. His channel acts as a visual biography — filled with motivational stories, fitness inspiration, and glimpses of luxury.
@@ -63,6 +67,7 @@ The YouTube channel is designed to offer fans more than entertainment. It repres
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ The YouTube channel is designed to offer fans more than entertainment. It repres
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## A Look Inside Cristiano Ronaldo’s Official YouTube Channel

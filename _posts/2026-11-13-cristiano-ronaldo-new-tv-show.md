@@ -21,6 +21,7 @@ Do you love football? Do you look up to heroes like Cristiano Ronaldo? Well, get
 This exciting new project, officially titled "Beyond The Pitch: Cristiano Ronaldo's New TV Show Unveiled!", promises to take you closer to the legend than ever before. We're talking about a special Cristiano Ronaldo TV show that will show you a different side of CR7. It’s not just about football anymore, it's about his whole world!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This exciting new project, officially titled "Beyond The Pitch: Cristiano Ronald
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Beyond The Field: What is Cristiano Ronaldo's New TV Show About?
@@ -41,6 +43,7 @@ Are you wondering what is Ronaldo's show about? This isn't just another sports d
 Imagine seeing Cristiano Ronaldo at home, training hard, or even relaxing with his family. This new TV show is designed to show you all the unseen moments that make CR7 who he is. It's a journey into his world, beyond the roar of the stadium crowd, bringing you a new kind of Ronaldo entertainment.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine seeing Cristiano Ronaldo at home, training hard, or even relaxing with h
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You’ll get to explore his passions outside of football, his incredible work ethic, and the secrets behind his long-lasting success. This will be a truly unique and inspiring Cristiano Ronaldo TV show experience. It's a rare chance to connect with your idol on a much more personal level.
@@ -61,6 +65,7 @@ You’ll get to explore his passions outside of football, his incredible work et
 This brand-new Cristiano Ronaldo TV show promises to pull back the curtain on his private world. You will get to see his home life, his interactions with his children, and the close bonds he shares with his loved ones. It’s a side of the football star we rarely get to witness.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This brand-new Cristiano Ronaldo TV show promises to pull back the curtain on hi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The show aims to humanize the legend, showing you that even a superstar like Cristiano Ronaldo faces everyday challenges and joys. You'll understand the sacrifices he makes and the dedication required to maintain his incredible career. This new TV show is more than just entertainment; it's an insight into the life of a global icon.

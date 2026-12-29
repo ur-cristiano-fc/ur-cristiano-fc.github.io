@@ -22,6 +22,7 @@ Sweeney's CR7 inspiration revealed! You might know Sydney Sweeney from her amazi
 It's true! Sydney Sweeney has openly shared her admiration for none other than football icon Cristiano Ronaldo. This unexpected revelation has excited fans around the world. It shows how inspiration can come from anywhere.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ It's true! Sydney Sweeney has openly shared her admiration for none other than f
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Sydney Sweeney Calls Cristiano Ronaldo Her Inspiration & Favorite
@@ -42,6 +44,7 @@ You heard that right, Sydney Sweeney, the talented actress, has named Cristiano 
 This surprising bit of information connects the glitzy world of Hollywood with the thrilling universe of global football. It highlights the widespread impact of sports icons. Sydney Sweeney Cristiano Ronaldo is a name combination you might not expect.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ This surprising bit of information connects the glitzy world of Hollywood with t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Spark of Inspiration: Why CR7?
@@ -62,6 +66,7 @@ You might wonder why a famous actress would pick a footballer as her biggest ins
 Think about what it takes to be at the top of any field. It demands endless hard work, dedication, and a refusal to give up. These are qualities that Cristiano Ronaldo shows every single day. This is why he is a true *Cristiano Ronaldo inspiration* for many.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Think about what it takes to be at the top of any field. It demands endless hard
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### A Glimpse into Ronaldo's World

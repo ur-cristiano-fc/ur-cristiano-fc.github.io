@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 Ronaldo's streak: SPL title next? That's the big question on everyone's mind! You've probably heard all the exciting buzz. Al Nassr, led by the legendary Cristiano Ronaldo, is on an incredible run.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo's streak: SPL title next? That's the big question on everyone's mind! Yo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 They are playing amazing football, winning game after game. This **Cristiano Ronaldo Al Nassr streak** has fans super excited. It feels like nothing can stop them right now.
@@ -41,6 +43,7 @@ They are playing amazing football, winning game after game. This **Cristiano Ron
 Al Nassr has been on fire lately. They've put together an impressive **al nassr winning streak** that shows how strong they are. Every match seems to bring another victory for them.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Al Nassr has been on fire lately. They've put together an impressive **al nassr 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You can really feel the confidence growing in the team. They are playing like true champions, showing great teamwork and skill. This has made the **Saudi Pro League** even more exciting to watch.
@@ -61,6 +65,7 @@ The team's performance has been a joy for fans. Everyone is talking about the am
 ### CR7's Golden Touch: Leading the Charge
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The team's performance has been a joy for fans. Everyone is talking about the am
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Guess who is at the heart of this success? It's none other than Cristiano Ronaldo himself! His arrival changed everything for Al Nassr. You can see his determination in every game.

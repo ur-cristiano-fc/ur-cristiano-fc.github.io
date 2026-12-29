@@ -21,6 +21,7 @@ specialfeature: "Bergamot"
 Big news has just hit the football world! Cristiano Ronaldo, often called CR7, has made a huge move. He's bought a stake in a football club. This means **Cristiano Ronaldo club owner** is now a real thing!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Big news has just hit the football world! Cristiano Ronaldo, often called CR7, h
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might be wondering, **did Ronaldo buy a club** all by himself? Not entirely, but he has become a significant part-owner. This shows a very smart **cristiano ronaldo investment** that goes beyond scoring goals.
@@ -41,6 +43,7 @@ This isn't just about money; it's about his future in football. It's a clear sig
 ### What's the Deal? Ronaldo's Football Club Investment
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This isn't just about money; it's about his future in football. It's a clear sig
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 So, what exactly did CR7 do? He bought a big chunk of a promising football team. Imagine a superstar like him putting his name and money into a club you love!
@@ -61,6 +65,7 @@ For this exciting venture, Ronaldo has acquired a notable stake in Club Futuro U
 This move is a brilliant addition to **CR7 business ventures**. He's not just lending his name; he's investing his resources and vision. You can tell this is part of a bigger plan for the football icon.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This move is a brilliant addition to **CR7 business ventures**. He's not just le
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why This Investment Makes Sense for CR7

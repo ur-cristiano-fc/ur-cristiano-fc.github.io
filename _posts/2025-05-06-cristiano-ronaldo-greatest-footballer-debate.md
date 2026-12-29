@@ -23,6 +23,7 @@ Cristiano Ronaldo is a name that commands respect, admiration, and sometimes con
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Cristiano Ronaldo is a name that commands respect, admiration, and sometimes con
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Is he the greatest footballer of all time? This in-depth article explores the arguments for and against, drawing from statistics, legendary moments, expert analysis, and global fan opinions to uncover where Cristiano Ronaldo stands in football history.
@@ -43,6 +45,7 @@ Is he the greatest footballer of all time? This in-depth article explores the ar
 ## Cristiano Ronaldo: A Journey Like No Other
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ Is he the greatest footballer of all time? This in-depth article explores the ar
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Early Life and Career Beginnings
@@ -63,6 +67,7 @@ Cristiano Ronaldo dos Santos Aveiro was born in Madeira, Portugal, in 1985. His 
 #### Breakthrough at Manchester United
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Cristiano Ronaldo dos Santos Aveiro was born in Madeira, Portugal, in 1985. His 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 * 3 Premier League titles

@@ -22,6 +22,7 @@ Unstoppable CR7 makes history! Cristiano Ronaldo has once again shown the world 
 He continues to amaze fans with his skill, dedication, and incredible goal-scoring ability. You might be wondering what this new record is and why it's so special for him and Portugal. Let's dive deep into the remarkable **Cristiano Ronaldo new record** that has everyone talking.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ He continues to amaze fans with his skill, dedication, and incredible goal-scori
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## What is the New Record?
@@ -42,6 +44,7 @@ Cristiano Ronaldo has officially set an even higher benchmark for **internationa
 Imagine scoring more goals for your country than anyone else in history – that's what CR7 has done. This particular **Cristiano Ronaldo Portugal record** increases the distance between him and any other player. It's an achievement that truly redefines what's possible in international football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Imagine scoring more goals for your country than anyone else in history – that
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This latest accomplishment adds another shining star to his incredible list of **Ronaldo achievements**. Every time he steps onto the pitch for the **Portugal national team**, you know something special could happen. And often, it does!
@@ -62,6 +66,7 @@ This latest accomplishment adds another shining star to his incredible list of *
 Cristiano Ronaldo's journey to becoming the undisputed king of **international goals** is a story of incredible hard work and talent. His path with the **Portugal national team** began many years ago, and he has consistently improved and delivered. From a young, tricky winger to a powerful, prolific striker, his evolution has been fascinating to watch.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Cristiano Ronaldo's journey to becoming the undisputed king of **international g
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You can trace his goal-scoring genius through more than two decades of top-level football. This enduring commitment to excellence is a huge reason for his numerous **Ronaldo achievements**. It’s a testament to his unmatched dedication.

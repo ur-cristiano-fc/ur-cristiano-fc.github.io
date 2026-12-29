@@ -21,6 +21,7 @@ CR7's New Portugal Look!
 ## Cristiano Ronaldo Shines in PUMA's Fresh Portugal 2026 Kits!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's New Portugal Look!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Get ready to cheer because something super exciting is happening in the world of football! Cristiano Ronaldo, your favorite player, is now rocking brand-new gear. He looks absolutely incredible in the latest PUMA Portugal 2026 kits. This is a huge moment for fans everywhere!
@@ -41,6 +43,7 @@ The new Portugal national team kits from PUMA are here, and they are truly spect
 ### The Big Reveal: A Fresh Start for the Seleção
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The new Portugal national team kits from PUMA are here, and they are truly spect
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The world recently got its first peek at the amazing new PUMA football kits. These kits are not just clothes; they represent the heart and soul of Portugal's football dream. The **Portugal 2026 kit release** has sparked joy and anticipation among fans. It shows off the beautiful colors and spirit of the *Seleção kits*.
@@ -61,6 +65,7 @@ Seeing Cristiano Ronaldo in the new gear was a moment everyone will remember. He
 ### A Deeper Look at the Design: The PUMA Magic
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Seeing Cristiano Ronaldo in the new gear was a moment everyone will remember. He
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 PUMA has truly outdone itself with these *PUMA Portugal kits*. They have created something that feels fresh, modern, and deeply connected to Portugal's rich history. Every detail, from the fabric to the crest, tells a story of passion and pride. You will love how much thought has gone into these designs.

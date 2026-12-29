@@ -22,6 +22,7 @@ Are you curious about how Cristiano Ronaldo, one of the greatest football player
 This article will explore the supplements Cristiano Ronaldo might be taking in 2026 to maintain his incredible performance. We will dive into popular choices for top athletes and what science says about them. Remember, supplements are just one part of a bigger picture.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This article will explore the supplements Cristiano Ronaldo might be taking in 2
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Foundation: Why Athletes Use Supplements
@@ -42,6 +44,7 @@ Top athletes like Ronaldo push their bodies to the limit every single day. Train
 However, supplements are not magic pills. They work best when combined with a strict diet, intense training, and plenty of rest. Ronaldo's success is a mix of all these things, not just what he takes in a bottle.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ However, supplements are not magic pills. They work best when combined with a st
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Ronaldo's Performance Secrets: Beyond the Field
@@ -62,6 +66,7 @@ Cristiano Ronaldo's dedication to his body is legendary. He trains relentlessly,
 He would be focusing on recovery, joint health, energy, and overall well-being. These choices help him compete against younger players who have more natural advantages. So, what specific supplements might be in his arsenal?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ He would be focusing on recovery, joint health, energy, and overall well-being. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Fueling the Machine: Protein Power for Recovery

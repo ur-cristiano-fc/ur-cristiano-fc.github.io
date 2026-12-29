@@ -21,6 +21,7 @@ Cristiano Ronaldo, often called CR7, has done it again. He has set another amazi
 ## Portugal's King: A New Chapter in an Unstoppable Story
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Cristiano Ronaldo, often called CR7, has done it again. He has set another amazi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine someone who never stops trying to be the best, someone who breaks records like it's his favorite hobby. That's exactly what Cristiano Ronaldo does every time he steps onto the pitch for the **Portugal national team**. He's not just a player; he's a true **football legend** who inspires millions around the world. Every goal he scores adds another shining star to his crown.
@@ -41,6 +43,7 @@ You see, Cristiano Ronaldo isn't just a great player; he's a force of nature. He
 ## The Amazing New Feat: What is This Unbreakable Record?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You see, Cristiano Ronaldo isn't just a great player; he's a force of nature. He
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 So, what exactly is this incredible new record that Cristiano Ronaldo just set? He has now become the player with the most appearances in men's international football history. This means he has played more games for his country than anyone else, ever. You can truly appreciate the huge number of **CR7 goals** and games he has played.
@@ -61,6 +65,7 @@ This achievement is not just about scoring goals, though he has plenty of those!
 ## A Journey of Goals: Ronaldo's Story with Portugal
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This achievement is not just about scoring goals, though he has plenty of those!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo's adventure with the **Portugal national team** began many years ago. He first played for his country when he was just 18 years old. Can you imagine playing for your country at such a young age? He quickly showed everyone that he was special.

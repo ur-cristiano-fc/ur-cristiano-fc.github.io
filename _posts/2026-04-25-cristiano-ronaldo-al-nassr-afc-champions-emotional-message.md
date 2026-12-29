@@ -21,6 +21,7 @@ specialfeature: "Wall Decoration"
 CR7's Emotional Eight-Word Reaction! Imagine the roar of the crowd, the flashing lights, and the pure joy that washes over an entire city. That's exactly what happened when Al-Nassr, led by the legendary Cristiano Ronaldo, finally ended their incredible 28-year wait for a monumental trophy. This wasn't just any win; it was a moment etched in the history books of Saudi football forever.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's Emotional Eight-Word Reaction! Imagine the roar of the crowd, the flashing
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You can almost feel the excitement, can't you? This blog will dive deep into that historic victory, Cristiano Ronaldo's powerful *emotional message*, and what this epic *club success* means for Al-Nassr and the future of *Saudi football*. Get ready to explore a journey of dedication, passion, and ultimate triumph.
@@ -41,6 +43,7 @@ You can almost feel the excitement, can't you? This blog will dive deep into tha
 The air was thick with anticipation, heavy with decades of hopes and dreams. Fans had waited nearly three decades for this exact feeling. This win wasn't just for the team on the field; it was for generations of supporters.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The air was thick with anticipation, heavy with decades of hopes and dreams. Fan
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It was a victory that brought tears to many eyes and showed the world the incredible spirit of this club. You could see the raw emotion on everyone's faces, from the youngest fan to the oldest club legend. This was truly a special night for the yellow and blue.
@@ -61,6 +65,7 @@ It was a victory that brought tears to many eyes and showed the world the incred
 For twenty-eight long years, the coveted *AFC Champions League* trophy had eluded Al-Nassr. It felt like an eternity for the loyal fans, who year after year hoped their team would reach the pinnacle of Asian football. Each season brought new hopes, and sometimes, new heartbreaks, but the dream never faded.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ For twenty-eight long years, the coveted *AFC Champions League* trophy had elude
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The club has a rich history, always striving for greatness in *Saudi football*. They've had many successes domestically, but the regional crown, the *Al-Nassr AFC Champions League win*, remained out of reach. This created a profound sense of longing among the faithful, making every match feel like a step towards destiny.

@@ -21,6 +21,7 @@ CR7's Final World Cup Journey!
 ## Cristiano Ronaldo Confirms 2026 World Cup: His Last Dance!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's Final World Cup Journey!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Get ready for some truly amazing news! The one and only Cristiano Ronaldo has said he wants to play in the **Cristiano Ronaldo 2026 World Cup**. This means we might get to see our favorite football legend one more time on the world's biggest stage. It's going to be his last dance, a super special moment for everyone.
@@ -41,6 +43,7 @@ Imagine watching **Cristiano Ronaldo World Cup 2026**! It's like a dream come tr
 Many people wondered about **Ronaldo future** and if he would play in another World Cup. Now, we have an answer that makes us all excited. He is still hungry to play and win for his country. It truly marks a monumental moment in sports.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Many people wondered about **Ronaldo future** and if he would play in another Wo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Big Announcement: Ronaldo's Road to 2026
@@ -61,6 +65,7 @@ It's official, folks! Cristiano Ronaldo, the man who breaks records for fun, has
 This confirmation means that **Is 2026 Ronaldo's last World Cup** is a question that now has a clear answer. He sees this as his final chance to win the biggest trophy in football. You can feel the excitement building already. What an incredible journey it will be!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This confirmation means that **Is 2026 Ronaldo's last World Cup** is a question 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This decision shows his amazing dedication and love for the **Portugal national team**. For a **football legend** like him, stepping onto that pitch in 2026 will be a historic moment. We all want to cheer him on every step of the way.

@@ -22,6 +22,7 @@ Behind every legend is a story of love, sacrifice, and resilience. In Cristiano 
 This detailed article explores her life, challenges, and unwavering influence on Ronaldo’s success, giving readers a deeper understanding of the woman behind the global superstar.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This detailed article explores her life, challenges, and unwavering influence on
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -42,6 +44,7 @@ This detailed article explores her life, challenges, and unwavering influence on
 When we speak about **Cristiano Ronaldo**, we often think of record-breaking goals, luxury lifestyles, and unmatched athleticism. Yet, behind this legendary footballer stands a woman whose courage and sacrifices laid the foundation for his greatness — **Maria Dolores Aveiro**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ When we speak about **Cristiano Ronaldo**, we often think of record-breaking goa
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 For fans searching for “**cristiano ronaldo mom**,” this article offers a complete insight into her life, her impact on Ronaldo’s mindset, and her journey as a mother, survivor, and role model.
@@ -62,6 +66,7 @@ For fans searching for “**cristiano ronaldo mom**,” this article offers a co
 ## 1. Who Is Maria Dolores Aveiro?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ For fans searching for “**cristiano ronaldo mom**,” this article offers a co
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 **Maria Dolores dos Santos Aveiro** was born on **December 31, 1954**, in the Portuguese island of Madeira. Coming from a humble background, she grew up in a large family with limited means. Life wasn’t easy in the small parish of São Pedro, Funchal, where economic hardship was a daily reality.

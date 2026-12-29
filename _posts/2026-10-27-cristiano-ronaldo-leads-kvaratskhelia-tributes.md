@@ -21,6 +21,7 @@ CR7 shows class, tributes flow in the football world. Imagine one of the greates
 You might be wondering what all the fuss is about. Well, football isn't just about goals and wins; it's also about respect and support. When a fellow player gets hurt, especially with something serious like an ACL injury, the entire community often rallies around them. This time, the spotlight was on the amazing **Cristiano Ronaldo Kvaratskhelia tribute**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You might be wondering what all the fuss is about. Well, football isn't just abo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Heart of Football: Ronaldo's Kind Gesture
@@ -41,6 +43,7 @@ Football is a game of passion, skill, and sometimes, unfortunate injuries. Khvic
 Then, something wonderful happened that captured everyone's attention. Cristiano Ronaldo, known for his incredible goals and intense competitive spirit, paused to offer comfort. He sent a public **Cristiano Ronaldo Kvaratskhelia message**, showing his immense respect. This **Ronaldo sportsmanship** was a true highlight in recent **ESPN football news**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Then, something wonderful happened that captured everyone's attention. Cristiano
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### What Exactly Happened to Kvaratskhelia?
@@ -61,6 +65,7 @@ Khvicha Kvaratskhelia, often called "Kvara," is a talented winger who has been a
 An ACL injury involves one of the main ligaments in the knee, and it often requires surgery and a long time to heal. It's a very difficult moment for any footballer, as it takes them away from the game they love. This injury news deeply saddened his club, his teammates, and fans worldwide. They all wish him a speedy **Kvaratskhelia recovery**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ An ACL injury involves one of the main ligaments in the knee, and it often requi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Cristiano Ronaldo's Message: A Beacon of Hope

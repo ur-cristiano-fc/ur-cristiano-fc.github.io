@@ -22,6 +22,7 @@ You know MrBeast, right? He's the awesome YouTube star who does super cool chall
 Well, it happened, and let me tell you, Ronaldo surprised MrBeast in ways you might not expect! This was a truly incredible celebrity encounter that everyone was talking about. You're about to dive deep into the MrBeast Cristiano Ronaldo experience, a fantastic CR7 collaboration.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Well, it happened, and let me tell you, Ronaldo surprised MrBeast in ways you mi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The World’s Biggest Stars Collide: Cristiano Ronaldo MrBeast
@@ -42,6 +44,7 @@ You’ve seen MrBeast make incredible videos, from building real-life Squid Game
 On the other side, Cristiano Ronaldo is a name known in every corner of the world. He's a football legend, scoring amazing goals and winning countless awards. Many call him the greatest player of all time.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ On the other side, Cristiano Ronaldo is a name known in every corner of the worl
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When news first hinted at a Cristiano Ronaldo MrBeast collaboration, the internet went wild. Fans of both stars were eagerly waiting to see what magic they would create together. It was a dream team meeting of digital and sports royalty.
@@ -62,6 +66,7 @@ When news first hinted at a Cristiano Ronaldo MrBeast collaboration, the interne
 MrBeast is famous for his elaborate video ideas and his ability to pull off nearly impossible feats. His team works tirelessly to make sure every single video is bigger and better than the last. He always aims for the wow factor.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ MrBeast is famous for his elaborate video ideas and his ability to pull off near
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When it came to filming with CR7, you can bet the stakes were even higher. This wasn't just another challenge; this was an encounter with a global icon. The planning for the MrBeast Cristiano Ronaldo video must have been meticulous and highly secretive.

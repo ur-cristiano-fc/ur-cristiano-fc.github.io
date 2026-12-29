@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 The air is thick with anticipation, and **Ronaldo's Portugal fate** for the upcoming **international friendlies** is on everyone's mind. Football fans around the globe are eagerly waiting to see if the legendary forward will be part of the **Portugal squad**. **Roberto Martinez**, the national team coach, faces a monumental decision regarding **Cristiano Ronaldo March friendlies**. You might be wondering, "Will **CR7** be playing for Portugal?"
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ The air is thick with anticipation, and **Ronaldo's Portugal fate** for the upco
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just any regular squad announcement; it's about a player who has defined an era. The question of **Cristiano Ronaldo March friendlies** goes beyond mere selection. It touches on experience, form, and the future direction of the **Portugal national team**. Let's dive into this intriguing situation that has football fans buzzing.
@@ -41,6 +43,7 @@ This isn't just any regular squad announcement; it's about a player who has defi
 **Roberto Martinez** has a crucial choice to make as he prepares to announce his **Portugal squad announcement** for March. These upcoming matches are not competitive, but they are vital preparation for bigger tournaments ahead. The focus keyword, **Cristiano Ronaldo March friendlies**, perfectly encapsulates the core of this discussion. You can feel the weight of expectation on Martinez's shoulders.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This isn't just any regular squad announcement; it's about a player who has defi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The coach needs to balance the immense value of an experienced leader like Ronaldo with the need to test new talent. Every decision made now will shape the team's strategy moving forward. It’s a classic dilemma for any national team coach.
@@ -61,6 +65,7 @@ The coach needs to balance the immense value of an experienced leader like Ronal
 You might ask why these games matter so much if they don't count for points. **International friendlies** are like practice sessions but on a much bigger stage. They give coaches a chance to try out new formations and test different players in various roles. This is especially true for the **Portugal national team**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You might ask why these games matter so much if they don't count for points. **I
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 These matches are also crucial for building team chemistry among players who usually play for different clubs. For **Roberto Martinez**, the March friendlies are a golden opportunity. He can assess his squad's depth and cohesion.

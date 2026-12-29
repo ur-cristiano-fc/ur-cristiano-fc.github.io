@@ -21,6 +21,7 @@ Cristiano Ronaldo Not Retiring! Accepts Punishment & Continues Legend.
 CR7 isn't done yet! You might have heard whispers, read headlines, or seen social media posts wondering about the legendary **Cristiano Ronaldo retirement**. But let's set the record straight right now. The superstar, known globally as CR7, is far from hanging up his boots and is ready to write more chapters in his incredible story.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 isn't done yet! You might have heard whispers, read headlines, or seen socia
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 For a moment, many people thought **is Cristiano Ronaldo retiring** was a real possibility. After the FIFA World Cup and some changes in his club career, rumors started flying around. However, you can rest assured that those were just rumors, fueled by uncertainty rather than fact.
@@ -41,6 +43,7 @@ Cristiano Ronaldo has faced challenges head-on, just as he always does. He's a p
 Let's dive into what's really happening with one of football's greatest players. You'll soon understand why his journey is far from over. His incredible resilience and passion for the game continue to inspire millions around the globe.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Let's dive into what's really happening with one of football's greatest players.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Whispers and the Reality: Is Cristiano Ronaldo Retiring?
@@ -61,6 +65,7 @@ You might have found yourself searching for "is Cristiano Ronaldo retiring" afte
 However, the man himself quickly silenced these talks with his actions. He made it clear through his commitments and performances that he has no plans to step away from the beautiful game. His focus remains firmly on playing and winning.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ However, the man himself quickly silenced these talks with his actions. He made 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 So, for those of you wondering, the answer is a resounding no! **Cristiano Ronaldo retirement** is not on the cards right now. He is still very much active and planning to contribute significantly to his club and country for years to come.

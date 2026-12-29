@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 Futbol tarihinin en büyük golcülerinden biri olan Cristiano Ronaldo'nun inanılmaz kariyerine hoş geldiniz. Siz de onun kaç gol attığını, hangi takımlarda ne kadar fileleri havalandırdığını merak ediyor musunuz? İşte size **detaylı** bir rehber hazırladık.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Futbol tarihinin en büyük golcülerinden biri olan Cristiano Ronaldo'nun inan�
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Bu yazıda, Cristiano Ronaldo’nun kariyerinde kaç golü var sorusunun cevabını kulüp kulüp inceleyeceğiz. Ayrıca, Portekiz Milli Takımı için attığı golleri de bulabileceksiniz. Hazırsanız, bu efsanevi yolculuğa başlayalım!
@@ -42,6 +44,7 @@ Bu yazıda, Cristiano Ronaldo’nun kariyerinde kaç golü var sorusunun cevabı
 Cristiano Ronaldo, sadece bir futbolcu değil, adeta bir gol makinesidir. Onun kariyeri boyunca attığı goller, sayısız rekoru beraberinde getirmiştir. Her maçta attığı gollerle tüm dünyayı büyülemeyi başarmıştır.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Cristiano Ronaldo, sadece bir futbolcu değil, adeta bir gol makinesidir. Onun k
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Bu goller, futbol tarihine altın harflerle yazılmıştır ve onun adını ölümsüzleştirmiştir. Gol sevinçleri ve maçları kazandıran vuruşları hala akıllardadır. Bu sayfalarda size **cristiano ronaldo’nun kariyerinde kaç golü var** sorusunun tüm cevaplarını sunacağız.
@@ -62,6 +66,7 @@ Bu goller, futbol tarihine altın harflerle yazılmıştır ve onun adını öl�
 Cristiano Ronaldo'nun attığı her gol, sadece bir sayıdan ibaret değildir. Her gol, azminin, çalışkanlığının ve futbola olan aşkının bir kanıtıdır. O, her zaman daha fazlasını istemiştir.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Cristiano Ronaldo'nun attığı her gol, sadece bir sayıdan ibaret değildir. H
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Bu rekorlar, genç futbolculara ilham kaynağı olmuş, onlara asla pes etmemeleri gerektiğini göstermiştir. Onun uzun ve başarılı kariyeri bu yüzden çok kıymetlidir. Şimdi **cristiano ronaldo’nun kariyerinde kaç golü var** sorusunu daha yakından inceleyelim.

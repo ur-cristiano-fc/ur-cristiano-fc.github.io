@@ -21,6 +21,7 @@ Al Nassr & Ronaldo in final!
 ## Cristiano Ronaldo Leads Al Nassr to Asian Champions League Two Final!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Al Nassr & Ronaldo in final!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This is truly exciting news for football fans everywhere! The legendary Cristiano Ronaldo has led his team, Al Nassr FC, all the way to the Asian Champions League Two final. It’s a huge moment for Saudi football and for the club. You won't want to miss the Cristiano Ronaldo ACL final.
@@ -41,6 +43,7 @@ Everyone is talking about this incredible achievement. Cristiano Ronaldo, often 
 You must be wondering how Al Nassr FC reached this stage. It was a long and challenging path. Every match was important, and the team played with passion. They worked together to achieve their dream.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You must be wondering how Al Nassr FC reached this stage. It was a long and chal
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Ronaldo's Incredible Journey to the Final
@@ -61,6 +65,7 @@ The moment Cristiano Ronaldo joined Al Nassr FC, hopes were high. People knew he
 He has been a true leader on and off the field. You can see his determination in every single game. This dedication has helped Al Nassr FC reach new heights. Fans are eagerly waiting to see the Cristiano Ronaldo ACL final.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He has been a true leader on and off the field. You can see his determination in
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Power of CR7

@@ -21,6 +21,7 @@ CR7's 'toys' revealed! Get ready to peek inside a garage full of dreams. We're t
 It's truly a sight to behold, showcasing his amazing taste and the rewards of his hard work. You'll be amazed by the shiny, fast, and super expensive cars he calls his own. This isn't just a car collection; it's a display of sheer **football star wealth** and passion.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ It's truly a sight to behold, showcasing his amazing taste and the rewards of hi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## What Makes Cristiano Ronaldo's Supercar Collection So Special?
@@ -41,6 +43,7 @@ Cristiano Ronaldo, or CR7 as many call him, isn't just known for his football sk
 You might wonder why someone needs so many supercars. For Ronaldo, it's not just about getting from one place to another. It's about enjoying the finest engineering, breathtaking speed, and undeniable luxury. Each car tells a story of passion, power, and precision, much like his career.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might wonder why someone needs so many supercars. For Ronaldo, it's not just
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Ronaldo's Early Days and His Growing Passion
@@ -61,6 +65,7 @@ Before he had a **hypercar garage** filled with millions of dollars worth of veh
 His car journey shows how far he's come from his humble beginnings in Madeira. Each new addition to his **ronaldo car collection** marks another milestone in his incredible life. It’s a journey from dreaming about cars to owning some of the world's rarest and fastest machines.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His car journey shows how far he's come from his humble beginnings in Madeira. E
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## A Look Inside CR7's Hypercar Garage: The Crown Jewels

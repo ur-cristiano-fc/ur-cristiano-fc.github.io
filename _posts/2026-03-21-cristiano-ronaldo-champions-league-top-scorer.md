@@ -21,6 +21,7 @@ specialfeature: "Crew Neck Jersey"
 CR7 still reigns supreme! When you talk about the greatest goal scorers in football, one name always shines the brightest in the UEFA Champions League. That name is Cristiano Ronaldo. He is the king of goal scoring in Europe's biggest club competition, holding the amazing record as the UCL all-time top scorer.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 still reigns supreme! When you talk about the greatest goal scorers in footb
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This incredible achievement shows just how good he is and how much he loves scoring goals. Every time he stepped onto the pitch in a Champions League game, you knew something special might happen. He has truly left his mark on "European football" history.
@@ -41,6 +43,7 @@ It's not just about scoring a few goals here and there; it's about doing it cons
 ### The King of Goals: Cristiano Ronaldo's Incredible Journey
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It's not just about scoring a few goals here and there; it's about doing it cons
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo's adventure in the Champions League began a long time ago. He first played for Sporting Lisbon, then became a superstar at Manchester United. It was there that he started to show the world his incredible "goal scoring" talent.
@@ -61,6 +65,7 @@ He then moved to Real Madrid, where he truly cemented his place as a "football l
 Later, he also played for Juventus, adding even more goals to his incredible tally. Each club he played for saw him shine brightly in the biggest club competition of all. This shows his dedication and skill throughout his long and successful career.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Later, he also played for Juventus, adding even more goals to his incredible tal
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### A Goal-Scoring Machine: Numbers You Won't Believe

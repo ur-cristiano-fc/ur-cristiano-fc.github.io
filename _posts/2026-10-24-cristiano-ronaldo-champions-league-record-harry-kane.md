@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Imagine a superhero in football, someone who scored goals in the Champions League like no one else. That hero is Cristiano Ronaldo. He holds a truly amazing **Cristiano Ronaldo Champions League record**. Now, a new challenger, Harry Kane, is looking at those records and dreaming big. He's got his sights set on some of those incredible **Ronaldo UCL records**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine a superhero in football, someone who scored goals in the Champions Leagu
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might wonder, can anyone really catch up to such a legend? It's like trying to climb the highest mountain. Harry Kane is now playing for Bayern Munich, a super strong team, and he is scoring goals like crazy. This has everyone talking: **Kane eyes CR7's UCL record** as he makes his mark in the tournament.
@@ -41,6 +43,7 @@ You might wonder, can anyone really catch up to such a legend? It's like trying 
 When we talk about the Champions League, Cristiano Ronaldo's name is always the first one people think of. He didn't just play in the competition; he owned it. His **Cristiano Ronaldo Champions League goals** are more than anyone else's in **Champions League history**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ When we talk about the Champions League, Cristiano Ronaldo's name is always the 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He made the impossible look easy, scoring goal after goal, season after season. He is truly one of the greatest **UCL top scorers** ever. You could always count on him to deliver in the biggest games.
@@ -61,6 +65,7 @@ He made the impossible look easy, scoring goal after goal, season after season. 
 Cristiano Ronaldo's journey in the Champions League started with Manchester United. He showed flashes of brilliance there, helping them win the trophy. But it was when he moved to Real Madrid that he truly became a phenomenon.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo's journey in the Champions League started with Manchester Unit
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He turned Real Madrid into an unstoppable force, winning the Champions League an unbelievable four times in five years. This incredible run made him a true **Real Madrid legend**, etched forever in the club's history. His **Ronaldo goals** during this period were simply breathtaking, defining an era.

@@ -21,6 +21,7 @@ specialfeature: "Jersey, Shorts"
 Ronaldo Jr. training at giants! Imagine the thrill of seeing a young talent, the son of a legendary football star, taking his first big steps towards a professional career. That's exactly what's happening with Cristiano Ronaldo Jr. right now. Whispers are flying around about a possible Cristiano Ronaldo Jr transfer to a top European football club, and it's exciting to think about what this could mean for the future of the beautiful game.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo Jr. training at giants! Imagine the thrill of seeing a young talent, the
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just any transfer rumor; it's about the CR7 son, a football prodigy who has grown up under the brightest spotlight. Will he follow in his father's huge footsteps and create his own Ronaldo legacy? Let's dive into the exciting world of youth academy football and explore what's next for this promising young player.
@@ -41,6 +43,7 @@ This isn't just any transfer rumor; it's about the CR7 son, a football prodigy w
 Cristiano Ronaldo Jr., often called 'Cristianinho,' is the eldest son of the global football icon, Cristiano Ronaldo. Born in 2010, this young man has always been surrounded by football. From a very young age, he's been seen on pitches, kicking balls, and learning the game right alongside his famous father.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo Jr., often called 'Cristianinho,' is the eldest son of the glo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might wonder about Cristiano Ronaldo Jr age; he is currently around 14 years old, an exciting time for any aspiring footballer. At this age, players often start to seriously consider their path in a youth academy. This is a crucial period where talent is honed, and big decisions about their future professional career are made.
@@ -61,6 +65,7 @@ His journey has been unique, moving between different countries as his father ch
 ### The Journey So Far: Where Has He Played?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His journey has been unique, moving between different countries as his father ch
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might be curious about Ronaldo son club history and where is Ronaldo Jr training these days. Cristianinho has actually played for the youth teams of several major clubs, following his dad's career path. This unique upbringing means he's seen different styles of European football up close.

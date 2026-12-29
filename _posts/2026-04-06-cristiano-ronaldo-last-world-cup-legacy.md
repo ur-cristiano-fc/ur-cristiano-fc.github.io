@@ -27,6 +27,7 @@ tags: [Cristiano Ronaldo, World Cup, Portugal, Football Legends]
 ## Is This CR7's Last Dance?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -38,6 +39,7 @@ tags: [Cristiano Ronaldo, World Cup, Portugal, Football Legends]
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You've probably asked yourself this question, just like millions of football fans around the world. Was the 2022 FIFA World Cup in Qatar the last time we'll see the legendary **Cristiano Ronaldo last World Cup** appearance? It's a question that brings a mix of sadness and reflection for anyone who has watched him play.
@@ -47,6 +49,7 @@ We're going to take a journey today, looking back at **CR7 World Cup history** a
 ## CR7's Incredible Journey: A Look Back at His World Cup History
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -58,6 +61,7 @@ We're going to take a journey today, looking back at **CR7 World Cup history** a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo has played in many World Cups, making each one special. His journey started when he was just a young player, full of dreams and incredible talent. He's been the star, the captain, and a true inspiration.
@@ -67,6 +71,7 @@ His career at the biggest football tournament has been a rollercoaster of emotio
 ### The Early Days: Young Ronaldo Shines (2006)
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -78,6 +83,7 @@ His career at the biggest football tournament has been a rollercoaster of emotio
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Do you remember a younger Cristiano Ronaldo, full of tricks and speed? His very first World Cup was in Germany in 2006, and he was only 21 years old. He wasn't the main star yet, but you could already see his amazing potential.

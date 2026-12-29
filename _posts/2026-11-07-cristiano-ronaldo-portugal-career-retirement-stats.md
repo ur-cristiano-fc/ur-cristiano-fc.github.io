@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Imagine a world where Cristiano Ronaldo has officially hung up his international boots for Portugal. It's a day many fans dread, but also a moment to reflect on an unbelievable Cristiano Ronaldo Portugal career. You might wonder, what truly defines his time with the national team? Let's dive deep into his best moments and incredible stats, celebrating his legacy after this hypothetical retirement.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine a world where Cristiano Ronaldo has officially hung up his international
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Beginning of a Legend: Early Days with Portugal
@@ -41,6 +43,7 @@ Cristiano Ronaldo's journey with the Portugal national team began way back in Au
 He quickly became more than just a promising talent; he was a spark. His speed, his dazzling dribbling, and his relentless energy brought a new excitement to the team. These early years laid the essential foundation for an amazing, long international career.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He quickly became more than just a promising talent; he was a spark. His speed, 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Every time he stepped onto the field, fans knew something special could happen. He wasn't afraid to take on defenders or shoot from distance. His passion was obvious to everyone watching, marking him as a future star.
@@ -61,6 +65,7 @@ Every time he stepped onto the field, fans knew something special could happen. 
 His first major tournament was Euro 2004, held right there in his home country, Portugal. Ronaldo scored his very first international goal in the opening match against Greece, a powerful header that introduced him to the world. It was a bittersweet tournament, as Portugal reached the final but then heartbreakingly lost to Greece again.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His first major tournament was Euro 2004, held right there in his home country, 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Even though they didn't win the trophy, Cristiano Ronaldo showed the entire world what he could do on the big stage. He quickly became a fan favorite, inspiring millions with his fearless play and undeniable talent. This early taste of a major final, and the pain of losing, deeply fueled his desire to win big trophies with his country. You could see the hunger in his eyes.

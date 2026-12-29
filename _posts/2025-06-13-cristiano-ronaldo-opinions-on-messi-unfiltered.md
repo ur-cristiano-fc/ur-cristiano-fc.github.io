@@ -23,6 +23,7 @@ Cristiano Ronaldo and Lionel Messi have defined football’s modern era, captiva
 This article explores Ronaldo’s unfiltered opinions on Messi, drawing from interviews, press conferences, and candid moments. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ This article explores Ronaldo’s unfiltered opinions on Messi, drawing from int
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -43,6 +45,7 @@ We examine the evolution of their relationship, the mutual respect behind the co
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ We examine the evolution of their relationship, the mutual respect behind the co
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Rivalry That Shaped a Generation
@@ -63,6 +67,7 @@ We examine the evolution of their relationship, the mutual respect behind the co
 The rivalry between Cristiano Ronaldo and Lionel Messi began in the late 2000s, when both players dominated La Liga with Real Madrid and Barcelona, respectively. Their head-to-head battles in El Clásico, Champions League, and Ballon d’Or races became the centerpiece of global football discussion, elevating both to legendary status.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ The rivalry between Cristiano Ronaldo and Lionel Messi began in the late 2000s, 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### How the Rivalry Influenced Football

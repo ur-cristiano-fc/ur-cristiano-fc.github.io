@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 You know Cristiano Ronaldo, right? He's a famous football player, a real superstar! Imagine how he feels when his team leaves a big tournament like the World Cup. It's a mix of sadness, pride, and lots of memories.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You know Cristiano Ronaldo, right? He's a famous football player, a real superst
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 After Portugal's journey in the World Cup came to an end, Cristiano Ronaldo shared some very special pictures. These `Cristiano Ronaldo World Cup photos` let us see his feelings and his amazing journey. He posted them on his social media, showing everyone his heart.
@@ -41,6 +43,7 @@ After Portugal's journey in the World Cup came to an end, Cristiano Ronaldo shar
 After a tough loss, it's natural to feel sad. Cristiano Ronaldo, often called `CR7`, felt this too. He took to his social media to share his thoughts and feelings with millions of fans around the world.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ After a tough loss, it's natural to feel sad. Cristiano Ronaldo, often called `C
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His `social media tribute` was more than just words; it was a collection of powerful `Ronaldo World Cup photos`. These pictures showed different moments from his time at the tournament. You could see the joy, the struggle, and the team spirit in every shot.
@@ -61,6 +65,7 @@ It was a very heartfelt message from a true `football legend`. He thanked everyo
 He didn't just share happy pictures. Some photos showed the intensity of the games, and others captured quiet moments. This honest look at his `World Cup journey` really connected with his fans.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He didn't just share happy pictures. Some photos showed the intensity of the gam
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This `CR7 post elimination` was a moment of deep reflection. It showed us the man behind the superstar. You could feel his dedication to the `Portugal national team` through his words and these amazing images.

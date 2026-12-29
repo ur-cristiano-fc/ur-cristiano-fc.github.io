@@ -24,6 +24,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 ## Article Summary
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -35,6 +36,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -44,6 +46,7 @@ Explore the relationship journey between Cristiano Ronaldo and Georgina Rodrígu
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ Explore the relationship journey between Cristiano Ronaldo and Georgina Rodrígu
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Where It All Began: A Chance Meeting at Gucci
@@ -64,6 +68,7 @@ In 2016, Cristiano Ronaldo was already a household name — global football icon
 They met in the most ordinary of places — through a casual shopping experience that turned extraordinary. As Georgina later shared in interviews, it was "love at first sight." The chemistry was immediate. Their first encounter wasn’t just star-struck — it was the beginning of a genuine connection.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -75,6 +80,7 @@ They met in the most ordinary of places — through a casual shopping experience
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 > *"The first meeting with Ronaldo was at Gucci, where I worked as a sales assistant. Days later, we met again at another event and it was then we could talk in a relaxed atmosphere." – Georgina Rodríguez*

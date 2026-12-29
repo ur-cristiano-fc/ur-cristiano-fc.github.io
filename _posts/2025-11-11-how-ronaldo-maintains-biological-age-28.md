@@ -22,6 +22,7 @@ Cristiano Ronaldo, one of the most influential athletes in the world, continues 
 Ronaldo’s fitness is not just about intense training. It is the result of a lifestyle that balances nutrition, rest, recovery science, and psychological discipline. Understanding Ronaldo's daily routine can offer valuable insights for athletes, fitness enthusiasts, and anyone wanting to improve their physical health.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Ronaldo’s fitness is not just about intense training. It is the result of a li
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Ronaldo’s Daily Routine Overview
@@ -46,6 +48,7 @@ Ronaldo organizes his day with precision. He prioritizes:
 * Hydration and muscle recovery therapy
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -57,6 +60,7 @@ Ronaldo organizes his day with precision. He prioritizes:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His daily routine is not about extremes but balance.
@@ -66,6 +70,7 @@ His daily routine is not about extremes but balance.
 Ronaldo usually begins his day early. The first part of his day includes:
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -77,6 +82,7 @@ Ronaldo usually begins his day early. The first part of his day includes:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 * Hydration with water (and sometimes electrolyte-infused drinks)

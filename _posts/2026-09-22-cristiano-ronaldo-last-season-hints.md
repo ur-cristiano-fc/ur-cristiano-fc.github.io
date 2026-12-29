@@ -21,6 +21,7 @@ The GOAT's Last Dance?
 Get ready, football fans, because we need to talk about something big. Whispers are growing louder about the future of a living legend. Is this truly going to be Cristiano Ronaldo last season in professional football? Many people are wondering if we are seeing the final moments of an incredible journey.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Get ready, football fans, because we need to talk about something big. Whispers 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo, often called CR7, has hinted at what could be his football retirement. These comments have sent shockwaves across the globe. You might be feeling a mix of excitement and sadness, just like many of us.
@@ -41,6 +43,7 @@ Cristiano Ronaldo, often called CR7, has hinted at what could be his football re
 Recently, Cristiano Ronaldo made some statements that got everyone thinking. He spoke about his long career and the sacrifices he has made. These words sounded a lot like someone looking back on a completed journey. Many media outlets picked up on these hints, sparking widespread CR7 last season rumors.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Recently, Cristiano Ronaldo made some statements that got everyone thinking. He 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 While he didn't announce a specific Cristiano Ronaldo retirement date, his reflections were very telling. He talked about his happiness and achievements, sounding very content. This makes you wonder if he is ready to hang up his boots soon.
@@ -61,6 +65,7 @@ These conversations are happening while he plays for Al Nassr in Saudi Arabia. H
 ## A Look Back: The Unforgettable CR7 Legacy
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ These conversations are happening while he plays for Al Nassr in Saudi Arabia. H
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Before we dive deeper into whether this is Cristiano Ronaldo last season, let's remember his amazing journey. His CR7 legacy is built on pure talent, hard work, and countless goals. He has changed the game of professional football forever. You have surely witnessed some of his incredible moments.

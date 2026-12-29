@@ -21,6 +21,7 @@ You know Cristiano Ronaldo, right? He's one of the greatest football players eve
 That sounds crazy, doesn't it? He would be 41 years old by then. But for a player like Cristiano Ronaldo, nothing seems impossible. We're going to explore if he can make it.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ That sounds crazy, doesn't it? He would be 41 years old by then. But for a playe
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 We'll also look at some amazing Ronaldo 2026 World Cup records he could break. This would add even more sparkle to his already legendary status. Let's dive into his incredible journey.
@@ -41,6 +43,7 @@ We'll also look at some amazing Ronaldo 2026 World Cup records he could break. T
 It's a big question on everyone's mind. Can a footballer play at the highest level past 40? Cristiano Ronaldo certainly thinks so. He has always shown incredible dedication.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It's a big question on everyone's mind. Can a footballer play at the highest lev
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His focus keyword, Cristiano Ronaldo 2026 World Cup, is already buzzing. Many fans believe in his CR7 World Cup potential. Let's see what makes people think he might just do it.
@@ -61,6 +65,7 @@ His focus keyword, Cristiano Ronaldo 2026 World Cup, is already buzzing. Many fa
 Cristiano Ronaldo is known for his amazing fitness. He takes care of his body like a temple. This dedication helps him perform at a top level even now. You can often find articles about his strict diet and training regime, like this one on his fitness secrets [external link placeholder, e.g., Forbes or Men's Health article about CR7's fitness].
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo is known for his amazing fitness. He takes care of his body li
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many athletes retire much earlier than Ronaldo plans to play. But he keeps showing us that age is just a number. His strength and speed are still impressive, even as he gets older. He defies expectations with every game he plays.

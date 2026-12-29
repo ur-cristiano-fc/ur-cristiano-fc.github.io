@@ -21,6 +21,7 @@ Al-Nassr's new dawn, thanks CR7! Get ready to explore an amazing story of change
 We will dive into the incredible journey of *Al-Nassr FC* and how Cristiano Ronaldo's arrival created a buzz that led to big changes. You'll understand the deep *CR7 impact* and what the *Cristiano Ronaldo new Al-Nassr era* truly means. This is a story about ambition, golden touches, and a bright future for *Saudi football*.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ We will dive into the incredible journey of *Al-Nassr FC* and how Cristiano Rona
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Golden Arrival: CR7 Joins Al-Nassr FC
@@ -41,6 +43,7 @@ Imagine the biggest news in football, something that makes everyone stop and sta
 You might remember how excited everyone was, not just in Saudi Arabia, but all over the globe. People who had never heard of *Al-Nassr FC* were suddenly looking them up. This was the start of something truly special, signaling the beginning of the *Cristiano Ronaldo new Al-Nassr era*. You can see the official announcement and the pure excitement on Al-Nassr's official website.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might remember how excited everyone was, not just in Saudi Arabia, but all o
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### More Than Just a Player: A True Football Takeover
@@ -61,6 +65,7 @@ When CR7 signed, it wasn't just a player joining a team. It was a huge statement
 This wasn't just a transfer; it felt like a silent *football takeover* was beginning. Ronaldo’s presence alone brought so much attention and potential. It opened the door for even bigger things to happen, things that would change *Al-Nassr FC* from its very roots.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This wasn't just a transfer; it felt like a silent *football takeover* was begin
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Big Change: Al-Nassr's Club Ownership Transformation

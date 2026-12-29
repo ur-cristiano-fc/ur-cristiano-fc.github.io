@@ -21,6 +21,7 @@ This isn't just any game; it's the very top level of football in Asia. Al Nassr 
 ## The Big Goal: 2026-27 AFC Champions League Elite
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This isn't just any game; it's the very top level of football in Asia. Al Nassr 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The AFC Champions League Elite is the newest and most exciting club tournament in Asian football. It's like the Champions League in Europe, but for teams in Asia. This special competition will start in the 2026-27 season. This makes it a huge target for teams like Al Nassr.
@@ -41,6 +43,7 @@ Winning this trophy would mean so much for Cristiano Ronaldo Al Nassr AFC Champi
 You might be wondering, what exactly is the AFC Champions League Elite? It's a new name for the top tier of club football in Asia, making it even more exclusive. This change aims to bring even more excitement and bigger teams together. It's a very big deal for Asian football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might be wondering, what exactly is the AFC Champions League Elite? It's a n
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why 2026-27 is Special
@@ -61,6 +65,7 @@ The 2026-27 season marks the very first time this competition will be called the
 Cristiano Ronaldo's drive to win is legendary. He doesn't just play; he plays to win every single game and every single competition. This upcoming elite competition perfectly matches his ambition. He wants to leave his mark on CR7 Asian football in a big way.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo's drive to win is legendary. He doesn't just play; he plays to
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The team knows that aiming for the AFC Champions League dates in 2026-27 means a lot of hard work. But they are ready for it. They are preparing to be in the best possible shape. Al Nassr wants to be truly elite.

@@ -21,6 +21,7 @@ Like Father, Like Son! Have you ever wondered if magic can be passed down throug
 The young star is making big waves on the soccer field right now. He is showing everyone that he has inherited his famous dad's incredible talent. Get ready to explore how **Cristiano Ronaldo son** is taking the soccer world by storm!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ The young star is making big waves on the soccer field right now. He is showing 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Journey at Al-Nassr Academy
@@ -41,6 +43,7 @@ Every great hero needs a starting point for their amazing adventures. For this y
 While training with the **Al-Nassr youth** teams, he works harder than anyone else on the pitch. You can tell he wants to be the absolute best player in the world. His dedication proves that hard work is just as important as natural talent.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ While training with the **Al-Nassr youth** teams, he works harder than anyone el
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Recreating Iconic CR7 Goals
@@ -61,6 +65,7 @@ Have you seen the viral clips of **CR7 goals** being copied to perfection? **Cri
 When you watch **Ronaldo junior highlights**, you might rub your eyes in disbelief. He scores headers, volleys, and tap-ins just like his legendary father. It is almost like watching a miniature version of the five-time Ballon d'Or winner!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ When you watch **Ronaldo junior highlights**, you might rub your eyes in disbeli
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Closer Look at the Stats

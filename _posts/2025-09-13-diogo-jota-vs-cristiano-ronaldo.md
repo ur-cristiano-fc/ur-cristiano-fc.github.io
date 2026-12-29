@@ -22,6 +22,7 @@ The debate between **Diogo Jota vs Cristiano Ronaldo** has become increasingly p
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ The debate between **Diogo Jota vs Cristiano Ronaldo** has become increasingly p
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 # Diogo Jota vs Cristiano Ronaldo: Who Shines Brighter for Portugal?  
@@ -47,6 +49,7 @@ In this blog, we’ll explore:
 - What the future looks like for Portugal’s attack.  
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -58,6 +61,7 @@ In this blog, we’ll explore:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -68,6 +72,7 @@ In this blog, we’ll explore:
 ## Cristiano Ronaldo: The Legend Who Redefined Portuguese Football  
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -79,6 +84,7 @@ In this blog, we’ll explore:
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Early Career and Rise to Stardom  

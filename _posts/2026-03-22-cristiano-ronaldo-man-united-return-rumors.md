@@ -21,6 +21,7 @@ Is CR7 coming home? The world of football is buzzing with talk about a possible 
 This exciting chatter has fans dreaming big dreams once again. Let's dive deep into all the **Ronaldo transfer speculation** and see what's really happening. You're about to explore everything about these big rumors.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This exciting chatter has fans dreaming big dreams once again. Let's dive deep i
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Story of a Legend: CR7's First Dance at Old Trafford
@@ -41,6 +43,7 @@ Long ago, a young player named Cristiano Ronaldo came to Manchester United. He j
 He spent six wonderful years at Old Trafford, from 2003 to 2009. During this time, he won many trophies, including the Premier League title three times and the Champions League once. He also won his first Ballon d'Or, making him the best player in the world.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He spent six wonderful years at Old Trafford, from 2003 to 2009. During this tim
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You probably remember those amazing moments, watching him dazzle on the pitch. His time at United made him a true legend, and fans still sing his name today. His journey made the idea of an **Old Trafford return** even more special.
@@ -61,6 +65,7 @@ You probably remember those amazing moments, watching him dazzle on the pitch. H
 So, why has all this talk about a **Cristiano Ronaldo Man United return** started again? Well, famous players often get talked about moving clubs, and Ronaldo is one of the biggest. The world of **football transfer rumors** is always busy, and CR7 is a frequent topic.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ So, why has all this talk about a **Cristiano Ronaldo Man United return** starte
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Sometimes, a player might be looking for a new challenge or a fresh start. Or maybe his current team isn't doing as well as he'd like. These things can make people wonder about a big change.

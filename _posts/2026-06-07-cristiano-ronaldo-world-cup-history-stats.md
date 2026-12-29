@@ -21,6 +21,7 @@ CR7's World Cup Journey Revealed!
 Are you ready to dive into the incredible story of a football superstar? We're talking about **Cristiano Ronaldo World Cup** journey, a tale filled with thrilling moments and amazing records. You'll discover how this legendary player left his mark on the biggest stage in football. Get ready to explore his history, exciting results, and mind-blowing stats!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Are you ready to dive into the incredible story of a football superstar? We're t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 We will explore everything from his very first match to his most recent appearance. You will understand why he is considered one of the greatest **football legend stats** generators of all time. Let's start this exciting adventure together!
@@ -41,6 +43,7 @@ We will explore everything from his very first match to his most recent appearan
 Imagine being one of the best football players ever. That's exactly what **Cristiano Ronaldo** is, and his time at the World Cup is a huge part of his fame. He has played in many World Cups, showing off his amazing talent to billions of people. You will see how much he has achieved.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine being one of the best football players ever. That's exactly what **Crist
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His legacy is not just about winning trophies, though those are great too. It's about his passion, his unforgettable goals, and his leadership on the field. You'll learn all about the **Cristiano Ronaldo World Cup record** and what makes him so special. This journey began when he was a young, speedy winger.
@@ -61,6 +65,7 @@ His legacy is not just about winning trophies, though those are great too. It's 
 The year 2006 marked the start of **Cristiano Ronaldo World Cup** adventure. He was a young player, just 21 years old, and already a rising star for Portugal. Everyone was excited to see what he could do on the world stage. You could feel the buzz around him.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The year 2006 marked the start of **Cristiano Ronaldo World Cup** adventure. He 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 **Portugal World Cup history** got a new chapter with him in the squad. He scored his very first World Cup goal against Iran, a penalty kick that showed his calmness under pressure. This tournament was a big moment for him and his team. Portugal had a fantastic run, reaching the semi-finals.

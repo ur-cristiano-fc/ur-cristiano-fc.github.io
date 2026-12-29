@@ -24,6 +24,7 @@ specialfeature: Plastic
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -35,6 +36,7 @@ specialfeature: Plastic
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo's tough childhood in Madeira taught him resilience and ambition. This blog uncovers the early struggles and pivotal moments that molded him into the football icon we admire today.
@@ -44,6 +46,7 @@ Cristiano Ronaldo's tough childhood in Madeira taught him resilience and ambitio
 ## Humble Beginnings in Madeira
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ Cristiano Ronaldo's tough childhood in Madeira taught him resilience and ambitio
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo dos Santos Aveiro was born on February 5, 1985, in Funchal, Madeira—a small island off Portugal’s coast. The youngest of four children in a working-class family, Ronaldo’s childhood was far from easy. His mother, Maria Dolores, worked as a cook, and his father, José Dinis Aveiro, was a municipal gardener and part-time kit man for a local football club.
@@ -64,6 +68,7 @@ Money was tight. The family lived in a modest home with limited resources, but w
 Ronaldo’s mother once shared, *“We didn’t have much, but he always had a ball at his feet. That was all he needed.”*
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -75,6 +80,7 @@ Ronaldo’s mother once shared, *“We didn’t have much, but he always had a b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 

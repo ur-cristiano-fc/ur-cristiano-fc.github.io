@@ -21,6 +21,7 @@ CR7's final whistle? It's a question on every football fan's mind. We're all won
 What an incredible story it has been, full of goals, trophies, and unforgettable moments. From his early days as a quick winger to becoming one of the most prolific goalscorers ever, Cristiano Ronaldo has consistently pushed boundaries. Many people truly consider him a G.O.A.T., or the Greatest Of All Time, for very good reasons.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ What an incredible story it has been, full of goals, trophies, and unforgettable
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Phenomenal CR7 Career: A Journey of Excellence
@@ -41,6 +43,7 @@ Cristiano Ronaldo's career began shining bright at Sporting CP in Portugal, wher
 His time at Real Madrid was truly legendary, breaking countless scoring records and winning four more Champions League titles. You could say he redefined what a modern forward could achieve. He became a true symbol of success and relentless effort during those years.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ His time at Real Madrid was truly legendary, breaking countless scoring records 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 After Real Madrid, he brought his winning mentality to Juventus in Italy, where he continued to score goals and win domestic titles. Even as he got older, his dedication to fitness and performance never wavered. He always looked for new challenges to conquer.
@@ -61,6 +65,7 @@ A return to Manchester United for a second spell was emotional for many fans, sh
 You can learn more about his full career statistics on sites like [Transfermarkt](https://www.transfermarkt.com/cristiano-ronaldo/profil/spieler/8198). This long and successful CR7 career is a big reason why people are so interested in Cristiano Ronaldo's retirement.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You can learn more about his full career statistics on sites like [Transfermarkt
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Al-Nassr Future: CR7's Current Chapter in the Saudi Pro League

@@ -21,6 +21,7 @@ Sneijder on CR7 disrespect!
 ## CR7 Deserved Better: Sneijder Slams Jorge Jesus Over Ronaldo Disrespect
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Sneijder on CR7 disrespect!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Have you ever seen your favorite player not get treated fairly? It's a sad feeling, right? Well, a big football legend, Wesley Sneijder, recently spoke up about something similar. He believes the famous player Cristiano Ronaldo faced *Cristiano Ronaldo disrespect* from coach Jorge Jesus.
@@ -41,6 +43,7 @@ This isn't just about one game. It’s about how someone as great as Ronaldo sho
 ### The Buzz Around *Cristiano Ronaldo Disrespect*
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This isn't just about one game. It’s about how someone as great as Ronaldo sho
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 News about *Cristiano Ronaldo disrespect* has been flying around football fans. Many people were surprised by how things seemed to be going. It really caught the attention of many football lovers around the world.
@@ -61,6 +65,7 @@ Wesley Sneijder, who used to play amazing football himself, wasn't quiet about h
 ### Who is Wesley Sneijder?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Wesley Sneijder, who used to play amazing football himself, wasn't quiet about h
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let's first talk about Wesley Sneijder. He is a truly great *football legend* from the Netherlands. He used to play for famous clubs like Real Madrid and Inter Milan. He was known for his amazing passes and powerful shots.

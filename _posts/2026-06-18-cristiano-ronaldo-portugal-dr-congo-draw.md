@@ -21,6 +21,7 @@ Ronaldo, Portugal's shock draw!
 ### Cristiano Ronaldo's Portugal Frustrated by DR Congo in World Cup Draw
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo, Portugal's shock draw!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Did you hear about the big football game? Cristiano Ronaldo and his famous Portugal team had a tough day. They played against DR Congo in a 2026 World Cup qualifier. Everyone expected Portugal to win easily, but guess what?
@@ -41,6 +43,7 @@ It ended in a surprising draw! This means both teams got one point. For fans of 
 #### The Big Game: Portugal vs. DR Congo
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ It ended in a surprising draw! This means both teams got one point. For fans of 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The air was full of excitement for this important game. Portugal, with their superstar Cristiano Ronaldo, were playing to earn points for the 2026 World Cup. You would think they would just fly past DR Congo, right?
@@ -61,6 +65,7 @@ But football is full of surprises, and this match proved it. The DR Congo team c
 They showed great teamwork and determination from the very start. Portugal, on the other hand, seemed a little off their game. The Portugal DR Congo score remained even throughout.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ They showed great teamwork and determination from the very start. Portugal, on t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ##### How the Match Unfolded

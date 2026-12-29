@@ -22,6 +22,7 @@ In 2025, the debate over who is richer — **Cristiano Ronaldo** or **Lionel Mes
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ In 2025, the debate over who is richer — **Cristiano Ronaldo** or **Lionel Mes
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano vs Messi Net Worth 2025: Quick Overview
@@ -45,6 +47,7 @@ Before diving into the details, here’s a quick comparison of their estimated f
 | **Lionel Messi**      | $580 million+                  | Football salary (Inter Miami), Adidas, Messi Store, Endorsements  | Adidas, Pepsi, Budweiser, Hard Rock Cafe |
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -56,6 +59,7 @@ Before diving into the details, here’s a quick comparison of their estimated f
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -65,6 +69,7 @@ Before diving into the details, here’s a quick comparison of their estimated f
 **Cristiano Ronaldo** remains one of the richest footballers in the world in 2025, with an estimated net worth exceeding **$630 million**, surpassing his long-time rival **Lionel Messi**, whose fortune stands around **$580 million**. However, **Faiq Bolkiah**, the Bruneian royal and footballer, still tops the list of the **world’s richest footballers**, with an estimated net worth of over **$20 billion**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -76,6 +81,7 @@ Before diving into the details, here’s a quick comparison of their estimated f
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---

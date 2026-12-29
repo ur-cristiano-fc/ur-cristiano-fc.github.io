@@ -21,6 +21,7 @@ CR7 hits the screen! Get ready because the world's most famous football legend, 
 Well, get ready for some exciting news about the **Cristiano Ronaldo TV series**! This isn't just a rumour; it's happening, and it's a huge deal. You are about to learn all about this fantastic new project and what it means for the world of **sports entertainment**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Well, get ready for some exciting news about the **Cristiano Ronaldo TV series**
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo's New Adventure: From Pitch to Production
@@ -41,6 +43,7 @@ Imagine your favourite football star, not just playing on the field, but also ma
 This **Cristiano Ronaldo new TV series** will feature him in a double role. He's not just going to act in it, which is exciting enough! He is also stepping behind the scenes as a producer, helping to make sure the show is amazing. You'll see how this makes the series even more special.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This **Cristiano Ronaldo new TV series** will feature him in a double role. He's
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### What Does a "Producer" Do? Ronaldo as a Celebrity Producer
@@ -61,6 +65,7 @@ When we say Cristiano Ronaldo is a producer, what does that actually mean? Think
 As a **celebrity producer**, Ronaldo will use his knowledge and fame to shape the series. He understands what makes people excited and what it takes to achieve greatness. This experience can help make the **Cristiano Ronaldo TV series** truly unique and engaging for you.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ As a **celebrity producer**, Ronaldo will use his knowledge and fame to shape th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might wonder if being a producer is hard, and yes, it is. But Ronaldo is known for his hard work and dedication, right? So, you can be sure he's putting his all into this exciting new venture, just like he does on the football field.

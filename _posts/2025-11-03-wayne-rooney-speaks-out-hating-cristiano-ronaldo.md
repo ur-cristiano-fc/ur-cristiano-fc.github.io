@@ -22,6 +22,7 @@ Wayne Rooney has once again made headlines after commenting on his past relation
 This in-depth article explores the history between Rooney and Ronaldo, the origins of the “hate” rumors, and what these new statements reveal about mutual respect, rivalry, and football legacy.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This in-depth article explores the history between Rooney and Ronaldo, the origi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -42,6 +44,7 @@ This in-depth article explores the history between Rooney and Ronaldo, the origi
 Wayne Rooney and Cristiano Ronaldo are two of the biggest names in football history — teammates turned global superstars. Their paths crossed at Manchester United in the early 2000s, forming one of the most feared attacking partnerships in football. But after years of friendship, competition, and contrasting public statements, fans have often wondered: what’s really going on between Rooney and Ronaldo?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Wayne Rooney and Cristiano Ronaldo are two of the biggest names in football hist
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Cristiano Ronaldo &amp; Wayne Rooney Myth is Settled… <a href="https://twitter.com/WayneRooney?ref_src=twsrc%5Etfw">@waynerooney</a> loves him! 👏🏽❤️<a href="https://twitter.com/hashtag/ronaldo?src=hash&amp;ref_src=twsrc%5Etfw">#ronaldo</a> <a href="https://twitter.com/hashtag/cr7?src=hash&amp;ref_src=twsrc%5Etfw">#cr7</a> <a href="https://twitter.com/hashtag/cristiano?src=hash&amp;ref_src=twsrc%5Etfw">#cristiano</a> <a href="https://t.co/yRISyS6F3V">pic.twitter.com/yRISyS6F3V</a></p>&mdash; Rio Ferdinand (@rioferdy5) <a href="https://twitter.com/rioferdy5/status/1970881017914458417?ref_src=twsrc%5Etfw">September 24, 2025</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
@@ -62,6 +66,7 @@ Recently, Wayne Rooney addressed these questions directly, clarifying comments t
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Recently, Wayne Rooney addressed these questions directly, clarifying comments t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Origin of the 'Hate' Rumors

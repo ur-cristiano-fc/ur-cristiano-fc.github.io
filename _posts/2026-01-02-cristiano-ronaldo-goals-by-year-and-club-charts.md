@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 Have you ever wondered just how many goals Cristiano Ronaldo has scored throughout his amazing career? We're talking about a true legend, a player who has consistently found the back of the net for over two decades! Get ready to dive deep into the incredible journey of `cristiano ronaldo total goals by year`, broken down by every club he's played for.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Have you ever wondered just how many goals Cristiano Ronaldo has scored througho
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just a list; it's a detailed look at his goal-scoring adventure, from his humble beginnings to becoming one of the greatest football players ever. You'll see exactly when and where he scored his magic, exploring everything from his early days to his record-breaking performances. Prepare to be amazed by the sheer volume and consistency of his goal-scoring power, season after season!
@@ -42,6 +44,7 @@ This isn't just a list; it's a detailed look at his goal-scoring adventure, from
 Before he became a global icon, Cristiano Ronaldo started his professional career at Sporting CP in Portugal. Even at a young age, his talent was clear, and he quickly showed glimpses of the goal-scoring ability that would define his career. You could tell even then that a star was being born.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Before he became a global icon, Cristiano Ronaldo started his professional caree
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He played in various competitions during his short time there, making his mark before a big move. Let's look at his first professional goals for the club.
@@ -68,6 +72,7 @@ He played in various competitions during his short time there, making his mark b
 | **Total** | **Sporting CP** |                          | **33**      | **5** |
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -79,6 +84,7 @@ He played in various competitions during his short time there, making his mark b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo's first season was a learning curve, but he still managed to bag a few goals, showing his potential. These early numbers are just a tiny hint of the goal-scoring explosion that was about to come. You can see how he was starting to get comfortable playing with the big boys.

@@ -21,6 +21,7 @@ specialfeature: "Jersey, Shorts, Socks"
 Ronaldo & Son: Dream Team? Imagine watching the legendary Cristiano Ronaldo play, and right there beside him, on the same pitch, is his son, Cristiano Ronaldo Jr. It sounds like something out of a movie, doesn't it? This amazing dream could become a reality very soon in Saudi Arabia. The buzz around **Cristiano Ronaldo Jr Al-Nassr** is growing louder every day.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo & Son: Dream Team? Imagine watching the legendary Cristiano Ronaldo play
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might be wondering if we will actually see this incredible **father son football** pairing. The idea of CR7's heir playing for the same club is super exciting for fans worldwide. It's a story that captures the hearts of anyone who loves football.
@@ -41,6 +43,7 @@ You might be wondering if we will actually see this incredible **father son foot
 There's been a lot of talk and excitement lately about Cristiano Ronaldo Jr. potentially joining Al-Nassr. You've probably seen articles and social media posts discussing this exciting possibility. This isn't just a fantasy; it's a topic of serious conversation in the football world right now.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ There's been a lot of talk and excitement lately about Cristiano Ronaldo Jr. pot
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many sources suggest that **Cristiano Ronaldo Jr Al-Nassr** connection is more than just a rumour. Reports indicate he has already joined the youth setup. This news has set the internet ablaze with discussions about his future.
@@ -61,6 +65,7 @@ Many sources suggest that **Cristiano Ronaldo Jr Al-Nassr** connection is more t
 Do you remember when Cristiano Ronaldo, one of the greatest footballers ever, moved to Al-Nassr? It was a massive moment in sports history. His arrival in the **Saudi Pro League** completely changed the game.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Do you remember when Cristiano Ronaldo, one of the greatest footballers ever, mo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His transfer put the spotlight firmly on Saudi Arabian football. Suddenly, everyone around the world was watching Al-Nassr games. You can learn more about Al-Nassr's journey and their league on the official [Saudi Pro League website](https://spl.com.sa/en/).

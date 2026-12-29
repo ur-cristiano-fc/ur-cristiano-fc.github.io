@@ -21,6 +21,7 @@ CR7's Heartfelt Dad Tribute
 Father's Day is a truly special time of year for many people around the world. It’s a day when we celebrate the amazing dads in our lives, showing them how much we care. But for football superstar Cristiano Ronaldo, this day carries a very deep and personal meaning.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Father's Day is a truly special time of year for many people around the world. I
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You see, Cristiano Ronaldo's own father, José Dinis Aveiro, is no longer with us. This means Father's Day is a time for reflection and remembering for the famous player. Every year, you can often find Cristiano sharing a **Cristiano Ronaldo Father's Day tribute** to his beloved dad.
@@ -41,6 +43,7 @@ This year was no different, as the **football icon** once again touched hearts g
 ## A Special Message from a Son's Heart
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This year was no different, as the **football icon** once again touched hearts g
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo shared a heartfelt message to his late father, showing the world his unending love. His **Father's Day message** was not just words; it was a window into his soul. You could feel the genuine emotion pouring out from every single line.
@@ -61,6 +65,7 @@ This **Cristiano Ronaldo Father's Day post** quickly spread across the internet,
 The **Ronaldo dad tribute** showed us a different side of the champion. Beyond the goals and the trophies, there is a son who thinks about his father every day. You might even feel a tear welling up in your own eyes as you read his beautiful thoughts.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The **Ronaldo dad tribute** showed us a different side of the champion. Beyond t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Who Was Cristiano Ronaldo's Dad, José Dinis Aveiro?

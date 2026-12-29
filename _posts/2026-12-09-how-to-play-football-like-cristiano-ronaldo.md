@@ -21,6 +21,7 @@ Master the CR7 style today and turn your backyard into a giant Champions League 
 ## Who Is Cristiano Ronaldo and Why Copy Him?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Master the CR7 style today and turn your backyard into a giant Champions League 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is one of the best soccer players to ever walk on planet Earth. He has scored hundreds of goals and won many huge trophies by using speed and smart moves. When you watch him **train like cristiano ronaldo**, you see a player who never gives up and always wants to improve. 
@@ -41,6 +43,7 @@ Learning how to **play like cristiano ronaldo** means you must practice every si
 ### The Secret Mindset of a Champion
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Learning how to **play like cristiano ronaldo** means you must practice every si
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo thinks he is the best, but he works harder than anyone else to prove it. You need to believe in yourself when you step onto the soccer field to play. 
@@ -61,6 +65,7 @@ Do not let mistakes make you sad because even Ronaldo misses shots sometimes. Sh
 ## The Ultimate CR7 Training Routine
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Do not let mistakes make you sad because even Ronaldo misses shots sometimes. Sh
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 To play like a star, your body needs to be as strong as a superhero. A good **cr7 training routine** involves waking up early and doing lots of stretching and running. You should build strong muscles so defenders cannot easily knock you down.

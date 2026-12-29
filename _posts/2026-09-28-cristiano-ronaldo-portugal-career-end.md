@@ -21,6 +21,7 @@ CR7's Portugal future revealed! You've probably heard a lot about Cristiano Rona
 Recently, Cristiano Ronaldo himself talked about his future and when he might stop playing. He said, "When I'm not doing anything." This simple phrase gives us a lot to think about regarding his amazing **cristiano ronaldo portugal career**. It means he will only stop when he feels he can't contribute anymore.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Recently, Cristiano Ronaldo himself talked about his future and when he might st
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This statement tells us a lot about his dedication and his incredibly high standards. He isn't just playing for fun, he's playing to win and to be the best. His journey with the **Portugal national team** has been truly special. Let's dive into what this means for his **cr7 international future** and whether we'll see him at **Euro 2024**.
@@ -41,6 +43,7 @@ This statement tells us a lot about his dedication and his incredibly high stand
 When Cristiano Ronaldo says "When I'm not doing anything," he's talking about his performance. He means when he can no longer play at the top level he expects from himself. This isn't just about his age, but about his ability to make a big difference on the field. He wants to feel like he's still a key player.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ When Cristiano Ronaldo says "When I'm not doing anything," he's talking about hi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This statement shows his incredible drive and his commitment to **career longevity**. Most players might start thinking about a **retirement age** in their early 30s. But Cristiano Ronaldo, a true **football legend**, continues to defy expectations. He keeps pushing the boundaries of what's possible for athletes his age.
@@ -61,6 +65,7 @@ His words suggest that his retirement isn't tied to a specific date or tournamen
 ## The Unforgettable Cristiano Ronaldo Portugal Career
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His words suggest that his retirement isn't tied to a specific date or tournamen
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Let's take a trip down memory lane to truly appreciate Cristiano Ronaldo's journey with Portugal. His **cristiano ronaldo portugal career** is filled with incredible moments and records. It's a story of passion, hard work, and unbelievable talent. He has inspired millions around the globe.

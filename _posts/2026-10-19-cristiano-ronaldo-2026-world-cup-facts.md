@@ -21,6 +21,7 @@ Is CR7 playing in 2026? This is the big question on every football fan's mind as
 The thought of Cristiano Ronaldo 2026 World Cup appearance fills many with excitement and hope. Can this iconic player, known for his amazing Ronaldo stats and relentless drive, defy age once more? We are all eagerly waiting to see if he will add another chapter to his already storied FIFA World Cup journey.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ The thought of Cristiano Ronaldo 2026 World Cup appearance fills many with excit
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article will explore his chances, his past achievements, and fascinating facts from his Britannica biography. Get ready to dive deep into the world of one of football's greatest heroes. You will learn about his goals, his ambitions, and what makes him truly special.
@@ -41,6 +43,7 @@ This article will explore his chances, his past achievements, and fascinating fa
 Cristiano Ronaldo dos Santos Aveiro, known globally as CR7, is a name synonymous with football greatness. His journey from a small island to global superstardom is truly inspiring. You might already know some of his amazing achievements.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo dos Santos Aveiro, known globally as CR7, is a name synonymous
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His CR7 career began in Portugal, where his raw talent quickly became clear. He moved to Sporting Lisbon, a big club, and started turning heads with his skills. Even then, you could see he was destined for something extraordinary.
@@ -61,6 +65,7 @@ Soon after, a famous manager spotted him, and his life changed forever. This was
 ### Early Days and Rise to Stardom
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Soon after, a famous manager spotted him, and his life changed forever. This was
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo's story starts in Madeira, Portugal. He grew up loving football, playing on the streets with his friends. His passion for the game was obvious from a very young age.

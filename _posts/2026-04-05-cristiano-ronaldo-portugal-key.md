@@ -21,6 +21,7 @@ King CR7 still reigns! You might think an injury means a player is out of the ga
 You'll discover how his leadership, history, and sheer presence make him a **Cristiano Ronaldo Portugal key** player. We will look at how the team and new manager, **Roberto Martinez**, deal with his temporary absence. It's a fascinating story of a legend's enduring power.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You'll discover how his leadership, history, and sheer presence make him a **Cri
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Undeniable Power of Cristiano Ronaldo Portugal Key
@@ -41,6 +43,7 @@ Cristiano Ronaldo is more than just a football player for Portugal; he is a nati
 He holds countless records, including being the all-time leading male international goalscorer. You can see his name in the history books of world football. This kind of history makes him special.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He holds countless records, including being the all-time leading male internatio
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why Ronaldo's Presence Matters So Much
@@ -61,6 +65,7 @@ Even when not playing, Cristiano Ronaldo has a huge effect on the team. Imagine 
 His name itself brings a certain level of respect and fear from opponents. When other teams see Ronaldo's name on the team sheet, they know they are in for a tough game. This mental edge is a powerful tool.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His name itself brings a certain level of respect and fear from opponents. When 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### The Aura of a Legend

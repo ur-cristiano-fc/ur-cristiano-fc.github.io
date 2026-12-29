@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Can Raphinha match CR7? That's a huge question football fans are asking all around the world! Today, we're diving into the big dreams of Barcelona's shining star, Raphinha. He has a massive goal: breaking records and chasing the legendary Cristiano Ronaldo.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Can Raphinha match CR7? That's a huge question football fans are asking all arou
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Raphinha, known for his amazing skills and powerful shots, plays for one of the world's biggest clubs. He's not just playing to win games; he wants to leave his own special mark on football history. This is a true **football challenge** that shows his incredible **player ambition**.
@@ -41,6 +43,7 @@ This article will explore Raphinha's journey, his playing style, and the monumen
 ### The Spark of Ambition: Why Raphinha Challenges Ronaldo
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This article will explore Raphinha's journey, his playing style, and the monumen
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might wonder why Raphinha specifically **challenges Ronaldo**. Cristiano Ronaldo is not just a great player; he is a goal-scoring machine, a legend with countless **Cristiano Ronaldo goals** and seemingly unbreakable **Cristiano Ronaldo records**. He truly represents the gold standard for many attackers across the globe.
@@ -61,6 +65,7 @@ Ronaldo has won so many individual awards and team trophies, and his work ethic 
 This isn't just about admiring a hero; it's about pushing oneself beyond perceived limits. Raphinha sees Ronaldo's career as a target, a benchmark for what is possible in the beautiful game. You can feel the hunger in his play every time he steps onto the pitch.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ This isn't just about admiring a hero; it's about pushing oneself beyond perceiv
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Raphinha's Journey to Becoming a Barcelona Star

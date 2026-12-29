@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 You're about to dive into one of football's most talked-about moments. It was truly CR7's ultimate mic drop, a moment etched into history. Imagine Cristiano Ronaldo, one of the greatest players ever, standing tall. He was at the prestigious Ballon d'Or ceremony, a night of glitz and glamour.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You're about to dive into one of football's most talked-about moments. It was tr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This wasn't just any award show; it was a stage for champions. Everyone expected cheers and smiles. But then, something unexpected happened. Ronaldo embarrassed an official, live on television, for everyone to see.
@@ -41,6 +43,7 @@ This wasn't just any award show; it was a stage for champions. Everyone expected
 First, let's understand what the Ballon d'Or is all about. It's the highest individual award a football player can win. Think of it like the Oscars for movies, but for football stars instead. Every year, the best player in the world gets this amazing golden ball trophy.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ First, let's understand what the Ballon d'Or is all about. It's the highest indi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo has won this incredible award many, many times. He is a legend in the world of football. His name is synonymous with greatness and winning.
@@ -61,6 +65,7 @@ Winning the Ballon d'Or is a huge achievement. It means you were the best of the
 The ceremony itself is always a big deal. Top players, coaches, and famous people gather. It’s a night where football history is made. People watch from all over the globe, eager to see who takes home the prize.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The ceremony itself is always a big deal. Top players, coaches, and famous peopl
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Atmosphere Before the Storm

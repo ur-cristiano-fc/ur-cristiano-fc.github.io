@@ -21,6 +21,7 @@ specialfeature: "Jersey, Shorts"
 Imagine a moment that football fans everywhere have been dreaming about. The incredible Ronaldo father-son duo, playing together on the same field. This isn't just a fantasy anymore for fans of Al-Nassr. There's a growing buzz about Cristiano Ronaldo Jr potentially joining the Al-Nassr senior team.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Imagine a moment that football fans everywhere have been dreaming about. The inc
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It would be a truly special sight for everyone watching. You can almost picture them, passing the ball, scoring goals side-by-side. This dream could become a reality sooner than you might think.
@@ -41,6 +43,7 @@ It would be a truly special sight for everyone watching. You can almost picture 
 Cristiano Ronaldo Jr has been making waves in youth football for a while now. He's shown flashes of the same amazing talent as his dad. Seeing him grow within the Al-Nassr club system is very exciting. Many fans wonder when he might get his chance to play with the Al-Nassr senior team.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo Jr has been making waves in youth football for a while now. He
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This is a story about a generational talent following in giant footsteps. It’s also about the future of football in the Saudi Pro League. Everyone is watching his progress very closely.
@@ -61,6 +65,7 @@ This is a story about a generational talent following in giant footsteps. It’s
 Cristiano Ronaldo Jr, often called "Cristianinho," was born in 2010. This makes Ronaldo Jr age around 14 years old right now. He started his football journey in the youth academies of several big clubs. You might remember him scoring many goals for Real Madrid's youth teams.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Cristiano Ronaldo Jr, often called "Cristianinho," was born in 2010. This makes 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He also played for Juventus's youth academy. Most recently, he joined Al-Nassr's youth setup in October 2023. His development has been watched by millions around the globe.

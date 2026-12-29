@@ -22,6 +22,7 @@ When fans search for “Cristiano Ronaldo,” most expect goals, trophies, and f
 This blog dives into Cristiano Ronaldo’s parenting style, focusing on how he raises his children while balancing global fame, business commitments, and athletic excellence.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This blog dives into Cristiano Ronaldo’s parenting style, focusing on how he r
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -42,6 +44,7 @@ Learn how Ronaldo instills discipline, humility, ambition, and love into his hom
 ## Cristiano Ronaldo Off the Field: A Devoted Father
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Learn how Ronaldo instills discipline, humility, ambition, and love into his hom
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Family Background
@@ -62,6 +66,7 @@ Cristiano Ronaldo is a father to five children: Cristiano Jr., twins Eva and Mat
 ### Why Fans Care About Ronaldo’s Parenting
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Cristiano Ronaldo is a father to five children: Cristiano Jr., twins Eva and Mat
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 * Humanizes a global icon

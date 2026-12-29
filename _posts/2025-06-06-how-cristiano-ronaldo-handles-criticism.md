@@ -24,6 +24,7 @@ Cristiano Ronaldo, one of the greatest soccer players of all time, has faced int
 This article delves into how Cristiano Ronaldo handles criticism, maintains his mental and physical resilience, and continues to achieve unparalleled success. By exploring his mindset, work ethic, and strategies for overcoming challenges, we uncover the secrets behind his ability to stay unstoppable. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -35,6 +36,7 @@ This article delves into how Cristiano Ronaldo handles criticism, maintains his 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -44,6 +46,7 @@ From his early days at Manchester United to his current performances, this compr
 ## Introduction to Cristiano Ronaldo’s Unstoppable Journey
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ From his early days at Manchester United to his current performances, this compr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo’s career is a testament to resilience, discipline, and an unrelenting drive to succeed. Known for his extraordinary talent on the soccer field, Ronaldo has not only broken records but also redefined what it means to be a global sports icon. However, his journey has not been without challenges. Criticism from media, fans, and peers has been a constant companion, yet Ronaldo’s ability to rise above it sets him apart. This article explores how Cristiano Ronaldo handles criticism, maintains his mental fortitude, and continues to dominate soccer, providing insights into his strategies for staying unstoppable.
@@ -64,6 +68,7 @@ Cristiano Ronaldo’s career is a testament to resilience, discipline, and an un
 Cristiano Ronaldo dos Santos Aveiro, born on February 5, 1985, in Funchal, Madeira, Portugal, is a professional soccer player widely regarded as one of the greatest of all time. With a career spanning over two decades, Ronaldo has played for top clubs like Manchester United, Real Madrid, Juventus, and Al-Nassr, while also captaining the Portugal national team. His accolades include five Ballon d’Or awards, multiple UEFA Champions League titles, and numerous domestic league championships. Despite his achievements, Ronaldo’s journey has been marked by intense scrutiny, making his ability to handle criticism a key factor in his success.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -75,6 +80,7 @@ Cristiano Ronaldo dos Santos Aveiro, born on February 5, 1985, in Funchal, Madei
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### Early Life and Rise to Fame

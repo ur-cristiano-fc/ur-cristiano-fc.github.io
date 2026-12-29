@@ -22,6 +22,7 @@ Football is a game of constant change, with new stars emerging to break incredib
 ## Haaland's Record-Breaking Feat: A New Era Dawns
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Football is a game of constant change, with new stars emerging to break incredib
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Erling Haaland has truly taken the football world by storm, scoring an astonishing number of goals this season. He recently broke the record for the most goals in a single Premier League season, a feat that showcases his incredible talent. These **Erling Haaland stats** are truly mind-boggling, setting a new benchmark for strikers. You can see his name etched into **football records** for years to come.
@@ -42,6 +44,7 @@ His power, speed, and finishing ability make him a nightmare for defenders, prov
 ### The Phenomenal Rise of Erling Haaland
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ His power, speed, and finishing ability make him a nightmare for defenders, prov
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Haaland’s journey to the top has been swift and impactful, marking him as one of today's most exciting players. His consistency in front of goal has been remarkable, showing a killer instinct rarely seen. Every match seems to bring new praise for his undeniable talent. You can check out more about his fantastic season on the [Premier League official website](https://www.premierleague.com) to truly grasp his achievements.
@@ -62,6 +66,7 @@ He plays with a fearless attitude, always seeking to score and push his team for
 ## The Enduring Power of Cristiano Ronaldo Legacy
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ He plays with a fearless attitude, always seeking to score and push his team for
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Even with Haaland's spectacular achievements, the **Cristiano Ronaldo legacy** remains a powerful and captivating force in football. It’s a legacy built not just on numbers, but on sheer determination, incredible talent, and an unshakeable will to win. For many, Ronaldo is synonymous with greatness, a true icon of the sport. His presence and achievements cast a long, inspiring shadow.

@@ -21,6 +21,7 @@ CR Jr. Eyes Europe!
 Have you ever wondered what it's like to grow up with one of the greatest footballers ever as your dad? Well, that's life for Cristiano Ronaldo Jr., often called CR Jr. Everyone is now talking about where this young football star will play next. It's a big question about his future, and you might be interested too!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Have you ever wondered what it's like to grow up with one of the greatest footba
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Will the **Cristiano Ronaldo Jr. transfer** take him to the exciting world of European football, or will he continue his journey at Al-Nassr, where his famous father plays? There are whispers, known as **transfer rumors**, suggesting a return to a very special place. Let's explore the exciting possibilities for the **CR7 son future**.
@@ -41,6 +43,7 @@ Will the **Cristiano Ronaldo Jr. transfer** take him to the exciting world of Eu
 Cristiano Ronaldo Jr. is already making headlines, even at a young age. He’s showing great promise on the football field, just like his dad, CR7. This means many clubs are watching him closely, and his next move is a huge topic for fans. It's a critical moment for his development as a young player.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo Jr. is already making headlines, even at a young age. He’s s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His dad, Cristiano Ronaldo, has always been very involved in his son's football journey. He wants the best for his son's career, wherever that may be. So, let's dive into the two main paths for the **CR7 son next club**: staying in Saudi Arabia or moving back to Europe. You might be surprised by some of the options!
@@ -61,6 +65,7 @@ His dad, Cristiano Ronaldo, has always been very involved in his son's football 
 Currently, Cristiano Ronaldo Jr. plays for the Al-Nassr youth academy in Saudi Arabia. This is the same club where his father, Cristiano Ronaldo, shines as a professional player. It's a unique opportunity for him to be close to his dad every day. You can imagine how special that must be!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Currently, Cristiano Ronaldo Jr. plays for the Al-Nassr youth academy in Saudi A
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Playing for the **Al-Nassr youth** team means he's training in a professional environment. The club has invested a lot in its facilities and coaching staff. This provides a strong foundation for any young player hoping to make it big. You can learn more about the club's vision on the [Al-Nassr FC official site](https://alnassr.sa/en).

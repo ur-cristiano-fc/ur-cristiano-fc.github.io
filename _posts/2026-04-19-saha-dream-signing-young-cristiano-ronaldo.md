@@ -21,6 +21,7 @@ specialfeature: "Crew Neck Jersey"
 Saha's 'Young CR7' revealed! You must be wondering, who is this amazing talent that Louis Saha, a former Manchester United star, sees as the next Cristiano Ronaldo? Everyone wants to find the "next Cristiano Ronaldo" for their team. It's a huge compliment to compare any **young player** to one of football's greatest.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Saha's 'Young CR7' revealed! You must be wondering, who is this amazing talent t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This exciting news comes right when clubs are busy in the **summer window**, looking for new players. Manchester United, in particular, is always on the hunt for exceptional **football talent**. So, let's dive into who Saha believes has that special spark, the one that reminds him of **Louis Saha young Ronaldo**.
@@ -41,6 +43,7 @@ This exciting news comes right when clubs are busy in the **summer window**, loo
 You might know Louis Saha as a fantastic striker who played for Manchester United. He was known for his speed, strength, and brilliant goals. He wore the famous red shirt from 2004 to 2008.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might know Louis Saha as a fantastic striker who played for Manchester Unite
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 During his time at Old Trafford, he played alongside some truly legendary players. One of those legends was, of course, a young Cristiano Ronaldo, who was just starting to become a global superstar. Saha knows what a top-tier **Man Utd transfer** looks like.
@@ -61,6 +65,7 @@ Saha understands what it takes to succeed at one of the biggest clubs in the wor
 ### The Magic of Young Cristiano Ronaldo: A Benchmark for Talent
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Saha understands what it takes to succeed at one of the biggest clubs in the wor
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When we talk about **young Cristiano Ronaldo**, we're remembering a player who was unbelievably exciting. He arrived at Manchester United as a teenager with incredible skill. He could dribble past anyone, score amazing goals, and had a desire to win that was unmatched.

@@ -23,6 +23,7 @@ This detailed guide explains everything you need to know — from Ronaldo’s of
 If you want a complete breakdown of Ronaldo’s online presence and personal updates in one place, this is the guide for you.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ If you want a complete breakdown of Ronaldo’s online presence and personal upd
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -44,6 +46,7 @@ The official website of Cristiano Ronaldo is **https://www.cristianoronaldo.com*
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ The official website of Cristiano Ronaldo is **https://www.cristianoronaldo.com*
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Real Cristiano Ronaldo Website: What It Includes
@@ -71,6 +75,7 @@ Cristiano Ronaldo’s official website is designed to support his global brand. 
 The website functions as a digital identity hub for the world’s most followed athlete.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -82,6 +87,7 @@ The website functions as a digital identity hub for the world’s most followed 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---

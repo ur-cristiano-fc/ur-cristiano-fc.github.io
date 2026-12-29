@@ -22,6 +22,7 @@ This incredible idea links two brilliant **Portugal stars** in a potential club 
 ## The Dream of CR7 and Leao Together
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This incredible idea links two brilliant **Portugal stars** in a potential club 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine the speed, the skill, and the goals if **Cristiano Ronaldo Rafael Leao Al Nassr** became a reality. Cristiano Ronaldo, often called CR7, is a football legend. He knows talent when he sees it, and he clearly sees it in Rafael Leao.
@@ -42,6 +44,7 @@ CR7 wants the best players around him to make Al Nassr even stronger. He has alw
 You might wonder why CR7 is so keen on Leao. Well, Leao is a truly special player, known for his amazing dribbling and lightning pace. He makes defenders look silly with his quick feet and powerful shots.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ You might wonder why CR7 is so keen on Leao. Well, Leao is a truly special playe
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Both are from Portugal, which means they already share a special bond. This connection could be a big factor in bringing **Rafael Leao Al Nassr** closer to happening. It's a truly exciting thought for any football fan.
@@ -62,6 +66,7 @@ Both are from Portugal, which means they already share a special bond. This conn
 Rafael Leao is currently one of the most exciting young players in European football. He plays for AC Milan, a very famous club in Italy. He has helped them win important trophies, showing just how good he is.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Rafael Leao is currently one of the most exciting young players in European foot
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You've probably seen his incredible goals and speedy runs down the wing. Leao is an attacker who can play wide or through the middle. His unpredictable style makes him a nightmare for opposing teams.

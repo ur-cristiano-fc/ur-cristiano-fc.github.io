@@ -22,6 +22,7 @@ US investors are increasingly turning their attention to Saudi football, drawn b
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ US investors are increasingly turning their attention to Saudi football, drawn b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 For Cristiano Ronaldo, who joined Al-Nassr to spearhead Saudi football’s global rebrand, the rise of US-backed competitors like Al-Kholood presents fresh challenges. In this article, we explore the motivations behind Harburg Group’s investment, the implications for Al-Kholood, and how it could impact Ronaldo’s competition and the league’s future growth.
@@ -42,6 +44,7 @@ For Cristiano Ronaldo, who joined Al-Nassr to spearhead Saudi football’s globa
 The Harburg Group is a US-based investment firm with a diversified portfolio across sports, technology, and entertainment. Known for its data-driven approach to sports management, Harburg Group has been eyeing opportunities in emerging football markets.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ The Harburg Group is a US-based investment firm with a diversified portfolio acr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why Harburg Group Chose Al-Kholood:
@@ -64,6 +68,7 @@ The Harburg Group is a US-based investment firm with a diversified portfolio acr
 By acquiring Al-Kholood, Harburg Group is positioning itself as a key stakeholder in the SPL’s growth story.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -75,6 +80,7 @@ By acquiring Al-Kholood, Harburg Group is positioning itself as a key stakeholde
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## US Investment in Saudi Football: The Bigger Picture

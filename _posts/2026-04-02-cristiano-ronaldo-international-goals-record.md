@@ -21,6 +21,7 @@ For many years, football fans around the world have watched in awe. A player nam
 You might be wondering, "who has most international goals?" Well, the answer is clear: it's Cristiano Ronaldo. He has scored more goals for his national team than any other male player in the history of football. This incredible achievement highlights his dedication, skill, and amazing longevity in the sport.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You might be wondering, "who has most international goals?" Well, the answer is 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Journey Begins: Early Ronaldo Portugal Goals
@@ -41,6 +43,7 @@ Cristiano Ronaldo's journey with the **Portugal national team goals** started wh
 This first goal was just a hint of the amazing things to come from the young star. It marked the beginning of a truly legendary career in international football. From that moment on, his hunger for scoring never stopped, growing with every game. You could see the fire in his eyes.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This first goal was just a hint of the amazing things to come from the young sta
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Star is Born: Ronaldo's Rise to Prominence
@@ -61,6 +65,7 @@ After his first goal, Cristiano Ronaldo quickly became a key player for Portugal
 Over the next few years, his goal tally grew steadily. He scored important goals in World Cup qualifiers and European Championship games. Each goal added to his growing collection, making him one of the most feared attackers in the world. He was building towards something truly monumental, brick by brick.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Over the next few years, his goal tally grew steadily. He scored important goals
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Key Milestones on the Way to the Top

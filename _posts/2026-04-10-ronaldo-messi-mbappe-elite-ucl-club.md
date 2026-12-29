@@ -21,6 +21,7 @@ CR7 welcomes Mbappe to greatness! A new star has officially joined the most excl
 ## The Dawn of a New Elite: Mbappe Joins Legends
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 welcomes Mbappe to greatness! A new star has officially joined the most excl
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Football history is being written right before our eyes. For over a decade, the **Ronaldo Messi elite club** has dominated the **UCL elite**. These two players redefined what was possible on the biggest European stage.
@@ -41,6 +43,7 @@ Now, a new king has arrived to claim his place among the **football legends**. K
 He has become one of the youngest ever to hit a monumental number of goals in the UEFA Champions League. This achievement places his **Kylian Mbappe goals** in a league of their own for someone his age. It's truly a testament to his talent and hard work.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He has become one of the youngest ever to hit a monumental number of goals in th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Kylian Mbappe's Explosive Rise to UCL Elite
@@ -61,6 +65,7 @@ Kylian Mbappe has been a sensation since he burst onto the scene. His speed, ski
 His **Mbappe Champions League goals** tally has grown at an astonishing rate. From his early days with Monaco to his current reign at Paris Saint-Germain, he's consistently delivered. Every season, he adds more **goalscoring milestones** to his impressive resume.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His **Mbappe Champions League goals** tally has grown at an astonishing rate. Fr
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This young French superstar is not just scoring goals; he is making history. He is challenging long-standing **UCL record holders** with his youthful prowess. You can feel the excitement building every time he touches the ball in Europe's premier competition.

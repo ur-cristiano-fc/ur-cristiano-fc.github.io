@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 **UFC fighter does Siuuu!** You might have seen it, a powerful moment in the octagon when Douglas da Lapa finished his fight and then shouted the famous "Siuuu!" This was not just any cheer; it was a clear **Cristiano Ronaldo UFC tribute**. It showed his huge respect for the football superstar.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ specialfeature: "Dimmable Lamp"
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This special **UFC celebration** really got people talking. It connected two different worlds of sports: high-energy MMA and world-famous football. Let's find out why this **Siuuuu celebration** happened and what it means.
@@ -41,6 +43,7 @@ This special **UFC celebration** really got people talking. It connected two dif
 You might already know the "Siuuu!" cheer. It’s a signature shout and jump made famous by legendary footballer Cristiano Ronaldo, often called CR7. He does it after scoring goals, and it makes fans all over the world cheer along. It means "yes!" in Portuguese, like saying "I did it!"
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might already know the "Siuuu!" cheer. It’s a signature shout and jump mad
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Now, imagine that same energy in the world of mixed martial arts, or MMA. That's exactly what **Douglas da Lapa Siuuu** brought to the UFC. He’s an exciting fighter from Brazil, known for his tough style and powerful moves inside the cage.
@@ -61,6 +65,7 @@ Douglas da Lapa is a featherweight fighter who trains very hard. He always tries
 ### The Iconic Moment: Douglas da Lapa's Siuuu!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Douglas da Lapa is a featherweight fighter who trains very hard. He always tries
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The moment everyone started talking about happened after a thrilling fight. Douglas da Lapa had just won a tough match against a strong opponent. The crowd was cheering loudly for his victory.

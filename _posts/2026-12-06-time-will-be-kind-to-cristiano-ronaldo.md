@@ -22,6 +22,7 @@ Time will vindicate CR7 and show the true magic of what he did on the pitch. Whe
 ## The Journey of a Legend
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Time will vindicate CR7 and show the true magic of what he did on the pitch. Whe
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 To understand why time is on his side, you have to look back at the **CR7 career history**. He started as a skinny kid in Madeira with big dreams and fast feet. Through hard work, he grew into a global superstar who won everywhere he went.
@@ -42,6 +44,7 @@ To understand why time is on his side, you have to look back at the **CR7 career
 He began his big journey at Sporting Lisbon before moving to England. Sir Alex Ferguson shaped him into a winner at Manchester United. You can read more about his early days on [Man Utd History](https://www.manutd.com).
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ He began his big journey at Sporting Lisbon before moving to England. Sir Alex F
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Real Madrid Peak
@@ -62,6 +66,7 @@ Then he moved to Spain and broke every record in sight. He scored goals for fun 
 ### Conquering Italy and Beyond
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Then he moved to Spain and broke every record in sight. He scored goals for fun 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 After Spain, he went to Italy and won with Juventus before writing more chapters in England and Saudi Arabia. No matter the league, he always found the back of the net. His **CR7 career impact** is felt in every single country he played in.

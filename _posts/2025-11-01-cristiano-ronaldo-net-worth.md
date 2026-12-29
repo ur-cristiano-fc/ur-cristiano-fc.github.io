@@ -22,6 +22,7 @@ Cristiano Ronaldo, one of the greatest footballers of all time, has transcended 
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Cristiano Ronaldo, one of the greatest footballers of all time, has transcended 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In this detailed guide, we’ll break down Cristiano Ronaldo’s net worth, his sources of income, assets, investments, and lifestyle — offering a full picture of how he built and sustains his financial empire.
@@ -42,6 +44,7 @@ In this detailed guide, we’ll break down Cristiano Ronaldo’s net worth, his 
 ## Cristiano Ronaldo Net Worth in 2025
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ In this detailed guide, we’ll break down Cristiano Ronaldo’s net worth, his 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 As of 2025, **Cristiano Ronaldo’s net worth is estimated at around $600 million to $700 million**, according to multiple financial and sports outlets. When you include his business holdings and investments, his career earnings exceed **$1 billion**, making him one of the few athletes in history to achieve billionaire status while still active.
@@ -62,6 +66,7 @@ Ronaldo’s wealth is not just from his football contracts; it’s a diverse por
 ### Key Highlights of Cristiano Ronaldo’s Net Worth (2025):
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Ronaldo’s wealth is not just from his football contracts; it’s a diverse por
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 * **Estimated Net Worth:** $600–700 million

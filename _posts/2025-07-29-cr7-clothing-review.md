@@ -23,6 +23,7 @@ Cristiano Ronaldo’s CR7 clothing line is more than just a celebrity-branded la
 In this detailed and honest CR7 clothing review, we dive into the fit, quality, affordability, and overall appeal of the collection. If you’re wondering whether CR7 is worth your money, this post will answer that and more.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ In this detailed and honest CR7 clothing review, we dive into the fit, quality, 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## What is CR7 Clothing?
@@ -46,6 +48,7 @@ CR7 is the official fashion brand of football legend Cristiano Ronaldo. Original
 - Footwear and accessories
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -57,6 +60,7 @@ CR7 is the official fashion brand of football legend Cristiano Ronaldo. Original
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Each piece carries Ronaldo’s signature sleek and modern style, and the name “CR7” itself stems from his initials and jersey number.
@@ -67,6 +71,7 @@ Each piece carries Ronaldo’s signature sleek and modern style, and the name �
 ## Who is CR7 Clothing For?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -78,6 +83,7 @@ Each piece carries Ronaldo’s signature sleek and modern style, and the name �
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The CR7 collection primarily targets:

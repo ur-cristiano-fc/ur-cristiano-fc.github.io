@@ -21,6 +21,7 @@ Cristiano Ronaldo, a name known around the world, has recently shared a truly in
 This exciting announcement means we will continue to see Cristiano Ronaldo playing for Portugal. It fills us with joy to think about more amazing moments on the field from him. You might be wondering, "Can he really do it?" Well, let's explore this amazing challenge together.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This exciting announcement means we will continue to see Cristiano Ronaldo playi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Big News: Ronaldo Vows to Play On for Portugal
@@ -41,6 +43,7 @@ Recently, the football world was buzzing with incredible news from Cristiano Ron
 You can imagine the cheers and excitement this news created among fans. Knowing that one of the greatest players ever will continue leading the line for his country is truly inspiring. It shows his unwavering passion and love for representing Portugal on the biggest stages. This dedication truly highlights his incredible football longevity.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You can imagine the cheers and excitement this news created among fans. Knowing 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why This Matters for the Portugal National Team
@@ -61,6 +65,7 @@ Cristiano Ronaldo playing for Portugal means so much for the team's future succe
 His continued participation also brings a huge amount of attention to Portugal national team news. Every game he plays becomes a must-watch event for football fans worldwide. This spotlight helps to grow the sport and bring more recognition to Portuguese football. It’s an exciting time for everyone involved.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His continued participation also brings a huge amount of attention to Portugal n
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 For example, imagine a tough match where Portugal needs a goal in the last few minutes. Who better to have on the field than CR7? He has a knack for scoring crucial goals exactly when his team needs them most. This kind of impact is immeasurable.

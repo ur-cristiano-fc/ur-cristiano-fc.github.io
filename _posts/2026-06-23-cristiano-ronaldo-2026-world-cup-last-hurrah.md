@@ -21,6 +21,7 @@ The GOAT's final World Cup?
 ## CR7's Historic Last Hurrah: The 2026 World Cup Anticipation
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ The GOAT's final World Cup?
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine a stadium full of cheering fans, bright lights, and the world watching. In 2026, the biggest football party, the FIFA World Cup, is happening again. And guess who might be playing? None other than the amazing Cristiano Ronaldo! Many people are wondering if this will be his last dance on the global stage.
@@ -41,6 +43,7 @@ We are all excited about the possibility of seeing Cristiano Ronaldo 2026 World 
 ### The Journey of a Football Legend
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ We are all excited about the possibility of seeing Cristiano Ronaldo 2026 World 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo started as a young boy with big dreams. He worked incredibly hard to become one of the best players ever. He has played for famous clubs like Manchester United, Real Madrid, and Juventus. You probably remember some of his amazing goals and victories.
@@ -61,6 +65,7 @@ He has won so many trophies, both with his clubs and with the Portugal national 
 His story is one of dedication and never giving up. Every time he steps onto the field, you expect something special to happen. That is why the thought of Cristiano Ronaldo 2026 World Cup is so thrilling.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His story is one of dedication and never giving up. Every time he steps onto the
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Will Cristiano Ronaldo Play 2026 World Cup? The Big Question

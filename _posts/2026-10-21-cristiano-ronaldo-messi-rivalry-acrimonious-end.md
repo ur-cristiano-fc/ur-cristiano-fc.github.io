@@ -21,6 +21,7 @@ You've heard the whispers, seen the headlines, and perhaps even felt a pang of s
 This isn't just about two players; it's about the very fabric of modern football. Their head-to-head battles created moments of pure magic, pushing both men to unimaginable heights. But now, as their paths have diverged across continents, the direct, intense competition we once knew has largely concluded, marking a true *Cristiano Ronaldo rivalry end*.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This isn't just about two players; it's about the very fabric of modern football
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Golden Age of Two Giants: When They Ruled Europe
@@ -41,6 +43,7 @@ Think back to a time when every El Clásico match between Real Madrid and Barcel
 Cristiano Ronaldo, wearing the famous white shirt of Real Madrid, and Lionel Messi, adorned in Barcelona's blaugrana, were the undisputed kings. Their battles for the Ballon d'Or award, given to the world's best player, became an annual spectacle. It felt like they were in a constant race, with each new *Ronaldo achievement* or Messi masterclass fueling the next incredible performance. You could almost feel the tension and excitement whenever their teams met on the pitch.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo, wearing the famous white shirt of Real Madrid, and Lionel Mes
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Head-to-Head Snapshot of Their Prime
@@ -65,6 +69,7 @@ Let's look at some moments from when their rivalry was at its absolute peak. The
 | Copa del Rey       | Cup finals, intense knockout matches                     | Ronaldo's header in 2011 final is iconic            |
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -76,6 +81,7 @@ Let's look at some moments from when their rivalry was at its absolute peak. The
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You could always count on fireworks when these two stepped onto the same field. Their direct clashes were the heartbeat of the football season, drawing billions of eyes. Every moment was a chance for one of them to make history, and they usually did. It wasn't just about winning; it was about proving who was the best, time and time again.

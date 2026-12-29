@@ -21,6 +21,7 @@ specialfeature: "Jersey, Shorts"
 What an exciting time to be a football fan! Imagine being the son of one of the greatest football players ever, Cristiano Ronaldo. His son, Cristiano Ronaldo Jr, is at a really important moment in his young life. He's facing a huge choice about his football future, and everyone is wondering what *Cristiano Ronaldo Jr future* holds.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ What an exciting time to be a football fan! Imagine being the son of one of the 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This is **CR7 Jr's big football choice**, and it's a decision many young players dream of, but his is extra special. Will he follow his dad's footsteps exactly, or will he try to make his own unique mark? It's a big question for the *CR7 son football* journey. We are all super curious to see what happens next.
@@ -41,6 +43,7 @@ This is **CR7 Jr's big football choice**, and it's a decision many young players
 Cristiano Ronaldo Jr, often called "Cristianinho" by his family, was born in 2010. He has been around football fields his whole life, watching his famous dad score amazing goals. Even from a very young age, it was clear he loved the game just as much. He has always been kicking a ball, just like his father did.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo Jr, often called "Cristianinho" by his family, was born in 201
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He's grown up in the spotlight, moving with his dad to different countries and playing in famous academies. He started showing off his skills at places like Real Madrid's youth teams. Then he went to Juventus's academy, and later Manchester United's. He has always shown great promise and many call him a true *football prodigy*.
@@ -61,6 +65,7 @@ Right now, *where is Ronaldo Jr playing for* is the Al Nassr academy in Saudi Ar
 #### Early Signs of a Champion
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Right now, *where is Ronaldo Jr playing for* is the Al Nassr academy in Saudi Ar
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Even when he was very young, Cristiano Ronaldo Jr was scoring lots of goals. Videos of his matches often go viral, showing him dribbling past defenders and finding the back of the net. He seems to have a natural talent, just like his father. He often celebrates goals in the same famous "Siuuu" style as his dad.

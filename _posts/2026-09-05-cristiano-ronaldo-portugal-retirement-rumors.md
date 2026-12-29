@@ -21,6 +21,7 @@ CR7 Portugal future? That's the big question on everyone's mind, isn't it? For n
 Now, as he gets a little older, people are starting to wonder if his time with Portugal might be coming to an end. Is `Cristiano Ronaldo international retirement` something we should expect soon? You're probably asking yourself, "Has Cristiano Ronaldo retired?" or "What's the latest `Cristiano Ronaldo news` on his international future?" Well, let's dive in and unpack all the exciting details about `Ronaldo international future` together.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Now, as he gets a little older, people are starting to wonder if his time with P
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Dazzling Start to CR7's International Career
@@ -41,6 +43,7 @@ Cristiano Ronaldo first pulled on the senior Portugal national team shirt back i
 He quickly became a key player, helping Portugal reach the Euro 2004 final on home soil. Even though they lost that match, it showed everyone that a new star had arrived. This early experience set the tone for a `CR7 international career` that would break countless records.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ He quickly became a key player, helping Portugal reach the Euro 2004 final on ho
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Portugal's Captain and Record Breaker
@@ -61,6 +65,7 @@ Over the years, Cristiano Ronaldo didn't just play for Portugal; he led them. He
 Ronaldo holds records that seem almost impossible to beat. He is the most-capped male international player in history, meaning he has played more games for his country than anyone else ever. He is also the all-time leading male international goal scorer, a truly astonishing feat. These numbers paint a clear picture of his incredible dedication to the `Portugal national team`.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Ronaldo holds records that seem almost impossible to beat. He is the most-capped
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### Milestones in CR7's International Journey

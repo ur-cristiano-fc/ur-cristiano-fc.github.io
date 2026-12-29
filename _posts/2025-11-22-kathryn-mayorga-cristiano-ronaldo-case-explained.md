@@ -21,6 +21,7 @@ The Kathryn Mayorga and Cristiano Ronaldo case involves allegations dating back 
 This detailed guide offers an in-depth explanation of the **Cristiano Ronaldo allegations**, legal timeline, media involvement, Reddit discussions, and frequently searched questions such as *Is Ronaldo allowed in America?* and *Who is Kathryn Mayorga’s husband?*
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This detailed guide offers an in-depth explanation of the **Cristiano Ronaldo al
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -57,6 +59,7 @@ This detailed guide offers an in-depth explanation of the **Cristiano Ronaldo al
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -68,6 +71,7 @@ This detailed guide offers an in-depth explanation of the **Cristiano Ronaldo al
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## 1. Introduction
@@ -78,6 +82,7 @@ Search demand for topics like **Cristiano Ronaldo Allegations**, *Kathryn Mayorg
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -89,6 +94,7 @@ Search demand for topics like **Cristiano Ronaldo Allegations**, *Kathryn Mayorg
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## 2. Background of the Cristiano Ronaldo Allegations

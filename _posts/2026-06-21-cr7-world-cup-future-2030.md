@@ -21,6 +21,7 @@ CR7's World Cup Destiny
 ## What's Next for Cristiano Ronaldo's World Cup Future?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7's World Cup Destiny
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Hey there, football fans! You're probably wondering about one of the biggest questions in sports today. We're talking about **Cristiano Ronaldo's World Cup future**, and if the legendary CR7 will play in 2030. It's a super exciting mystery, and we're going to explore all the possibilities together.
@@ -41,6 +43,7 @@ You might know Cristiano Ronaldo as one of the greatest football players ever. H
 Now, everyone is asking: was the last World Cup his final dance, or will we see this incredible athlete keep going? We want to know if **is CR7 retiring** from international football soon. Or maybe, just maybe, he has another big surprise for us all.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Now, everyone is asking: was the last World Cup his final dance, or will we see 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### CR7's Amazing Journey So Far: A Glimpse at Greatness
@@ -61,6 +65,7 @@ Cristiano Ronaldo has played in so many World Cups, it's incredible. He has made
 He first played in the World Cup way back in 2006, when he was a young star. Since then, he's been at every single one, wearing the captain's armband for the **Portugal national team**. That shows amazing **athlete longevity** and dedication to his sport.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He first played in the World Cup way back in 2006, when he was a young star. Sin
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine playing at the highest level for so long! This incredible **football legend** keeps pushing boundaries. His career is a testament to how hard work pays off, inspiring many young players like you.

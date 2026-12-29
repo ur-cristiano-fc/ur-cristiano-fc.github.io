@@ -27,6 +27,7 @@ categories: [sports, football]
 ## Introduction: CR7 Seals Another Championship Win
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -38,6 +39,7 @@ categories: [sports, football]
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Did you know that your favorite football hero just did something super amazing on the pitch? **Cristiano Ronaldo 992nd goal** helped his team win a massive trophy in the desert! You are going to love hearing all about how **CR7 Al Nassr** conquered the big match.
@@ -47,6 +49,7 @@ The excitement was off the charts during the **Saudi Super Cup 2026** final show
 ## The Epic Match: Al Nassr vs Al Ahli
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -58,6 +61,7 @@ The excitement was off the charts during the **Saudi Super Cup 2026** final show
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The big game was between two super strong teams known as **Al Nassr vs Al Ahli**. You would have jumped out of your seat seeing how fast the players ran across the green grass. 
@@ -67,6 +71,7 @@ Both teams wanted to lift the shiny golden cup high up in the air. You could see
 The defense was as tough as a brick wall, making it super hard to shoot. But you know that nobody can stop the legendary **cristiano ronaldo al nassr** star for very long!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -78,6 +83,7 @@ The defense was as tough as a brick wall, making it super hard to shoot. But you
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Magic Moment: Cristiano Ronaldo Penalty

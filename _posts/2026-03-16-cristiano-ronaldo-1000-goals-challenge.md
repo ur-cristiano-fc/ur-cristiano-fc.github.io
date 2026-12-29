@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 Get ready to talk about something truly amazing in football! A legendary player, Cristiano Ronaldo, is on an incredible journey, aiming for a staggering 1,000 career goals. This isn't just a big number; it's a target that shows his endless hunger to score and set new football records. You might be wondering, can anyone truly reach such a monumental total?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Get ready to talk about something truly amazing in football! A legendary player,
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo 1000 goals is a dream, a quest that captivates fans all around the world. Every time he steps onto the pitch for Al Nassr or his national team, Portugal, you can feel the excitement. This goal-scoring legend continues to push the boundaries of what's possible in the sport.
@@ -42,6 +44,7 @@ Cristiano Ronaldo 1000 goals is a dream, a quest that captivates fans all around
 Imagine playing football your whole life and scoring almost every time you get a chance. That's what it takes to even think about reaching 1,000 goals. This number is so huge that very few players in history have ever come close, making Cristiano Ronaldo's pursuit even more special. You're witnessing history in the making with every single goal he scores.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Imagine playing football your whole life and scoring almost every time you get a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Reaching this incredible milestone would cement his place as arguably the greatest goal-scorer of all time. It's a testament to his dedication, skill, and sheer love for the game throughout his amazing CR7 career. This quest is more than just about numbers; it's about pushing human limits.
@@ -62,6 +66,7 @@ Reaching this incredible milestone would cement his place as arguably the greate
 As of early 2024, Cristiano Ronaldo's goal tally is absolutely mind-blowing. He has scored well over 890 official senior career goals, a number that keeps growing with every match. These include goals for all his clubs and for his beloved national team, Portugal. You can check his latest stats on reputable sports websites like [Goal.com](https://www.goal.com/) to keep up to date.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ As of early 2024, Cristiano Ronaldo's goal tally is absolutely mind-blowing. He 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This incredible total makes him the top male goal-scorer in football history, already a holder of numerous football records. Every goal he scores from here on out adds to his Ronaldo career goals record, setting new benchmarks for future generations. You can feel the excitement building as he gets closer to that magical four-digit figure.

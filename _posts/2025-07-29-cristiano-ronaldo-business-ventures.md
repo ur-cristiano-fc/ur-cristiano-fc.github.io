@@ -23,6 +23,7 @@ Cristiano Ronaldo is not just a football legend—he's also a savvy businessman.
 In this article, we explore Cristiano Ronaldo's top business ventures and evaluate what makes each one a success.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ In this article, we explore Cristiano Ronaldo's top business ventures and evalua
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -43,6 +45,7 @@ In this article, we explore Cristiano Ronaldo's top business ventures and evalua
 One of Ronaldo’s most prominent ventures is his hotel partnership with the **Pestana Hotel Group**. These lifestyle hotels are designed to reflect Ronaldo's personality—stylish, modern, and energetic.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ One of Ronaldo’s most prominent ventures is his hotel partnership with the **P
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Locations:
@@ -71,6 +75,7 @@ One of Ronaldo’s most prominent ventures is his hotel partnership with the **P
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -82,6 +87,7 @@ One of Ronaldo’s most prominent ventures is his hotel partnership with the **P
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 

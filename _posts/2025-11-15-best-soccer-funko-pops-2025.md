@@ -22,6 +22,7 @@ The soccer Funko Pop market has exploded in 2025 as global football fandom conti
 ## Funko App Link
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ The soccer Funko Pop market has exploded in 2025 as global football fandom conti
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You can explore official Funko collectibles and track your collection on the Funko App: [https://www.funko.com/pages/funko-app](https://www.funko.com/pages/funko-app)
@@ -42,6 +44,7 @@ You can explore official Funko collectibles and track your collection on the Fun
 ## Why Soccer Funko Pops Are Trending in 2025
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ You can explore official Funko collectibles and track your collection on the Fun
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Football collectibles have seen massive demand since the pandemic, and Funko Pops have become a favorite thanks to their affordability, cute style, and rarity value. The sport finally started receiving more licensed releases, especially after the success of Messi and Neymar editions.
@@ -62,6 +66,7 @@ But fans continue to ask: **Why is there no Ronaldo Funko Pop?**
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ But fans continue to ask: **Why is there no Ronaldo Funko Pop?**
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why Is There No Cristiano Ronaldo Funko Pop?

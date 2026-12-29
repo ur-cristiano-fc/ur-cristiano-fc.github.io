@@ -23,6 +23,7 @@ Ever wondered what it's like to live like Cristiano Ronaldo? From early morning 
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Ever wondered what it's like to live like Cristiano Ronaldo? From early morning 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This in-depth article reveals the full 24 hours of the football icon’s life — covering his rigorous fitness regime, family bonding moments, business ventures, and how he unwinds.
@@ -44,6 +46,7 @@ If you've searched for *"Ronaldo daily routine"* or *"what does Cristiano Ronald
 ## Rise and Shine: Ronaldo's Mornings Start With Purpose
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ If you've searched for *"Ronaldo daily routine"* or *"what does Cristiano Ronald
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The day begins early for Cristiano Ronaldo — often before 6:00 AM.
@@ -64,6 +68,7 @@ He starts with a quick mental reset: **deep breathing**, a glass of **alkaline w
 His mornings are **laser-focused**, but never chaotic. After hydrating, it's straight to his **first workout session**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -75,6 +80,7 @@ His mornings are **laser-focused**, but never chaotic. After hydrating, it's str
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### 6:30 AM – Morning Workout: Strength, Core, and Conditioning

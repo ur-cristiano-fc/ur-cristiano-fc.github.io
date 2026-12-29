@@ -22,6 +22,7 @@ This big football disagreement, or **Ronaldo conflict**, wasn't just about perso
 ### The Return of a Legend: Hopes and Expectations
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This big football disagreement, or **Ronaldo conflict**, wasn't just about perso
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Remember when Cristiano Ronaldo came back to **Manchester United**? Everyone was super excited! It felt like a dream come true for many fans, imagining him scoring loads of goals again for **CR7 Man Utd**. You probably cheered loudly when he scored on his second debut, full of hope for the future.
@@ -42,6 +44,7 @@ However, football always brings new challenges and changes. After a tricky seaso
 ### Erik ten Hag's Vision: A New Era for Manchester United
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ However, football always brings new challenges and changes. After a tricky seaso
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When **Erik ten Hag** became the **Manchester United manager**, he brought a clear idea of how he wanted his team to play. He wanted everyone to run a lot, press the opponents, and work together like a well-oiled machine. It was all about the team being more important than any single player, no matter how famous. You can imagine how important this would be for a team wanting to win big trophies.
@@ -62,6 +66,7 @@ He made it clear that every player, from the youngest to the most experienced, h
 ### Ronaldo's Role: The Goal Machine
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ He made it clear that every player, from the youngest to the most experienced, h
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is known worldwide as one of the greatest goal-scorers ever. His "job" for most of his career has been to score amazing goals, win matches, and be the star man. When he came back to **CR7 Man Utd**, fans expected him to continue this role. You probably remember all the amazing goals he scored in his first season back.

@@ -21,6 +21,7 @@ specialfeature: "Dimmable Lamp"
 You might be wondering how quickly he reached this incredible number. Well, it's been a truly remarkable journey since he joined the Saudi Pro League. His dedication to scoring and winning is just incredible to watch, making every match exciting.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You might be wondering how quickly he reached this incredible number. Well, it's
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Epic 100th Strike for Cristiano Ronaldo
@@ -41,6 +43,7 @@ Imagine the roar of the crowd! Cristiano Ronaldo, the focus keyword **Cristiano 
 The game was a dominant performance by Al Nassr, where the team secured a big win. Ronaldo's goal was a classic finish, showing his precision and power, even at 39 years old. You could feel the excitement as the ball hit the net, marking his centurion strike.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The game was a dominant performance by Al Nassr, where the team secured a big wi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### How the Goal Unfolded
@@ -61,6 +65,7 @@ It was a penalty kick, a moment Cristiano Ronaldo often takes. He stepped up, ca
 The celebration was joyful, with his teammates rushing to congratulate him on this magnificent **CR7 record**. You could see the happiness on his face, knowing he had reached such a significant milestone. This goal added another chapter to his legendary career.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ The celebration was joyful, with his teammates rushing to congratulate him on th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo's Journey in the Saudi Pro League

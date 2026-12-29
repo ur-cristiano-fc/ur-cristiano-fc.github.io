@@ -21,6 +21,7 @@ You might have heard the big news that shook the football world. Cristiano Ronal
 This isn't just a small story; it's a huge moment in the career of one of football's biggest stars. We're going to dive into what happened with this Ronaldo bench decision and the drama surrounding Cristiano Ronaldo Portugal exit. You'll understand why this situation became a major CR7 controversy. This is the latest big Cristiano Ronaldo news.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This isn't just a small story; it's a huge moment in the career of one of footba
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Shocking Ronaldo Bench Decision: What Happened?
@@ -41,6 +43,7 @@ Imagine being one of the best players ever and suddenly not starting in a major 
 Ramos scored three goals, a fantastic performance, helping the Portugal national team win big. This made the decision look smart, but it still raised many eyebrows. Many people wondered about the future of Ronaldo with the Portugal national team. It was certainly a huge piece of ronaldo benched news.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Ramos scored three goals, a fantastic performance, helping the Portugal national
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Why Was Ronaldo Benched? Fernando Santos's Big Call
@@ -61,6 +65,7 @@ You might be asking why Fernando Santos would bench someone like Cristiano Ronal
 Fernando Santos, the Portugal coach, explained his choice by saying it was a "strategic decision." He wanted a different approach for the game against Switzerland. He felt the team needed fresh energy and perhaps a different kind of attacker. This led to the big fernando santos ronaldo discussion.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Fernando Santos, the Portugal coach, explained his choice by saying it was a "st
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Many reports suggested that Ronaldo's reaction to being substituted in an earlier game might have played a role. He was seen muttering words that looked like displeasure. The coach later said he didn't like Ronaldo's reaction at all. This all added to the growing cristiano ronaldo controversy.

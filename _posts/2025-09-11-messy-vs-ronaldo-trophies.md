@@ -22,6 +22,7 @@ Football fans have debated for over 15 years about who is greater: Cristiano Ron
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Football fans have debated for over 15 years about who is greater: Cristiano Ron
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 # Who Has More Trophies: Messi or Ronaldo?  
@@ -42,6 +44,7 @@ The rivalry between **Cristiano Ronaldo** and **Lionel Messi** is the most iconi
 As of **2025**, Lionel Messi has slightly more career trophies than Cristiano Ronaldo. However, both remain close, with their totals constantly updated as they continue playing in different leagues.  
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ As of **2025**, Lionel Messi has slightly more career trophies than Cristiano Ro
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ---
@@ -62,6 +66,7 @@ As of **2025**, Lionel Messi has slightly more career trophies than Cristiano Ro
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ As of **2025**, Lionel Messi has slightly more career trophies than Cristiano Ro
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 

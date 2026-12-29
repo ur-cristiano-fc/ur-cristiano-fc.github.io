@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Can you believe it? The football world is buzzing with the latest **cristiano ronaldo news**, and it's all about a truly shocking demand he might have made to the **Portugal national team**. This story is everywhere, and it involves one of the greatest players of all time, **Cristiano Ronaldo**, making waves. It seems his actions have even left his former teammate, Wayne Rooney, absolutely stunned!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Can you believe it? The football world is buzzing with the latest **cristiano ro
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 **CR7's shocking Portugal demand** is the talk of every fan and pundit, creating a huge buzz around the **Portugal national team**. You might be wondering, what exactly did he demand? This whole situation has led to a major **ronaldo portugal controversy**, making headlines across the globe. Everyone is keen to understand the full story behind this unprecedented event.
@@ -41,6 +43,7 @@ Can you believe it? The football world is buzzing with the latest **cristiano ro
 Imagine this: one of the world's most famous footballers, **Cristiano Ronaldo**, making a huge request about his country's team. Reports suggest that he has made a very bold **Cristiano Ronaldo Portugal demand** concerning his role or influence within the **Portugal national team**. This isn't just about playing time, but something much bigger. You can feel the tension in the air as fans and experts try to figure out what this all means for the future.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine this: one of the world's most famous footballers, **Cristiano Ronaldo**,
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This kind of **player demands** from a star of his caliber often sends shockwaves through the sport. It raises questions about power and influence within national teams, especially when it comes from someone as legendary as **Cristiano Ronaldo**. The exact details of his request are still being widely discussed and debated across various **football news** outlets. You can find many reports speculating on the precise nature of his demand.
@@ -61,6 +65,7 @@ Many sources close to the team or in the media have hinted at the specifics of t
 ### Wayne Rooney's Stunned Reaction
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Many sources close to the team or in the media have hinted at the specifics of t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Now, let's talk about **Wayne Rooney**. He's a legend himself, and a former teammate of **Cristiano Ronaldo** from their time at Manchester United. So, when Rooney speaks about Ronaldo, people listen, and his reaction to this **Cristiano Ronaldo Portugal demand** has been clear: he's absolutely stunned. You can imagine the surprise on his face when he heard the news.

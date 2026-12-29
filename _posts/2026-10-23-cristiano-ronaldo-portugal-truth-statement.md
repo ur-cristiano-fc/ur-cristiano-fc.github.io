@@ -21,6 +21,7 @@ This isn't just about a football game; it's about drama, emotion, and what reall
 ### The World Cup Dream Turns into a Nightmare
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This isn't just about a football game; it's about drama, emotion, and what reall
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You probably watched as Portugal battled bravely in the World Cup in Qatar. They had a strong team, filled with amazing talent and, of course, Cristiano Ronaldo. Many fans had high hopes for the Portugal national team.
@@ -41,6 +43,7 @@ However, things didn't go as planned, and their journey ended sooner than many e
 #### Ronaldo Benched: A Shocking Decision
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ However, things didn't go as planned, and their journey ended sooner than many e
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine seeing one of the greatest players ever, CR7, starting on the bench for crucial matches. That's exactly what happened during Portugal's knockout stage games. This decision by coach Fernando Santos surprised football fans all over the world.
@@ -61,6 +65,7 @@ You might have felt confused or even upset seeing Cristiano Ronaldo not on the f
 It was during the match against Switzerland, a vital game, that Ronaldo first sat out the start. His replacement, Gonçalo Ramos, even scored a hat-trick, making the decision seem strategically sound at the time. Yet, the image of CR7 on the bench was hard for many to accept.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ It was during the match against Switzerland, a vital game, that Ronaldo first sa
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Then, against Morocco in the quarter-finals, a game that ultimately led to Portugal's exit, Ronaldo was again a substitute. This repeated benching of such a legendary player fuelled immense speculation. Many began to wonder if there was more to this decision than just tactics.

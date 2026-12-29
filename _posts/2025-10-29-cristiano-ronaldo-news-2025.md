@@ -22,6 +22,7 @@ As one of the greatest footballers of all time, **Cristiano Ronaldo** continues 
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ As one of the greatest footballers of all time, **Cristiano Ronaldo** continues 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This article compiles the latest **Cristiano Ronaldo news**—covering his performances, goals, family moments, and business moves—so fans can stay fully updated on the Portuguese legend’s journey this year.
@@ -42,6 +44,7 @@ This article compiles the latest **Cristiano Ronaldo news**—covering his perfo
 ## Ronaldo in 2025: A Living Legend Still Making Headlines
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ This article compiles the latest **Cristiano Ronaldo news**—covering his perfo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 At 40 years old, Cristiano Ronaldo continues to defy expectations. In 2025, he remains one of the most talked-about figures in world football. Whether it’s about his incredible fitness levels, his contributions at **Al Nassr**, or his expanding business empire, Ronaldo’s name never fades from the spotlight.
@@ -62,6 +66,7 @@ In a sport where players typically retire before their late 30s, Ronaldo continu
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ In a sport where players typically retire before their late 30s, Ronaldo continu
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo’s 2025 Club Journey: Al Nassr and Beyond

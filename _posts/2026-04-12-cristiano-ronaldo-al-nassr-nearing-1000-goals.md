@@ -21,6 +21,7 @@ Can you imagine scoring that many goals? It's a number that seems almost unbelie
 ## The Journey to Greatness: A Look at Cristiano Ronaldo's Incredible Career
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Can you imagine scoring that many goals? It's a number that seems almost unbelie
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo's "Cristiano Ronaldo career" began in Portugal, with Sporting CP. Even as a teenager, you could tell he was special, with dazzling skills and a hunger to win. This was just the start of something truly extraordinary, a path that would lead him to become a "football legend".
@@ -41,6 +43,7 @@ He soon moved to Manchester United, where he transformed from a raw talent into 
 Then came the move to Real Madrid, a period that defined much of his goal-scoring legacy. Here, he became an unstoppable force, breaking record after record. The "Cristiano Ronaldo goal count" during his time in Spain was simply astronomical, making him the club's all-time leading scorer. He consistently led his team to victory, helping them win multiple Champions League titles. You could always count on him to deliver in the biggest games.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Then came the move to Real Madrid, a period that defined much of his goal-scorin
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 After conquering Spain, he took on a new challenge in Italy with Juventus. Even in a new league and getting older, he continued his incredible scoring form. He added more league titles and trophies to his collection, proving that his magic wasn't tied to any one club or country. His adaptability and determination are truly inspiring, making him a true "global icon".
@@ -61,6 +65,7 @@ Now, he’s shining in Saudi Arabia with Al-Nassr, showing no signs of slowing d
 ### Early Days: Sporting CP and Manchester United
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Now, he’s shining in Saudi Arabia with Al-Nassr, showing no signs of slowing d
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His time at Sporting CP was brief but impactful, giving the world a glimpse of his potential. He scored his first professional goals there, showing flashes of the greatness to come. You could see the raw talent bubbling to the surface, ready to explode. He played with a youthful exuberance that promised big things.

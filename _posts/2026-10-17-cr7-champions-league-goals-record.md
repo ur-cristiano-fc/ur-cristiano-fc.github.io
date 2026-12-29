@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Cristiano Ronaldo, often called CR7, is a name you know if you love football. He's famous for many things, but one of the biggest is his incredible **CR7 UCL goals record**. You might wonder if anyone can ever score more goals than him in the Champions League. It seems like a mountain only a few special players could ever even begin to climb.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Cristiano Ronaldo, often called CR7, is a name you know if you love football. He
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This amazing record sets him apart as the ultimate **Champions League top scorer**. It's a huge part of his story and why he's considered one of the greatest **football legends**. We're going to dive deep into his achievements and then look at two young stars, Erling Haaland and Kylian Mbappe, to see if they have what it takes.
@@ -41,6 +43,7 @@ This amazing record sets him apart as the ultimate **Champions League top scorer
 When you talk about the UEFA Champions League, Cristiano Ronaldo's name shines brightest. He has truly dominated the competition for almost two decades. His dedication and skill have led him to score an unbelievable number of **Cristiano Ronaldo Champions League goals**. These goals weren't just ordinary goals; many of them were crucial, helping his teams win major matches.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ When you talk about the UEFA Champions League, Cristiano Ronaldo's name shines b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 CR7 has lifted the famous Champions League trophy five times, which is an incredible feat. He scored in finals, semi-finals, and quarter-finals, always showing up when it mattered most. This consistent brilliance makes his **UCL goal record** so special and so difficult for anyone else to reach. He truly created a massive **CR7 legacy** in European club football.
@@ -61,6 +65,7 @@ CR7 has lifted the famous Champions League trophy five times, which is an incred
 Let's talk numbers because they really tell the story of CR7's dominance. Cristiano Ronaldo holds the record for the most goals ever scored in the Champions League. His goal tally is far beyond any other player in history. He has scored over 140 goals in the competition, which is just mind-blowing to think about.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Let's talk numbers because they really tell the story of CR7's dominance. Cristi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Imagine scoring that many goals against the best teams in Europe year after year. This means he is the undisputed **UCL all-time top scorer**. You can find the **CR7 goal record latest** figures on official football websites like [UEFA official website](https://www.uefa.com/). This record is built on pure consistency, hard work, and an amazing scoring ability.

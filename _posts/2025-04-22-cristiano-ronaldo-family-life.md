@@ -25,6 +25,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 Ronaldo isn’t just a sports icon—he’s a proud dad, partner, and family man. This blog explores how he juggles one of the most demanding careers in sports while raising his children and nurturing deep family bonds.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -36,6 +37,7 @@ Ronaldo isn’t just a sports icon—he’s a proud dad, partner, and family man
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -46,6 +48,7 @@ Ronaldo isn’t just a sports icon—he’s a proud dad, partner, and family man
 Before we explore Ronaldo’s family dynamics, it’s worth revisiting his journey.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -57,6 +60,7 @@ Before we explore Ronaldo’s family dynamics, it’s worth revisiting his journ
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Born in a humble home in Madeira, Portugal, Cristiano Ronaldo dos Santos Aveiro grew up with three siblings. His father was a kit man and his mother worked as a cook and cleaning lady. Ronaldo often credits his mother, Dolores Aveiro, for being his rock.
@@ -67,6 +71,7 @@ Even during his early career in Sporting CP and Manchester United, Ronaldo staye
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -78,6 +83,7 @@ Even during his early career in Sporting CP and Manchester United, Ronaldo staye
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Meet the Ronaldo Clan

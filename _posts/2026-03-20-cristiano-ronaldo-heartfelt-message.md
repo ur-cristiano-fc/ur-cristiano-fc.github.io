@@ -21,6 +21,7 @@ It’s easy to see Cristiano Ronaldo as just a football legend, scoring amazing 
 ## The Power of a Ronaldo Family Message
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ It’s easy to see Cristiano Ronaldo as just a football legend, scoring amazing 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 When Cristiano Ronaldo speaks about his family, millions listen. His **ronaldo family message** is more than just words; it’s an open window into his soul. He often talks about the joy his children bring him and the strength he draws from his partner. This openness makes him even more relatable to his fans.
@@ -41,6 +43,7 @@ You might wonder how someone so famous keeps his family close, but Ronaldo makes
 ### What Does the Cristiano Ronaldo Heartfelt Message Include?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might wonder how someone so famous keeps his family close, but Ronaldo makes
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The core of **Cristiano Ronaldo heartfelt message** always revolves around a few key themes. Love, gratitude, and remembrance are usually at the very top of his list. He makes sure to thank his family for their constant support and affection. This message serves as a beautiful reminder to appreciate our own loved ones.
@@ -61,6 +65,7 @@ It’s about cherishing the present and holding onto precious memories from the 
 ## The Heart of the CR7 Family: Cristiano Ronaldo Family
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ It’s about cherishing the present and holding onto precious memories from the 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The **Cristiano Ronaldo family** is a beautiful blended unit, full of love and laughter. He often shares pictures and videos of his children, showing them enjoying life together. You can see the pure joy on their faces, and it’s clear they are his world. This focus on family helps paint a complete picture of the man behind the legendary number 7 shirt.

@@ -21,6 +21,7 @@ Ronaldo's post-World Cup plans? Everyone is wondering what the future holds for 
 ### The Legend Continues: What Awaits Cristiano Ronaldo Post 2026?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Ronaldo's post-World Cup plans? Everyone is wondering what the future holds for 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is a name known across the globe, a true football legend. He has broken so many records and won so many trophies. Even as he gets older, his passion for the game shines bright.
@@ -41,6 +43,7 @@ Many fans are already talking about **Cristiano Ronaldo retirement 2026**, but i
 You can imagine how much buzz there is around his every move. Will he play in the biggest tournament of all in 2026? That's a huge question on everyone's mind. His presence changes everything for any team he plays with.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You can imagine how much buzz there is around his every move. Will he play in th
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Will CR7 Play in the 2026 World Cup?
@@ -61,6 +65,7 @@ The 2026 World Cup will be held across three countries: the USA, Canada, and Mex
 Imagine seeing him on the world stage one more time, leading the **Portugal national team**. It would be a dream come true for many fans. His dedication to fitness and training is second to none, which makes it possible.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Imagine seeing him on the world stage one more time, leading the **Portugal nati
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 However, the competition for places in the **Portugal national team** is tough. Younger players are always coming up, eager to prove themselves. It will depend on his form, his health, and what the coach decides.

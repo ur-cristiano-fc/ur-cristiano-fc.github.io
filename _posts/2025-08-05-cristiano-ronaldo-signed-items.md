@@ -23,6 +23,7 @@ Cristiano Ronaldo is one of the most iconic athletes in the world, making memora
 This article explores the best Cristiano Ronaldo signed items to collect, where to find them, and how to verify authenticity.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ This article explores the best Cristiano Ronaldo signed items to collect, where 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why Collect Cristiano Ronaldo Signed Items?
@@ -43,6 +45,7 @@ Cristiano Ronaldo's legacy in football is unmatched. With multiple Ballon d'Or a
 ### Growing Value of Ronaldo Memorabilia
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ Cristiano Ronaldo's legacy in football is unmatched. With multiple Ballon d'Or a
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The value of signed Ronaldo items has steadily risen, especially after his key career milestones, including his return to Manchester United and appearances in major international tournaments. Authentic items in pristine condition can become long-term investments.
@@ -63,6 +67,7 @@ The value of signed Ronaldo items has steadily risen, especially after his key c
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ The value of signed Ronaldo items has steadily risen, especially after his key c
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 

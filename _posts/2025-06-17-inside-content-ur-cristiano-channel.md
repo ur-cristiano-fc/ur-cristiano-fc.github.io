@@ -23,6 +23,7 @@ Are you curious about what really happens on Cristiano Ronaldo’s "UR" YouTube 
 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -34,6 +35,7 @@ Are you curious about what really happens on Cristiano Ronaldo’s "UR" YouTube 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You’ll discover the types of videos Ronaldo shares, why his channel stands out from other sports stars, and how you can connect with his world beyond football. If you want to know what makes "UR Cristiano" so special, read on for the full breakdown.
@@ -43,6 +45,7 @@ You’ll discover the types of videos Ronaldo shares, why his channel stands out
 <iframe width="100%" height="350" src="https://www.youtube.com/embed/35S7zTBFRhQ" title="Are you ready to discover my new channel?" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -54,6 +57,7 @@ You’ll discover the types of videos Ronaldo shares, why his channel stands out
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Big Idea Behind "UR"
@@ -63,6 +67,7 @@ Cristiano Ronaldo’s "UR" YouTube channel is more than just a place for footbal
 ### Why Did Ronaldo Launch a YouTube Channel?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -74,6 +79,7 @@ Cristiano Ronaldo’s "UR" YouTube channel is more than just a place for footbal
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo started the channel to engage more deeply with his global fanbase. He wanted a platform to share not just his sports achievements, but also his lifestyle, wellness routines, family moments, and business ventures. YouTube gives him the freedom to tell his story his way, and lets you see the real person behind the superstar.

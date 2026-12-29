@@ -22,6 +22,7 @@ Cristiano Ronaldo’s daughter Alana Martina has grown up in the spotlight from 
 ## Introduction
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Cristiano Ronaldo’s daughter Alana Martina has grown up in the spotlight from 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is one of the most influential and widely recognized athletes in history. With global fame, extensive achievements, and a legacy that spans continents, it is easy for public attention to focus on his career. However, beyond stadiums, trophies, interviews, and worldwide audiences, Cristiano Ronaldo’s identity as a father is one of the most defining aspects of his life.
@@ -47,6 +49,7 @@ Her life blends a private family nurturing environment with glimpses that occasi
 - Why fans feel so connected to her story
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -58,6 +61,7 @@ Her life blends a private family nurturing environment with glimpses that occasi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Birth of Alana Martina: A Joyful Moment for the Ronaldo Family
@@ -67,6 +71,7 @@ Alana Martina was born on November 12, 2017. For Cristiano Ronaldo, this moment 
 Her birth was publicly embraced with happiness, yet handled with care and privacy. Though Ronaldo shared the news warmly with fans, the family maintained their preference for protecting early childhood experiences.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -78,6 +83,7 @@ Her birth was publicly embraced with happiness, yet handled with care and privac
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 What made this moment special was:

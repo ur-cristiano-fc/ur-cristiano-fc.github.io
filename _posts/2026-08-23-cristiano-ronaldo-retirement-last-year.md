@@ -21,6 +21,7 @@ Ronaldo's last dance? It’s a question echoing across every football pitch and 
 This news has fans wondering, "Is Cristiano Ronaldo retiring?" The thought alone sends shivers down the spine of millions who have watched him dominate for two decades. You might be wondering what this means for "Cristiano Ronaldo last season" expectations and the future of the beautiful game. Let's dive deep into what could be the twilight of a truly magnificent career.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This news has fans wondering, "Is Cristiano Ronaldo retiring?" The thought alone
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Whisper That Echoed Around the World
@@ -41,6 +43,7 @@ Not long ago, while discussing his future and current form, the Al Nassr star ma
 These subtle hints have ignited discussions everywhere, from Riyadh to Rio. Everyone is trying to decode his words and understand if "Cristiano Ronaldo career end" is truly on the horizon. For you, the fan, it’s a moment of both sadness and immense gratitude for the memories he has given us.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ These subtle hints have ignited discussions everywhere, from Riyadh to Rio. Ever
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### What Did He Say?
@@ -61,6 +65,7 @@ While no official statement of retirement has been made, Ronaldo’s recent refl
 He mentioned appreciating every moment, which for many athletes, is a sign of nearing the end of their competitive career. This emotional honesty from the "football legend" has brought the "retirement news" to the forefront of sports discussions. It makes you think about all the amazing things he has done.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He mentioned appreciating every moment, which for many athletes, is a sign of ne
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## A Glimpse into the Legendary Cristiano Ronaldo Career

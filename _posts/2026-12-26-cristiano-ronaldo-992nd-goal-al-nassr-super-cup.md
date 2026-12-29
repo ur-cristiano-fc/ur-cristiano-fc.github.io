@@ -22,6 +22,7 @@ specialfeature: "Dimmable Lamp"
 Did you know that your favorite football legend is getting closer to making history? **Cristiano Ronaldo 992nd goal** has just put him within touching distance of the magical one thousand goal mark. You can read more about his amazing journey on [ESPN](https://www.espan.com). 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Did you know that your favorite football legend is getting closer to making hist
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 In a thrilling match, **CR7 Al-Nassr** claimed yet another famous victory. You are going to love hearing all about how your hero lifted another trophy. Let us dive right into the excitement of the **Al-Nassr Super Cup win**.
@@ -42,6 +44,7 @@ In a thrilling match, **CR7 Al-Nassr** claimed yet another famous victory. You a
 You might be wondering how close the star is to his ultimate dream. With the latest strike, **CR7 992nd goal** record is now officially in the history books. You are watching a living legend rewrite the record books every single week.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ You might be wondering how close the star is to his ultimate dream. With the lat
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The total tally of **Cristiano Ronaldo goals** continues to grow at an unbelievable speed. Every time you watch him play, you are witnessing greatness. You can check his complete match stats on [Transfermarkt](https://www.transfermarkt.com).
@@ -62,6 +66,7 @@ The total tally of **Cristiano Ronaldo goals** continues to grow at an unbelieva
 You saw pure magic on the pitch during this exciting final. The team played with incredible energy to secure the **Al-Nassr Super Cup**. You could feel the joy pulsing through the stadium as the final whistle blew.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ You saw pure magic on the pitch during this exciting final. The team played with
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The latest **Al-Nassr trophy** adds more shine to an already legendary club cabinet. You know that **Cristiano Ronaldo news** is always full of winning moments. This match was truly special for every fan around the world.

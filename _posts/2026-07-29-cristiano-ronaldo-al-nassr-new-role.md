@@ -21,6 +21,7 @@ CR7's surprising Al-Nassr role! Imagine a world where one of football's biggest 
 This is big *football news* that could change everything for him and the club. Let's explore the exciting possibilities for his *Al-Nassr future*. You won't believe what some people are saying about his *Ronaldo new role Al-Nassr*.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This is big *football news* that could change everything for him and the club. L
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Unforgettable Impact of Cristiano Ronaldo at Al-Nassr
@@ -41,6 +43,7 @@ When Cristiano Ronaldo joined Al-Nassr, it was a huge moment for football. He br
 His arrival boosted the team's fame and made the league much more exciting. You could feel the buzz and energy whenever he stepped onto the pitch. This period has been a fantastic chapter in his *Ronaldo career path*.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ His arrival boosted the team's fame and made the league much more exciting. You 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### A Global Superstar in Saudi Arabia
@@ -61,6 +65,7 @@ Ronaldo's goals and performances have been incredible. He quickly became a leade
 His presence also encouraged many other big names to join the *Saudi Pro League*. This made the league stronger and more competitive. It's truly been an amazing time for football in Saudi Arabia because of him.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ His presence also encouraged many other big names to join the *Saudi Pro League*
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why a CR7 Role Change Might Be Happening

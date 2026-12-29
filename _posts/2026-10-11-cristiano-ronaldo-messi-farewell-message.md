@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Forever Story: Ronaldo & Messi. It’s a tale etched in time, a rivalry that shaped an era. Now, we witness something even more powerful: pure respect. Cristiano Ronaldo's heartfelt message to Lionel Messi reminds us that true greatness goes beyond competition.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Forever Story: Ronaldo & Messi. It’s a tale etched in time, a rivalry that sha
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This special gesture, possibly around Messi’s Argentina farewell, shows the deep bond between two football legends. You are about to discover why this moment is more important than any trophy. It’s a story about sportsmanship that will truly last forever.
@@ -41,6 +43,7 @@ This special gesture, possibly around Messi’s Argentina farewell, shows the de
 You know Cristiano Ronaldo and Lionel Messi are names that light up the football world. For years, they competed for every single award. This rivalry pushed them both to incredible new heights.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You know Cristiano Ronaldo and Lionel Messi are names that light up the football
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 They played against each other countless times, creating magic on the field. Every match was an event you just couldn't miss. Yet, through all the battles, something special was always growing between them.
@@ -61,6 +65,7 @@ They played against each other countless times, creating magic on the field. Eve
 Imagine two superheroes, each with their own amazing powers. Cristiano Ronaldo has immense power, speed, and a never-give-up attitude. Lionel Messi, on the other hand, dazzles with unbelievable dribbling skills and pure footballing magic.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Imagine two superheroes, each with their own amazing powers. Cristiano Ronaldo h
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 They represented different styles of play, making their clashes even more exciting. For over a decade, these football legends dominated the sport. They set records that many thought were impossible to break.

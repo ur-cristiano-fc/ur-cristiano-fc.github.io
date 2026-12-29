@@ -21,6 +21,7 @@ CR7 Meets Ange Postecoglou!
 You might have heard about a very exciting meeting happening in the world of football. The legendary player, **Cristiano Ronaldo**, recently met with the highly respected **football coach**, Ange Postecoglou. This incredible moment signals what many believe is a brand new beginning for **Al-Nassr** football club. It's a truly significant moment for all fans and players involved.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ You might have heard about a very exciting meeting happening in the world of foo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It was a special day when **Cristiano Ronaldo Ange Postecoglou** came face-to-face. This meeting has everyone buzzing with anticipation about the future of **Al-Nassr**. Imagine two huge figures in football, ready to work together and achieve great things. This is truly exciting **Ronaldo news** that will change the game.
@@ -41,6 +43,7 @@ It was a special day when **Cristiano Ronaldo Ange Postecoglou** came face-to-fa
 You can feel the excitement building around this **legendary meeting**. It's not every day that a player like **Cristiano Ronaldo** gets to welcome a new, celebrated **Al-Nassr coach**. This interaction shows the ambition of **Al-Nassr** to reach the very top. They are serious about winning, and you should be too!
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You can feel the excitement building around this **legendary meeting**. It's not
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just a simple handshake; it represents a huge step forward. The potential partnership between **Cristiano Ronaldo Ange Postecoglou** could make **Al-Nassr** even stronger. Their combined experience and winning mentality will surely inspire the whole team. Get ready for some amazing football moments!
@@ -61,6 +65,7 @@ This isn't just a simple handshake; it represents a huge step forward. The poten
 You probably already know **Cristiano Ronaldo**, often called CR7, right? He is one of the most famous and successful footballers in the entire world. He has scored countless goals and won so many trophies during his amazing career. His name is known by almost everyone who loves football, from kids to grown-ups.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You probably already know **Cristiano Ronaldo**, often called CR7, right? He is 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 **Cristiano Ronaldo** joined **Al-Nassr** a while ago, and his arrival instantly brought more attention to the **Saudi Pro League**. He is a true leader on the field, always pushing himself and his teammates to be the best. His presence alone makes any team more exciting to watch.

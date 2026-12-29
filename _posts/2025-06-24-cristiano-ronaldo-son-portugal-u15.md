@@ -22,6 +22,7 @@ Cristiano Ronaldo’s legacy on the football pitch may soon be matched by his ow
 This development has sparked global attention as fans and analysts eagerly watch to see if Ronaldo Jr. can carry the torch forward. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This development has sparked global attention as fans and analysts eagerly watch
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -42,6 +44,7 @@ In this article, we explore everything you need to know about this major step in
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ In this article, we explore everything you need to know about this major step in
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Table of Contents
@@ -75,6 +79,7 @@ In this article, we explore everything you need to know about this major step in
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -86,6 +91,7 @@ In this article, we explore everything you need to know about this major step in
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Introduction: A Star Is Born

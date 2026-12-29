@@ -21,6 +21,7 @@ CR7's Portugal Farewell
 Have you ever wondered what it means to be a true legend? For over two decades, one name has shone brighter than any other in the world of football, especially for the **Portugal national team**. We are talking about none other than Cristiano Ronaldo, often called CR7. His amazing **international career** with Portugal has captivated fans across the globe.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Have you ever wondered what it means to be a true legend? For over two decades, 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It seems like an era might be drawing to a close, an important moment for the **Cristiano Ronaldo Portugal national team** journey. The whispers of **CR7 retirement** from the international stage are getting louder. But even if his playing days for Portugal end, his status as a **football legend** will shine forever. Let's dive into the incredible story of this superstar.
@@ -41,6 +43,7 @@ It seems like an era might be drawing to a close, an important moment for the **
 Do you remember when you first saw Cristiano Ronaldo play? He burst onto the scene as a young, exciting winger, full of tricks and speed. His debut for the **Portugal national team** came way back in 2003, a moment that would change football history. From that day on, he was set on a path to greatness.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Do you remember when you first saw Cristiano Ronaldo play? He burst onto the sce
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He quickly showed everyone his incredible talent and desire to win. It wasn't long before he became a key player, leading attacks with his dazzling skills. This was the start of an extraordinary **CR7 Portugal career**, where he would shatter records and inspire millions. He was clearly destined for something special with his country.
@@ -61,6 +65,7 @@ He quickly showed everyone his incredible talent and desire to win. It wasn't lo
 As the years passed, Cristiano Ronaldo grew into a powerful leader. He wasn't just a goalscorer; he became the heart and soul of the team. Soon enough, he was given the armband, becoming the revered **Portugal captain**. This role suited him perfectly, as he always pushed his teammates to be their best.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ As the years passed, Cristiano Ronaldo grew into a powerful leader. He wasn't ju
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Being the **Portugal captain** meant carrying the hopes of an entire nation on his shoulders. He accepted this challenge with fierce determination, always leading by example. His journey from a teenage sensation to the undisputed leader was truly inspiring to watch for everyone.

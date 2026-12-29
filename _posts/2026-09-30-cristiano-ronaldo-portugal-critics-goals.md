@@ -21,6 +21,7 @@ This football legend is not ready to hang up his boots for the Portugal national
 ## The King of Goals: Cristiano Ronaldo and His Amazing Journey
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ This football legend is not ready to hang up his boots for the Portugal national
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo is a name known all over the world, even if you're just starting to learn about football. He's played for big clubs like Manchester United, Real Madrid, and Juventus. But for many fans, his time with the Portugal national team is truly special. He is a true football legend.
@@ -41,6 +43,7 @@ He started playing for Portugal when he was just a teenager. Can you imagine pla
 Over the years, CR7 national team appearances have piled up, more than any other man in history. He has scored more international goals than anyone else too! This incredible record makes him a truly unique player in the world of Portugal football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Over the years, CR7 national team appearances have piled up, more than any other
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why Do People Doubt Such a Star? Ronaldo Critics Speak Out
@@ -61,6 +65,7 @@ Even the best players get critics, and Cristiano Ronaldo is no different. You mi
 They sometimes say he's lost a step, meaning he's not as fast as he used to be. Others might look at his club form or how he sometimes reacts during games. These Ronaldo critics Portugal want to see younger players get a chance in the national team.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ They sometimes say he's lost a step, meaning he's not as fast as he used to be. 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It's natural for people to wonder if an older player can still keep up with the fast pace of international football. But Ronaldo loves proving these critics wrong. He thrives on their doubts, turning negative words into fuel for more goals.

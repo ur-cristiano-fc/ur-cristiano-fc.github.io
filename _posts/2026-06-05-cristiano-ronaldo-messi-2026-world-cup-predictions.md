@@ -21,6 +21,7 @@ Many people are asking, "Will Ronaldo play 2026 World Cup?" This question fills 
 What about Lionel Messi? Will he be there too? The possibility of **Messi 2026 World Cup** is also a huge topic. For both these **football legends**, it would be a fairytale ending to their incredible careers. Let's dive into how Cristiano Ronaldo could be part of this huge **global football event**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ What about Lionel Messi? Will he be there too? The possibility of **Messi 2026 W
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Dream: Ronaldo vs. Messi in 2026
@@ -41,6 +43,7 @@ The thought of **Ronaldo vs Messi 2026** on the same field is something special.
 They have won so many awards and broken countless records. Their rivalry has pushed each other to become even better. Imagine them shaking hands at the final whistle of a World Cup match. This vision fuels all the **World Cup predictions**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ They have won so many awards and broken countless records. Their rivalry has pus
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo's Incredible Journey to 2026
@@ -61,6 +65,7 @@ Cristiano Ronaldo has played in many World Cups already. His dedication to the *
 To think about **Cristiano Ronaldo 2026 World Cup** means thinking about his age. He will be 41 years old when the tournament happens. This is a very rare age for a player in such a demanding sport. But Ronaldo has always surprised us.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ To think about **Cristiano Ronaldo 2026 World Cup** means thinking about his age
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His commitment to staying fit is well-known. He trains harder than almost anyone. This makes people believe that anything is possible for him. He pushes the limits of what an athlete can do.

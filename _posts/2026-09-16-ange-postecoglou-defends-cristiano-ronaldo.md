@@ -21,6 +21,7 @@ Have you ever seen someone stand up for a friend, even when they’re not around
 It all started with some tough Ronaldo criticism from a reporter. Ange Postecoglou, known for his no-nonsense style, wasn't having any of it. He showed everyone what it means to respect a legend. You'll be amazed at his strong words.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ It all started with some tough Ronaldo criticism from a reporter. Ange Postecogl
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## A Fiery Exchange Unfolds
@@ -41,6 +43,7 @@ Imagine a room full of cameras and microphones, with reporters asking tough ques
 The journalist's comments were designed to question CR7's value and influence in football today. This wasn't just typical Ronaldo criticism; it felt more personal. It set the stage for Ange Postecoglou's powerful reaction. He was ready to challenge the media scrutiny head-on.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ The journalist's comments were designed to question CR7's value and influence in
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ange Postecoglou, currently managing Tottenham Hotspur, wasn't afraid to speak his mind. He looked straight at the reporter and didn't hold back. His Ange Postecoglou Ronaldo comments quickly became the talk of the town. You could feel the tension in the air as he started to talk.
@@ -61,6 +65,7 @@ He explained why he thought the criticism was unfair and disrespectful. He remin
 You might be thinking, why would Ange Postecoglou defend Cristiano Ronaldo so strongly? It’s because Ange Postecoglou has a deep understanding of the game and the respect due to its legends. He sees beyond the recent headlines and remembers the immense contributions. This bold move wasn't just about Ronaldo; it was about the very spirit of football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You might be thinking, why would Ange Postecoglou defend Cristiano Ronaldo so st
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The reporter clash quickly went viral online. Videos of the incident spread like wildfire across social media platforms. Everyone was talking about Ange Postecoglou's passionate defense. It became a huge part of Ronaldo news today, showing that even outside his club, CR7 has powerful allies.

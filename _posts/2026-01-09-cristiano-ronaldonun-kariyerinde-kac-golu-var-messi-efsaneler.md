@@ -22,6 +22,7 @@ Efsanevi Cristiano Ronaldo, futbol sahalarının gelmiş geçmiş en büyük gol
 Bu yazıda, Ronaldo'nun sayısız golünü mercek altına alacak, onu ezeli rakibi Messi ve futbol tarihinin diğer efsaneleriyle kıyaslayacağız. Onun gol rekorlarının ve futbol tarihindeki yerinin ne kadar büyük olduğunu göreceksiniz. Kendinizi gollerin büyülü dünyasına hazırlayın.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Bu yazıda, Ronaldo'nun sayısız golünü mercek altına alacak, onu ezeli raki
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo'nun Golleri: Sayısız Rekorun Başlangıcı
@@ -42,6 +44,7 @@ Cristiano Ronaldo, kariyeri boyunca sayısız gol atarak futbol tarihine adını
 ### Kulüp Kariyerindeki Golleri
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Cristiano Ronaldo, kariyeri boyunca sayısız gol atarak futbol tarihine adını
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo'nun kulüp kariyeri, farklı ülkelerdeki dev kulüplerde zaferlerle doludur. Her bir durak, onun gol sayısını artırmasına ve rekorlar kırmasına yardımcı oldu. Onun golleri, oynadığı her takımın başarısında kilit rol oynadı. Bu goller, onu dünyanın en iyi forvetlerinden biri yaptı.
@@ -62,6 +66,7 @@ Ronaldo'nun kulüp kariyeri, farklı ülkelerdeki dev kulüplerde zaferlerle dol
 Cristiano Ronaldo, profesyonel kariyerine Portekiz'in Sporting CP takımında başladı. Genç yaşına rağmen sahada hemen fark yaratmayı başardı. Sporting formasıyla resmi maçlarda sadece 5 gol kaydetti. Ancak bu goller, onun büyük bir potansiyele sahip olduğunun ilk işaretleriydi.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Cristiano Ronaldo, profesyonel kariyerine Portekiz'in Sporting CP takımında ba
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### Manchester United (İlk Dönem)

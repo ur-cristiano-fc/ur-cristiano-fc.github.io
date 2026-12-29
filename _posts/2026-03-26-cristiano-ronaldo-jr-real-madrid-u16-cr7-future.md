@@ -21,6 +21,7 @@ cr7-son-real-madrid-future.md
 Is CR7 returning to Madrid? This is the question on everyone's mind with the exciting news about **CR7's son at Real Madrid U-16**. **Cristiano Ronaldo Jr** is officially back at the famed **Real Madrid academy**, sparking incredible discussions about the **CR7 son Real Madrid future** and what it might mean for his legendary father. You might be wondering if this move could influence a sensational return for Cristiano Ronaldo himself to the **Santiago Bernabeu**.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Is CR7 returning to Madrid? This is the question on everyone's mind with the exc
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This isn't just any **youth football** story; it's a chapter in a developing dynasty. Seeing **Cristiano Ronaldo Jr Real Madrid U16** uniform reminds us of his father's incredible legacy. Let's dive into what this means for young Ronaldo, his dad, and the world of football.
@@ -41,6 +43,7 @@ This isn't just any **youth football** story; it's a chapter in a developing dyn
 Imagine following in the footsteps of one of the greatest football players ever. That's the challenge and opportunity facing **Cristiano Ronaldo Jr**. He has officially joined Real Madrid's youth setup, known as La Fábrica. This move is significant for his blossoming career.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Imagine following in the footsteps of one of the greatest football players ever.
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He has already shown flashes of his father's talent on the pitch. His previous stint in the **Real Madrid academy** was very successful, scoring many goals. Now, he's back, ready to continue his development in one of the best academies in the world.
@@ -61,6 +65,7 @@ He has already shown flashes of his father's talent on the pitch. His previous s
 **Cristiano Ronaldo Jr** isn't entirely new to Real Madrid. He previously played for their youth teams when his father was still a player there. During that time, he showed great promise, dazzling with his goal-scoring abilities. You could say he's returning to a familiar and beloved place.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ He has already shown flashes of his father's talent on the pitch. His previous s
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 His previous experience at the **Real Madrid academy** gives him an advantage. He already understands the club's culture and the expectations. This **Ronaldo son move** back to Spain is an exciting development for everyone involved.

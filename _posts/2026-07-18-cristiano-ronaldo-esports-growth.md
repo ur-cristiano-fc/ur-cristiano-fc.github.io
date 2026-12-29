@@ -21,6 +21,7 @@ CR7 conquers the gaming world!
 ## Cristiano Ronaldo: CR7's Game-Changing Role in Esports Growth
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 conquers the gaming world!
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Do you know Cristiano Ronaldo? Of course, you do! He is one of the most famous football players ever, a real superstar on the pitch. But did you know his fame isn't just for scoring goals? He's also making a huge splash in the exciting world of video games and competitive gaming, known as esports. This is where **Cristiano Ronaldo esports** comes into play, showing how he's becoming a true game-changer.
@@ -41,6 +43,7 @@ You might be wondering how a football legend fits into gaming, right? Well, it's
 ### What Exactly is Esports, and Why Does CR7 Matter?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ You might be wondering how a football legend fits into gaming, right? Well, it's
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Esports is basically playing video games competitively, just like football or basketball, but on a screen. Teams of players battle each other in popular games like FIFA, Fortnite, or League of Legends, often for big prizes and in front of huge crowds. It's a massive industry, and its **global growth** has been absolutely incredible in recent years.
@@ -61,6 +65,7 @@ Think of it like this: just as you might watch your favorite football team play,
 You see, when a superstar like CR7 gets involved, it makes esports even more popular and cool. He brings his millions of fans with him, some of whom might never have heard of esports before. This huge attention helps the entire **esports industry** grow even faster, making it a bigger sport for everyone.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ You see, when a superstar like CR7 gets involved, it makes esports even more pop
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### The Natural Bridge: Football Gaming and CR7's Connection

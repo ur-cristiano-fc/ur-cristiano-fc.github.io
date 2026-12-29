@@ -21,6 +21,7 @@ CR7 Ties the Knot! Cristiano Ronaldo Marries Georgina Rodríguez.
 CR7 and Georgina say 'I Do!'
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 and Georgina say 'I Do!'
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## A Fairytale Begins: Cristiano Ronaldo Marries Georgina Rodríguez
@@ -41,6 +43,7 @@ Imagine the most exciting news for a superstar athlete and his amazing partner. 
 This is a moment many have been waiting for, celebrating a love story that has blossomed over many years. Georgina Rodríguez is now proudly **Georgina Rodriguez wife** to one of the biggest names in sports. You can feel the happiness radiating from this incredible couple.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ This is a moment many have been waiting for, celebrating a love story that has b
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This special day marks a beautiful new chapter for the entire **CR7 family**. It’s a time to celebrate their strong bond and the love they share. Everyone is buzzing with excitement about this wonderful news.
@@ -61,6 +65,7 @@ This special day marks a beautiful new chapter for the entire **CR7 family**. It
 Do you remember when they first met? It feels like yesterday, but it was back in 2016, a magical meeting in a Gucci store in Madrid. Cristiano was there shopping, and Georgina Rodríguez was working as a sales assistant. It was love at first sight for the football legend.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Do you remember when they first met? It feels like yesterday, but it was back in
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 They quickly realized they had a special connection, and their relationship grew stronger with each passing day. From that first meeting, their journey has been truly remarkable. They have shared so much, both happy times and challenging moments.

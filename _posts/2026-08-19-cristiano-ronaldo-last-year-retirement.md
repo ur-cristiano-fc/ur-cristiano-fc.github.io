@@ -21,6 +21,7 @@ The world of football holds its breath as whispers about **Cristiano Ronaldo ret
 Recent comments from the superstar himself suggest that his magnificent **Cristiano Ronaldo career** might be drawing to a close. This news sends shivers down the spines of fans globally, as we contemplate a sport without its most iconic figure. Let’s dive into what these hints mean for his **Cristiano Ronaldo future** and the incredible **CR7 legacy** he will leave behind.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Recent comments from the superstar himself suggest that his magnificent **Cristi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You’re about to explore the hints, the history, and the potential future of this living legend. Get ready to understand what **Is Cristiano Ronaldo retiring** truly means for the beautiful game.
@@ -41,6 +43,7 @@ You’re about to explore the hints, the history, and the potential future of th
 Recently, comments from Cristiano Ronaldo sparked widespread discussion about his future in football. While not a direct announcement, his words hinted at a reflective period and a possible conclusion to his playing days. These statements have naturally led many to ask: **Is Cristiano Ronaldo retiring** soon?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Recently, comments from Cristiano Ronaldo sparked widespread discussion about hi
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 He spoke about his current role at **Al Nassr** and the joy he still finds in the game. However, he also acknowledged the physical demands and the passage of time. This honest reflection from a player known for his relentless drive certainly caught everyone's attention. You can read more about his reflections on his career journey and current status in interviews with major sports outlets, such as this one published by Sky Sports: [https://www.skysports.com/football/news/11095/12975878/cristiano-ronaldo-speaks-on-facing-lionel-messi-again-his-al-nassr-career-and-the-future-of-the-saudi-pro-league](https://www.skysports.com/football/news/11095/12975787/cristiano-ronaldo-says-saudi-league-is-better-than-mls-after-completing-al-nassr-move) (Note: The specific quote about retirement hints might be scattered across various news reports following his recent interviews. The Sky Sports link provides context to his current views on his career stage).
@@ -61,6 +65,7 @@ These hints suggest he is thinking deeply about his next steps. For you, the fan
 ### Unpacking Ronaldo's Recent Remarks
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ These hints suggest he is thinking deeply about his next steps. For you, the fan
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo's hints often come subtly, woven into broader discussions about his life and career. He might talk about "enjoying the moment" or "not having much time left." Such phrases, coming from a player nearing his late 30s, naturally trigger speculation.

@@ -22,6 +22,7 @@ specialfeature: "Jersey, Shorts, Socks, necklaces"
 Hey everyone, get ready for some super exciting news in the world of football! You know Cristiano Ronaldo, right? The amazing goal-scorer, the legend CR7? Well, he's just made a really big move that isn't about scoring goals on the pitch, but about making smart decisions off it. Get ready to hear about how **Cristiano Ronaldo Almeria stake** is shaking things up.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Hey everyone, get ready for some super exciting news in the world of football! Y
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 It's been announced that Cristiano Ronaldo has decided to buy a part of a Spanish football team called UD Almeria. This is huge! It means he now owns a piece of the club, joining the team not just as a fan, but as an actual investor. This move shows us a lot about **CR7 investment** and his plans for the future beyond just playing football.
@@ -42,6 +44,7 @@ You might be wondering, what does this mean for Almeria and for Ronaldo? We're g
 ### The Big News: Cristiano Ronaldo Almeria Stake Explained
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ You might be wondering, what does this mean for Almeria and for Ronaldo? We're g
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The buzz is real! News has officially broken that Cristiano Ronaldo has purchased a significant stake in UD Almeria. This isn't just a small purchase; it's a strategic move that places him directly in the ownership structure of a Spanish football club. It's a clear sign of **Cristiano Ronaldo Almeria stake** being a serious commitment.
@@ -62,6 +66,7 @@ This means that CR7 is now a part-owner, sitting alongside the current **Almeria
 This particular **CR7 investment** shows that Ronaldo is looking beyond his playing career. He's building an impressive portfolio of "Ronaldo business ventures", and now a football club is part of it. This makes the **Almeria owner news** super interesting for everyone following Spanish football.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ This particular **CR7 investment** shows that Ronaldo is looking beyond his play
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 #### What Does "Buying a Stake" Mean?

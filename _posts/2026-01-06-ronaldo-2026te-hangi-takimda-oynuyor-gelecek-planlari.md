@@ -22,6 +22,7 @@ Ronaldo 2026’te Hangi Takımda Oynuyor? Gelecek Planları, Emeklilik Söylenti
 Şaşırtan bir gerçekle başlayalım: Dünyanın en büyük futbolcularından biri olan Cristiano Ronaldo'nun 2026'da hangi takımda oynayacağını düşünmek çok heyecan verici. Bu dev ismin kariyerindeki her adım, tüm futbol dünyasını yakından ilgilendiriyor. Peki, sizce ronaldo hangi takımda 2026’te oynuyor olacak?
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Ronaldo 2026’te Hangi Takımda Oynuyor? Gelecek Planları, Emeklilik Söylenti
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Bu sorunun cevabı henüz belli değil. Ancak gelecekteki olası senaryoları, emeklilik söylentilerini ve transfer dedikodularını sizin için araştırdık. Ronaldo'nun kariyer yolculuğu her zaman tahmin edilemez olmuştur, bu yüzden dikkatlice inceleyelim.
@@ -42,6 +44,7 @@ Bu sorunun cevabı henüz belli değil. Ancak gelecekteki olası senaryoları, e
 Cristiano Ronaldo şu anda Suudi Arabistan'ın Al-Nassr takımında top koşturuyor. Buraya Avrupa'dan büyük bir transferle geldi ve büyük beklentilerle karşılandı. Onun gelişi, Suudi futbol liginin dünya çapında tanınmasına önemli katkı sağladı.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Cristiano Ronaldo şu anda Suudi Arabistan'ın Al-Nassr takımında top koşturu
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo, Al-Nassr formasıyla inanılmaz goller atmaya devam ediyor. Yaşına rağmen performansından hiçbir şey kaybetmediğini gösteriyor. Kendine has disiplini ve hırsıyla takımına liderlik ediyor.
@@ -62,6 +66,7 @@ Onun bu performansı, futbolseverlerin ronaldo hangi takımda 2026’te oynuyor 
 ### Al-Nassr'daki Performansı ve Etkisi
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Onun bu performansı, futbolseverlerin ronaldo hangi takımda 2026’te oynuyor 
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Ronaldo, Al-Nassr'a geldiğinden beri birçok gol attı. Ligde ve kupada takımının en önemli silahı oldu. Onun sayesinde Al-Nassr maçları dünya genelinde daha fazla izlenmeye başlandı.

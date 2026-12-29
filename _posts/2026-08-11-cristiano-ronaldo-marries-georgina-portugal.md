@@ -21,6 +21,7 @@ CR7 and Georgina are married! This is the exciting news that has fans all over t
 ## Cristiano Ronaldo Marries Georgina: The Big Announcement
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ CR7 and Georgina are married! This is the exciting news that has fans all over t
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You've heard it right, the superstar footballer **Cristiano Ronaldo marries Georgina Rodriguez**! This wonderful news has spread like wildfire across social media and news outlets. Fans have been waiting for this moment, and it has finally arrived. This event marks a beautiful new chapter for the famous couple.
@@ -41,6 +43,7 @@ For a long time, many wondered, "did cristiano ronaldo get married?" Now, we hav
 ### A Love Story Unfolds: Cristiano Ronaldo and Georgina Rodriguez
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ For a long time, many wondered, "did cristiano ronaldo get married?" Now, we hav
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Their journey together began back in 2016, a chance encounter that changed both their lives. Georgina was working in a Gucci store in Madrid when she first met Cristiano. Their connection was immediate and undeniable. You might remember seeing their first public appearances together, sparking rumors of a new romance.
@@ -61,6 +65,7 @@ Since then, the couple has been inseparable, building a wonderful **footballer f
 ## The Intimate Portugal Ceremony: A Private Affair
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Since then, the couple has been inseparable, building a wonderful **footballer f
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 The wedding ceremony was a truly private and intimate affair, just as the couple wanted. It took place in a beautiful, secluded location in Portugal. Only their closest family and friends were invited to witness this special day. This choice reflects their desire to keep such a personal moment away from the constant spotlight.

@@ -22,6 +22,7 @@ Why did **Cristiano Ronaldo leave Real Madrid in 2018** after nine glorious year
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ Why did **Cristiano Ronaldo leave Real Madrid in 2018** after nine glorious year
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Why Did Cristiano Ronaldo Leave Real Madrid?
@@ -44,6 +46,7 @@ Cristiano Ronaldo left Real Madrid in 2018 primarily due to **strained relations
 Cristiano Ronaldo joined Real Madrid from Manchester United in 2009 for a then world-record fee of €94 million. Over nine seasons, he transformed the club’s fortunes and became their all-time top scorer.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -55,6 +58,7 @@ Cristiano Ronaldo joined Real Madrid from Manchester United in 2009 for a then w
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ### Key Achievements:
@@ -68,6 +72,7 @@ His partnership with Karim Benzema and Gareth Bale (the famous **BBC trio**) dom
 ---
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -79,6 +84,7 @@ His partnership with Karim Benzema and Gareth Bale (the famous **BBC trio**) dom
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Contract Dispute and Feeling Undervalued

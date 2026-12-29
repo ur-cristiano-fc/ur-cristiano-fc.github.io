@@ -21,6 +21,7 @@ specialfeature: "Best Selling"
 Legacy cemented: CR7's World Cup journey might be over, but his incredible impact on the game of football will last forever. You've watched him score amazing goals and break countless records throughout his career. Now, let's explore the powerful **Cristiano Ronaldo World Cup legacy** he leaves behind for future generations.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -32,6 +33,7 @@ Legacy cemented: CR7's World Cup journey might be over, but his incredible impac
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 This superstar has shown the world what hard work and dedication can achieve on the biggest stage. His time with the **Portugal national team** at the World Cup has shaped how we view greatness in football. Get ready to dive deep into the story of a true **football legend**.
@@ -41,6 +43,7 @@ This superstar has shown the world what hard work and dedication can achieve on 
 Cristiano Ronaldo dos Santos Aveiro, known by billions as CR7, is more than just a football player. He is a global phenomenon, a true **sporting icon** who has redefined what it means to be an athlete. Born in Madeira, Portugal, his journey from humble beginnings to worldwide fame is truly inspiring.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -52,6 +55,7 @@ Cristiano Ronaldo dos Santos Aveiro, known by billions as CR7, is more than just
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 You might know him for his incredible goal-scoring ability, his powerful free kicks, or his iconic "Siu!" celebration. His desire to win and his relentless pursuit of excellence have set him apart from many others. He's not just a player; he's a symbol of ambition and success.
@@ -61,6 +65,7 @@ You might know him for his incredible goal-scoring ability, his powerful free ki
 Every four years, the World Cup captures the hearts of billions around the globe. It's where the greatest players come to shine, and Cristiano Ronaldo certainly made his mark on this prestigious tournament. His **World Cup career** spans several tournaments, each adding a new chapter to his legendary story. He first appeared on this grand stage in 2006, a young talent ready to conquer the world.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -72,6 +77,7 @@ Every four years, the World Cup captures the hearts of billions around the globe
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 From his early days, he showed flashes of the brilliance that would define his incredible career. You could see the hunger in his eyes, even back then. He aimed to lead the **Portugal national team** to glory, a dream he chased with every step he took on the pitch. His presence immediately elevated his team.

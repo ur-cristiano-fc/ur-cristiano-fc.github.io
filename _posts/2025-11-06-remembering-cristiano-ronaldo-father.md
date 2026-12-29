@@ -22,6 +22,7 @@ Cristiano Ronaldo is recognized globally for his extraordinary talent, relentles
 This article aims to give an in-depth and accessible account of José Dinis Aveiro’s life: his early years, his career, his struggles with alcohol, and his influence on Cristiano. It also addresses the emotional complexity surrounding his death and how it shaped Ronaldo’s character and purpose.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ This article aims to give an in-depth and accessible account of José Dinis Avei
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Early Life of José Dinis Aveiro
@@ -42,6 +44,7 @@ José Dinis Aveiro was born in Santo António, a humble area in Funchal on the i
 In his youth, José joined the Portuguese Army and later worked a series of labor jobs to support his family. Over time, he became a kitman for the local football club, C.D. Nacional. It was through this environment that Cristiano Ronaldo first came into regular contact with the sport that would change his life.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ In his youth, José joined the Portuguese Army and later worked a series of labo
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## A Family Man with Quiet Pride
@@ -62,6 +66,7 @@ José Dinis Aveiro married Maria Dolores dos Santos, and together, they had four
 The family, however, experienced tremendous hardship. Money was scarce, and José often worked long hours for little pay. Still, he tried to instill values of hard work and resilience in his children. One of the most touching aspects of José’s life is how he encouraged Cristiano’s football aspirations, even when they seemed impossible.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ The family, however, experienced tremendous hardship. Money was scarce, and Jos�
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## Cristiano Ronaldo’s Early Passion and Support from His Father

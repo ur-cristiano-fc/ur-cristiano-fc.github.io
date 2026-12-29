@@ -22,6 +22,7 @@ Cristiano Ronaldo is a name synonymous with football greatness, and his five Bal
 But beyond the trophies and accolades lies a deeper story—one of perseverance, transformation, rivalry, and raw ambition. 
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -33,6 +34,7 @@ But beyond the trophies and accolades lies a deeper story—one of perseverance,
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 
@@ -42,6 +44,7 @@ In this article, we dive deep into the untold facets of each of Ronaldo’s Ball
 Whether you're a devoted fan or a curious reader, this guide offers an easy-to-understand and compelling look at Cristiano Ronaldo’s path to greatness.
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -53,6 +56,7 @@ Whether you're a devoted fan or a curious reader, this guide offers an easy-to-u
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 ## The Legacy of Cristiano Ronaldo
@@ -62,6 +66,7 @@ Whether you're a devoted fan or a curious reader, this guide offers an easy-to-u
 #### From Madeira to Manchester
 
 
+<!--
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2784742237479601"
      crossorigin="anonymous"></script>
 <ins class="adsbygoogle"
@@ -73,6 +78,7 @@ Whether you're a devoted fan or a curious reader, this guide offers an easy-to-u
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
+-->
 
 
 Cristiano Ronaldo dos Santos Aveiro was born in Madeira, Portugal. His journey began at Sporting Lisbon, but his real breakout came with Manchester United, where he transformed under Sir Alex Ferguson.
